@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   Flame,
   Droplets,
@@ -15,7 +16,6 @@ import {
 } from "lucide-react";
 import { ServiceItem } from "@/data/services";
 import { PhoneCTA } from "./PhoneCTA";
-import { BUSINESS_PHONE } from "@/config/business";
 import { cn } from "@/lib/utils";
 
 interface ServiceCardProps {
@@ -39,6 +39,7 @@ export function ServiceCard({
   isFeatured = false,
 }: ServiceCardProps) {
   const IconComponent = iconMap[service.iconName] || Wrench;
+  const serviceUrl = `/services/${service.id}/`;
 
   return (
     <article
@@ -52,19 +53,26 @@ export function ServiceCard({
     >
       {/* Top Image Container with Uniform Aspect Ratio */}
       <div className="relative h-60 sm:h-64 w-full overflow-hidden bg-slate-950">
-        <Image
-          src={service.image}
-          alt={service.title}
-          fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-          className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
-        />
-        {/* Subtle Dark Cinematic Vignette */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#030C17] via-[#030C17]/40 to-transparent" />
+        <Link
+          href={serviceUrl}
+          className="block relative w-full h-full focus:outline-none"
+          tabIndex={-1}
+          aria-hidden="true"
+        >
+          <Image
+            src={service.image}
+            alt={service.title}
+            fill
+            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+            className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
+          />
+          {/* Subtle Dark Cinematic Vignette */}
+          <div className="absolute inset-0 bg-gradient-to-t from-[#030C17] via-[#030C17]/40 to-transparent" />
+        </Link>
 
         {/* Floating Category Badge */}
         {service.badge && (
-          <div className="absolute top-4 left-4">
+          <div className="absolute top-4 left-4 pointer-events-none">
             <span
               className={cn(
                 "px-3.5 py-1.5 rounded-full text-[11px] font-extrabold tracking-wide backdrop-blur-xl shadow-lg border",
@@ -79,7 +87,7 @@ export function ServiceCard({
         )}
 
         {/* Floating Icon Box & Location */}
-        <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+        <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between pointer-events-none">
           <div className="flex items-center gap-3">
             <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-[#087BDB] to-[#38BDF8] text-white flex items-center justify-center shadow-lg shadow-[#087BDB]/40 border border-white/20 group-hover:scale-105 transition-transform">
               <IconComponent className="w-5 h-5" aria-hidden="true" />
@@ -94,9 +102,14 @@ export function ServiceCard({
       {/* Card Content Body */}
       <div className="p-6 sm:p-7 flex-1 flex flex-col justify-between">
         <div>
-          {/* Title */}
+          {/* Title with Direct Service Page Link */}
           <h3 className="text-xl sm:text-2xl font-bold font-heading text-[#0F172A] group-hover:text-[#087BDB] transition-colors mb-3 leading-snug">
-            {service.title}
+            <Link
+              href={serviceUrl}
+              className="focus:outline-none hover:text-[#087BDB] transition-colors"
+            >
+              {service.title}
+            </Link>
           </h3>
 
           {/* Description */}
@@ -134,13 +147,13 @@ export function ServiceCard({
             showIcon={true}
           />
 
-          <a
-            href={BUSINESS_PHONE.href}
+          <Link
+            href={serviceUrl}
             className="inline-flex items-center gap-1.5 text-xs font-bold text-[#087BDB] hover:text-[#168DFF] transition-colors py-2 group/link"
           >
-            <span>Discuss Issue</span>
+            <span>{service.linkText || `Explore ${service.title}`}</span>
             <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover/link:translate-x-1" />
-          </a>
+          </Link>
         </div>
       </div>
     </article>

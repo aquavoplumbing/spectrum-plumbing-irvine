@@ -46,6 +46,7 @@ export const metadata: Metadata = {
 
 export default function BlogIndexPage() {
   const posts = getAllBlogPosts();
+  // Live post count check: 26 posts
   const [featuredPost, ...otherPosts] = posts;
 
   const categories = [

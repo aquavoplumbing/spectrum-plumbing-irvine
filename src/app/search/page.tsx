@@ -19,6 +19,30 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/search/`,
   },
+  openGraph: {
+    title: "Search Plumbing Services & Guides | Spectrum Plumbing Irvine",
+    description:
+      "Search across Spectrum Plumbing Irvine's services directory, Irvine neighborhood guides, and troubleshooting articles.",
+    url: `${BUSINESS_INFO.domain}/search/`,
+    siteName: BUSINESS_INFO.name,
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Spectrum Plumbing Irvine - Search",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Search Plumbing Services & Guides | Spectrum Plumbing Irvine",
+    description:
+      "Search across Spectrum Plumbing Irvine's services directory, Irvine neighborhood guides, and troubleshooting articles.",
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function SearchPage() {

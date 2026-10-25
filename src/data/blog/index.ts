@@ -7,6 +7,21 @@ import { earthquakeGasShutOffValvesPost } from "./earthquake-gas-shut-off-valves
 import { howToShutOffMainWaterValvePost } from "./how-to-shut-off-main-water-valve-irvine";
 import { garbageDisposalHummingPost } from "./garbage-disposal-humming-jammed-fix";
 import { commercialPlumbingBackflowPost } from "./commercial-plumbing-backflow-testing-irvine";
+import { pexVsCopperRepipePost } from "./pex-vs-copper-repipe-irvine";
+import { repipeCostOrangeCountyPost } from "./repipe-cost-orange-county";
+import { failedPrvSymptomsPost } from "./failed-prv-symptoms-irvine";
+import { waterHammerBangingPipesPost } from "./water-hammer-banging-pipes-causes-fix";
+import { saltVsSaltFreeSoftenerPost } from "./salt-vs-salt-free-water-softener-irvine";
+import { reverseOsmosisVsWholeHousePost } from "./reverse-osmosis-vs-whole-house-filtration";
+import { treeRootsSewerLinePost } from "./tree-roots-sewer-line-signs-solutions";
+import { toiletGurglingShowerDrainPost } from "./toilet-gurgling-shower-drain-causes";
+import { sewerCameraInspectionBuyingHomePost } from "./sewer-camera-inspection-buying-home-irvine";
+import { waterHeaterLeakingFromBottomPost } from "./water-heater-leaking-from-bottom";
+import { tankVsTanklessWaterHeaterPost } from "./tank-vs-tankless-water-heater-irvine";
+import { tanklessColdWaterSandwichPost } from "./tankless-cold-water-sandwich-effect-fix";
+import { toiletGhostFlushingPost } from "./toilet-keeps-running-ghost-flushing-fix";
+import { lowWaterPressureSingleFaucetPost } from "./low-water-pressure-single-faucet-shower";
+import { outdoorGasLineBbqPost } from "./outdoor-gas-line-installation-bbq-fire-pit-irvine";
 import { BUSINESS_INFO } from "@/config/business";
 
 // Additional high-intent educational articles for the blog index and related cards
@@ -369,6 +384,21 @@ export const ALL_BLOG_POSTS: BlogPost[] = [
   whyDrainsKeepCloggingPost,
   waterHeaterNotHeatingPost,
   irvineHardWaterPost,
+  pexVsCopperRepipePost,
+  repipeCostOrangeCountyPost,
+  failedPrvSymptomsPost,
+  waterHammerBangingPipesPost,
+  saltVsSaltFreeSoftenerPost,
+  reverseOsmosisVsWholeHousePost,
+  treeRootsSewerLinePost,
+  toiletGurglingShowerDrainPost,
+  sewerCameraInspectionBuyingHomePost,
+  waterHeaterLeakingFromBottomPost,
+  tankVsTanklessWaterHeaterPost,
+  tanklessColdWaterSandwichPost,
+  toiletGhostFlushingPost,
+  lowWaterPressureSingleFaucetPost,
+  outdoorGasLineBbqPost,
 ];
 
 export const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = ALL_BLOG_POSTS.reduce(
@@ -411,4 +441,19 @@ export {
   howToShutOffMainWaterValvePost,
   garbageDisposalHummingPost,
   commercialPlumbingBackflowPost,
+  pexVsCopperRepipePost,
+  repipeCostOrangeCountyPost,
+  failedPrvSymptomsPost,
+  waterHammerBangingPipesPost,
+  saltVsSaltFreeSoftenerPost,
+  reverseOsmosisVsWholeHousePost,
+  treeRootsSewerLinePost,
+  toiletGurglingShowerDrainPost,
+  sewerCameraInspectionBuyingHomePost,
+  waterHeaterLeakingFromBottomPost,
+  tankVsTanklessWaterHeaterPost,
+  tanklessColdWaterSandwichPost,
+  toiletGhostFlushingPost,
+  lowWaterPressureSingleFaucetPost,
+  outdoorGasLineBbqPost,
 };

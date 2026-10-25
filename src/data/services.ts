@@ -8,6 +8,7 @@ export interface ServiceItem {
   anchor: string;
   image: string;
   iconName: "Flame" | "Droplets" | "Zap" | "Activity" | "ShieldAlert" | "GitBranch" | "Search" | "Wrench";
+  linkText?: string;
 }
 
 export const SERVICES_DATA: ServiceItem[] = [
@@ -27,6 +28,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-emergency",
     image: "/images/copper-pipe-repair.jpg",
     iconName: "ShieldAlert",
+    linkText: "Explore Emergency Plumbing",
   },
   {
     id: "drain-cleaning-irvine-ca",
@@ -44,6 +46,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-drain",
     image: "/images/drain-cleaning-equipment.jpg",
     iconName: "Droplets",
+    linkText: "Explore Drain Cleaning",
   },
   {
     id: "water-heater-repair-irvine-ca",
@@ -61,6 +64,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-water-heater",
     image: "/images/water-heater-diagnostic.jpg",
     iconName: "Flame",
+    linkText: "Explore Water Heater Care",
   },
   {
     id: "leak-detection-irvine-ca",
@@ -78,6 +82,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-leak",
     image: "/images/leak-detection-acoustic.jpg",
     iconName: "Search",
+    linkText: "Explore Leak Detection",
   },
   {
     id: "slab-leak-repair-irvine-ca",
@@ -95,6 +100,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-slab",
     image: "/images/kitchen-sink-repair.jpg",
     iconName: "Activity",
+    linkText: "Explore Slab Leak Repair",
   },
   {
     id: "sewer-line-repair-irvine-ca",
@@ -112,6 +118,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-sewer",
     image: "/images/sewer-camera-inspection.jpg",
     iconName: "GitBranch",
+    linkText: "Explore Sewer Line Repair",
   },
   {
     id: "water-softener-installation-irvine-ca",
@@ -129,6 +136,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-softener",
     image: "/images/water-softener-system.jpg",
     iconName: "Droplets",
+    linkText: "Explore Water Softeners",
   },
   {
     id: "backflow-testing-irvine-ca",
@@ -146,6 +154,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-backflow",
     image: "/images/backflow-preventer-valve.jpg",
     iconName: "Wrench",
+    linkText: "Explore Backflow Testing",
   },
   {
     id: "sump-pump-repair-irvine-ca",
@@ -163,6 +172,7 @@ export const SERVICES_DATA: ServiceItem[] = [
     anchor: "#services-sump",
     image: "/images/sump-pump-installation.jpg",
     iconName: "Activity",
+    linkText: "Explore Sump Pump Systems",
   },
 ];
 
