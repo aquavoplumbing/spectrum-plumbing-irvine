@@ -10,6 +10,7 @@ import { ProcessSection } from "@/components/home/ProcessSection";
 import { ServiceAreasSection } from "@/components/home/ServiceAreasSection";
 import { PlumbingInsights } from "@/components/home/PlumbingInsights";
 import { CustomerProof } from "@/components/home/CustomerProof";
+import { EditorialReviewStrip } from "@/components/home/EditorialReviewStrip";
 import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { Footer } from "@/components/layout/Footer";
@@ -65,10 +66,13 @@ export default function HomePage() {
         {/* Section 10: Verified Case Studies & Honest Service Standards */}
         <CustomerProof />
 
-        {/* Section 11: Accessible FAQ Accordion */}
+        {/* Section 11: E-E-A-T Editorial Standards & Direct Scheduling Strip */}
+        <EditorialReviewStrip />
+
+        {/* Section 12: Accessible FAQ Accordion */}
         <FAQSection />
 
-        {/* Section 12: Final High-Impact Conversion Section */}
+        {/* Section 13: Final High-Impact Conversion Section */}
         <FinalCTA />
       </main>
 

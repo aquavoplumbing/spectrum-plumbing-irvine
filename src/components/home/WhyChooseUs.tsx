@@ -32,8 +32,8 @@ const DEFAULT_BENEFITS = [
     icon: PhoneCall,
     title: "Direct Master Plumber Telephony",
     description:
-      "No waiting for email replies or filling out 10-step online lead forms. Call (949) 539-8503 to speak immediately with someone who understands residential plumbing.",
-    highlight: "Zero Phone Trees",
+      "No waiting for email replies or filling out 10-step online forms. Call (949) 539-8503 to schedule any work and speak immediately with someone who understands residential plumbing.",
+    highlight: "Call to Schedule",
   },
   {
     icon: Layers,

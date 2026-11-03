@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import {
   Droplet,
   Clock,
@@ -308,18 +309,18 @@ export function PlumbingProblems({
                 {/* Conversion Action Footer */}
                 <div className="pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 mt-4">
                   <div>
-                    <span className="text-xs text-[#94A3B8]">Specialized Service:</span>
-                    <a
+                    <span className="text-xs text-[#94A3B8]">Specialized Service Guide:</span>
+                    <Link
                       href={activeProblem.serviceAnchor}
                       className="block text-sm font-bold text-[#38BDF8] hover:text-white hover:underline transition-colors"
                     >
-                      {activeProblem.relevantService}
-                    </a>
+                      {activeProblem.relevantService} &rarr;
+                    </Link>
                   </div>
 
                   <PhoneCTA
                     placement={`problem_panel_${activeProblem.id}`}
-                    label={`Call About ${activeProblem.title}`}
+                    label={`Call to Schedule Work • ${BUSINESS_PHONE.display}`}
                     variant="hero"
                     className="w-full sm:w-auto py-3 px-6 text-xs font-bold shadow-xl shadow-[#168DFF]/30 btn-3d"
                     showIcon={true}
@@ -467,10 +468,20 @@ export function PlumbingProblems({
                 {activeProblem.recommendedNextStep}
               </div>
 
-              {/* Call CTA Button */}
+              {/* Service Deep Link */}
+              <div className="pt-2">
+                <Link
+                  href={activeProblem.serviceAnchor}
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#38BDF8] hover:underline"
+                >
+                  <span>Explore {activeProblem.relevantService} Guide &rarr;</span>
+                </Link>
+              </div>
+
+              {/* Call to Schedule Work CTA Button */}
               <PhoneCTA
                 placement={`mobile_problem_${activeProblem.id}`}
-                label={`Call About ${activeProblem.title}`}
+                label={`Call to Schedule Work • ${BUSINESS_PHONE.display}`}
                 variant="hero"
                 className="w-full min-h-[46px] py-3 text-xs font-bold btn-3d shadow-xl shadow-[#168DFF]/30 mt-2"
                 showIcon={true}

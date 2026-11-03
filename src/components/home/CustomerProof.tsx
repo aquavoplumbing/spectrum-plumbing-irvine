@@ -1,7 +1,9 @@
 import React from "react";
-import { CheckCircle2, ShieldCheck, MapPin } from "lucide-react";
+import Link from "next/link";
+import { CheckCircle2, ShieldCheck, MapPin, ArrowRight } from "lucide-react";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { PhoneCTA } from "@/components/shared/PhoneCTA";
+import { BUSINESS_PHONE } from "@/config/business";
 
 import { ServiceScenario } from "@/types/service";
 
@@ -59,48 +61,66 @@ export function CustomerProof({
 
         {/* Real Service Scenario Cards in 3D Bento Layout */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14 items-stretch">
-          {displayScenarios.map((item, index) => (
-            <div
-              key={index}
-              className="p-8 rounded-3xl bg-white border border-slate-200/90 bento-card-3d card-sheen transition-all duration-300 flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between gap-2 mb-4">
-                  <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-extrabold bg-[#F0F7FF] text-[#087BDB] border border-[#168DFF]/20">
-                    <MapPin className="w-3 h-3 text-[#168DFF]" />
-                    <span>{item.village}, Irvine</span>
-                  </span>
-                  <span className="text-xs font-mono font-bold text-slate-300">
-                    CASE 0{index + 1}
-                  </span>
+          {displayScenarios.map((item, index) => {
+            const villageSlug = item.village.toLowerCase().replace(/\s+/g, "-");
+            const areaUrl = `/service-areas/${villageSlug}/`;
+
+            return (
+              <div
+                key={index}
+                className="p-8 rounded-3xl bg-white border border-slate-200/90 bento-card-3d card-sheen transition-all duration-300 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <Link
+                      href={areaUrl}
+                      className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-extrabold bg-[#F0F7FF] text-[#087BDB] hover:bg-[#168DFF] hover:text-white transition-colors border border-[#168DFF]/20"
+                    >
+                      <MapPin className="w-3 h-3" />
+                      <span>{item.village}, Irvine &rarr;</span>
+                    </Link>
+                    <span className="text-xs font-mono font-bold text-slate-300">
+                      CASE 0{index + 1}
+                    </span>
+                  </div>
+
+                  <h3 className="text-lg sm:text-xl font-bold font-heading text-[#0F172A] mb-4 leading-snug">
+                    {item.title}
+                  </h3>
+
+                  <div className="space-y-3.5 text-xs leading-relaxed text-[#475569] mb-6">
+                    <div className="p-3.5 rounded-2xl bg-[#F8FAFC] border border-slate-200/70">
+                      <strong className="text-[#0F172A] block mb-1 uppercase tracking-wide text-[10px]">
+                        Reported Symptom:
+                      </strong>
+                      <p className="text-xs text-[#334155]">{item.scenario}</p>
+                    </div>
+                    <div className="p-3.5 rounded-2xl bg-[#F0F7FF]/70 border border-[#168DFF]/20">
+                      <strong className="text-[#087BDB] block mb-1 uppercase tracking-wide text-[10px]">
+                        Diagnostic & Resolution:
+                      </strong>
+                      <p className="text-xs text-[#1E293B]">{item.resolution}</p>
+                    </div>
+                  </div>
                 </div>
 
-                <h3 className="text-lg sm:text-xl font-bold font-heading text-[#0F172A] mb-4 leading-snug">
-                  {item.title}
-                </h3>
+                <div>
+                  <div className="pt-4 border-t border-slate-100 flex items-start gap-2 text-xs text-[#0F172A] bg-emerald-50/60 border border-emerald-500/20 p-3.5 rounded-2xl mb-4">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+                    <span className="font-semibold text-emerald-950">{item.keyTakeaway}</span>
+                  </div>
 
-                <div className="space-y-3.5 text-xs leading-relaxed text-[#475569] mb-6">
-                  <div className="p-3.5 rounded-2xl bg-[#F8FAFC] border border-slate-200/70">
-                    <strong className="text-[#0F172A] block mb-1 uppercase tracking-wide text-[10px]">
-                      Reported Symptom:
-                    </strong>
-                    <p className="text-xs text-[#334155]">{item.scenario}</p>
-                  </div>
-                  <div className="p-3.5 rounded-2xl bg-[#F0F7FF]/70 border border-[#168DFF]/20">
-                    <strong className="text-[#087BDB] block mb-1 uppercase tracking-wide text-[10px]">
-                      Diagnostic & Resolution:
-                    </strong>
-                    <p className="text-xs text-[#1E293B]">{item.resolution}</p>
-                  </div>
+                  <Link
+                    href={areaUrl}
+                    className="inline-flex items-center gap-1 text-xs font-bold text-[#087BDB] hover:underline"
+                  >
+                    <span>View {item.village} local plumbing details</span>
+                    <ArrowRight className="w-3 h-3" />
+                  </Link>
                 </div>
               </div>
-
-              <div className="pt-4 border-t border-slate-100 flex items-start gap-2 text-xs text-[#0F172A] bg-emerald-50/60 border border-emerald-500/20 p-3.5 rounded-2xl">
-                <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0 mt-0.5" />
-                <span className="font-semibold text-emerald-950">{item.keyTakeaway}</span>
-              </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Truth in Advertising & Service Standard Banner */}
@@ -114,14 +134,14 @@ export function CustomerProof({
                 Our Commitment to Honest, Transparent Service
               </h4>
               <p className="text-xs sm:text-sm text-[#94A3B8] mt-2 max-w-2xl leading-relaxed">
-                We believe in straightforward communication. We do not publish fabricated star ratings or fake stock testimonials. When you call (949) 539-8503, you get realistic guidance and direct referral to licensed, insured independent plumbing providers.
+                We believe in straightforward communication. We do not publish fabricated star ratings or fake stock testimonials. When you call (949) 539-8503, you speak directly with experienced plumbing professionals ready to diagnose symptoms and schedule your work.
               </p>
             </div>
           </div>
 
           <PhoneCTA
             placement="customer_proof"
-            label="Call (949) 539-8503"
+            label={`Call to Schedule • ${BUSINESS_PHONE.display}`}
             variant="hero"
             className="w-full md:w-auto text-xs py-4 px-8 whitespace-nowrap shadow-xl shadow-[#168DFF]/30 btn-3d"
             showIcon={true}

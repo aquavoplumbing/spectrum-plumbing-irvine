@@ -16,8 +16,8 @@ export function FinalCTA({
   eyebrow = "Irvine, California Support • Live Phone Connection",
   heading,
   highlightText,
-  description = "Speak with someone about your plumbing issue and available service options in Irvine, California. We connect you directly with knowledgeable local trade specialists without delay.",
-  ctaText = `Call Now — ${BUSINESS_PHONE.display}`,
+  description = "Speak directly with local plumbing specialists to discuss your issue and schedule any plumbing work, diagnostic inspection, or emergency dispatch in Irvine, California.",
+  ctaText = `Call to Schedule Any Work • ${BUSINESS_PHONE.display}`,
   placement = "final_closing_cta",
 }: FinalCTAProps = {}) {
   return (

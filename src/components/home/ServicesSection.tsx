@@ -1,10 +1,11 @@
 import React from "react";
+import Link from "next/link";
 import { SERVICES_DATA } from "@/data/services";
 import { ServiceCard } from "@/components/shared/ServiceCard";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { PhoneCTA } from "@/components/shared/PhoneCTA";
 import { BUSINESS_PHONE } from "@/config/business";
-import { PhoneCall, Zap } from "lucide-react";
+import { PhoneCall, Zap, Wrench, ArrowRight } from "lucide-react";
 
 export function ServicesSection() {
   return (
@@ -35,6 +36,18 @@ export function ServicesSection() {
           ))}
         </div>
 
+        {/* View All 18 Services Hub Link */}
+        <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 text-center">
+          <Link
+            href="/services/"
+            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 text-[#0F172A] border-2 border-slate-200 hover:border-[#168DFF] font-bold text-sm shadow-sm hover:shadow-md transition-all group"
+          >
+            <Wrench className="w-4 h-4 text-[#168DFF]" />
+            <span>Explore All 18 Dedicated Plumbing Services</span>
+            <ArrowRight className="w-4 h-4 text-[#168DFF] transition-transform group-hover:translate-x-1" />
+          </Link>
+        </div>
+
         {/* Bottom 3D Elevated Call Banner */}
         <div className="mt-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-[#030C17] via-[#051426] to-[#09223D] text-white border border-cyan-400/25 shadow-2xl flex flex-col lg:flex-row items-center justify-between gap-8 text-center lg:text-left relative overflow-hidden card-sheen">
           {/* Subtle Ambient Radial Glow */}
@@ -47,13 +60,13 @@ export function ServicesSection() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300 text-[11px] font-bold uppercase tracking-wider mb-2 border border-cyan-400/20">
                 <Zap className="w-3.5 h-3.5" />
-                <span>Instant Phone Triage</span>
+                <span>Call to Schedule Work</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
-                Need Help Diagnosing Your Specific Plumbing Symptom?
+                Need Help Diagnosing or Scheduling Your Plumbing Repair?
               </h3>
               <p className="text-sm text-[#94A3B8] mt-1.5 max-w-xl leading-relaxed">
-                From water pressure regulators and angle stops to fixture replacements, call our Irvine line directly to discuss your setup.
+                From water pressure regulators and slab leaks to tankless water heaters and drain clearing, call our Irvine dispatch line directly to schedule any work.
               </p>
             </div>
           </div>
@@ -61,13 +74,13 @@ export function ServicesSection() {
           <div className="relative z-10 w-full lg:w-auto flex flex-col items-center sm:items-end">
             <PhoneCTA
               placement="services_bottom_banner"
-              label={`Call ${BUSINESS_PHONE.display}`}
+              label={`Call to Schedule • ${BUSINESS_PHONE.display}`}
               variant="hero"
               className="w-full sm:w-auto text-sm py-4 px-8 font-bold whitespace-nowrap shadow-xl shadow-[#168DFF]/30 btn-3d"
               showIcon={true}
             />
             <span className="text-[11px] text-[#94A3B8] mt-2">
-              Direct master plumber consultation • No wait time
+              Direct telephone scheduling • Zero automated phone trees
             </span>
           </div>
         </div>

@@ -85,18 +85,18 @@ export function HeroSection() {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-[#CBD5E1] leading-relaxed max-w-2xl mb-8 font-normal">
-              Direct telephone triage for Irvine residential systems. From non-invasive acoustic slab leak scans and copper repiping to tankless water heaters and sewer restoration, call to discuss your symptoms directly with an experienced local specialist.
+              Direct telephone triage and dispatch for Irvine residences. From non-invasive acoustic slab leak scans and copper repiping to tankless water heaters and drain clearing, call (949) 539-8503 to discuss symptoms and schedule any plumbing work directly with an experienced local specialist.
             </p>
 
             {/* Primary CTA & Secondary Interaction */}
             <div className="w-full sm:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
               <PhoneCTA
                 placement="hero_primary"
-                label={`Call ${BUSINESS_PHONE.display}`}
+                label={`Call to Schedule • ${BUSINESS_PHONE.display}`}
                 variant="hero"
                 className="w-full sm:w-auto shadow-2xl shadow-[#168DFF]/40 hover:shadow-[#38BDF8]/60 text-lg py-4 px-8 btn-3d"
                 showIcon={true}
-                subtext="Direct Phone Assistance • Zero Automated Phone Trees"
+                subtext="Call to Schedule Any Work • Zero Automated Phone Trees"
               />
 
               <a

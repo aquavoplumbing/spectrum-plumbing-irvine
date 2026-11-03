@@ -20,15 +20,15 @@ export function MidPageCTA({
   eyebrow = "Direct Irvine Phone Line • Immediate Response",
   heading,
   highlightText,
-  description = "Call to discuss your plumbing issue and explore available assistance in Irvine. We connect you directly with knowledgeable local trade specialists without waiting in phone queues.",
-  ctaText = `Call ${BUSINESS_PHONE.display}`,
+  description = "Call to discuss your plumbing issue and schedule any work directly with Irvine specialists. We connect you immediately with knowledgeable local technicians without waiting in phone queues.",
+  ctaText = `Call to Schedule • ${BUSINESS_PHONE.display}`,
   image = "/images/copper-pipe-repair.jpg",
   imageAlt = "Plumbing craftsmanship and precision pipe connection in Irvine",
   placement = "mid_page_cta",
   bulletPoints = [
+    "Call to schedule any work",
     "Zero forms to fill out",
-    "Direct phone consultation",
-    "Residential slab & copper expertise",
+    "Direct telephone dispatch",
   ],
 }: MidPageCTAProps = {}) {
   return (

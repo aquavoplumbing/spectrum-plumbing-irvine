@@ -34,9 +34,9 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Worn O-rings or deteriorated valve cartridges",
     ],
     relevantService: "Leak Detection & Pipe Repair",
-    serviceAnchor: "#services-leak",
+    serviceAnchor: "/services/leak-detection-irvine-ca/",
     recommendedNextStep:
-      "Place a bucket or towels beneath the active leak. Call to discuss the exact location and flow rate with a local plumbing specialist.",
+      "Place a bucket or towels beneath the active leak. Call (949) 539-8503 to schedule immediate acoustic detection and pipe repair.",
     safetyAdvice:
       "If water is spraying or pooling rapidly, immediately turn off the fixture angle stop valve or your home's main water shutoff valve.",
     image: "/images/copper-pipe-repair.jpg",
@@ -61,9 +61,9 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Downstream mainline sewer lateral accumulation",
     ],
     relevantService: "Professional Drain Cleaning",
-    serviceAnchor: "#services-drain",
+    serviceAnchor: "/services/drain-cleaning-irvine-ca/",
     recommendedNextStep:
-      "Avoid pouring caustic chemical drain cleaners that can corrode your plumbing. Call (949) 539-8503 to discuss mechanical drain clearing.",
+      "Avoid pouring caustic chemical drain cleaners that corrode Irvine copper and ABS pipes. Call (949) 539-8503 to schedule mechanical snaking or hydro-jetting.",
     image: "/images/drain-cleaning-equipment.jpg",
   },
   {
@@ -86,9 +86,9 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Degraded dip tube allowing cold water to bypass heating chamber",
     ],
     relevantService: "Water Heater Repair & Diagnostics",
-    serviceAnchor: "#services-water-heater",
+    serviceAnchor: "/services/water-heater-repair-irvine-ca/",
     recommendedNextStep:
-      "Check your circuit breaker panel or verify the gas supply valve is open. Call to review your water heater brand, age, and symptoms.",
+      "Check your breaker panel or confirm the gas shutoff valve is open. Call (949) 539-8503 to schedule diagnostic evaluation or emergency water heater replacement.",
     safetyAdvice:
       "If you smell natural gas or suspect a gas leak around the water heater, vacate the property immediately and contact your gas utility.",
     image: "/images/water-heater-diagnostic.jpg",
@@ -112,10 +112,10 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Active hidden pipe leak diverting water supply",
       "Municipal water utility line maintenance or regulator failure",
     ],
-    relevantService: "Pressure Regulator & Leak Assessment",
-    serviceAnchor: "#services-leak",
+    relevantService: "Pressure Regulator & Water Line Repair",
+    serviceAnchor: "/services/water-line-repair-irvine-ca/",
     recommendedNextStep:
-      "Test both hot and cold taps across different rooms. If pressure is low everywhere, call to consult on pressure regulator diagnostics.",
+      "Test both hot and cold taps across different rooms. If pressure is low everywhere, call (949) 539-8503 to schedule pressure regulator testing and calibration.",
     image: "/images/hero-pipes-3d.jpg",
   },
   {
@@ -138,9 +138,9 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Partial blockage in toilet trapway or venting stack",
     ],
     relevantService: "Toilet Repair & Snaking Services",
-    serviceAnchor: "#services-drain",
+    serviceAnchor: "/services/toilet-repair-irvine-ca/",
     recommendedNextStep:
-      "If the bowl is rising, take off the tank lid and push down the flapper valve immediately to stop the flow of water into the bowl.",
+      "If the bowl is rising, take off the tank lid and push down the flapper valve immediately to stop the flow. Call (949) 539-8503 to schedule toilet rebuild or auger clearing.",
     safetyAdvice:
       "Locate the angle stop valve behind the toilet near the floor and turn it clockwise until it stops to cut the water supply.",
     image: "/images/kitchen-sink-repair.jpg",
@@ -164,10 +164,10 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Heavy accumulation of non-dispersible wipes or grease",
       "Sagging or bellied pipe section holding standing waste",
     ],
-    relevantService: "Sewer Line Camera Inspection",
-    serviceAnchor: "#services-sewer",
+    relevantService: "Sewer Line Camera Inspection & Repair",
+    serviceAnchor: "/services/sewer-line-repair-irvine-ca/",
     recommendedNextStep:
-      "Cease running washing machines, dishwashers, and showers immediately. Call (949) 539-8503 for priority mainline sewer guidance.",
+      "Cease running washing machines, dishwashers, and showers immediately. Call (949) 539-8503 to schedule priority sewer camera inspection and clearing.",
     safetyAdvice:
       "Avoid direct contact with wastewater. Keep pets and family members away from affected bathroom areas.",
     image: "/images/sewer-camera-inspection.jpg",
@@ -191,10 +191,10 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Excessive household water pressure accelerating pinhole leaks",
       "Seismic ground shifting settling beneath concrete foundations",
     ],
-    relevantService: "Electronic Slab Leak Detection",
-    serviceAnchor: "#services-slab",
+    relevantService: "Electronic Slab Leak Detection & Repair",
+    serviceAnchor: "/services/slab-leak-repair-irvine-ca/",
     recommendedNextStep:
-      "Check your water meter test dial. If the small triangle or wheel spins while no water is in use, call immediately to discuss non-invasive detection.",
+      "Check your water meter test dial. If the small indicator spins while all taps are off, call (949) 539-8503 immediately to schedule acoustic slab leak detection.",
     image: "/images/leak-detection-acoustic.jpg",
   },
   {
@@ -216,10 +216,10 @@ export const COMMON_PROBLEMS_DATA: ProblemItem[] = [
       "Excessive wear on ceramic disc cartridges",
       "Corrosion on braided stainless supply lines",
     ],
-    relevantService: "Fixture Repair & Replacement",
-    serviceAnchor: "#services-drain",
+    relevantService: "Faucet & Sink Fixture Repair",
+    serviceAnchor: "/services/faucet-and-sink-repair-irvine-ca/",
     recommendedNextStep:
-      "Take note of the fixture make and model if visible. Call to explore professional repair versus modern fixture replacement options.",
+      "Take note of the fixture make and model if visible. Call (949) 539-8503 to schedule professional fixture rebuild or replacement.",
     image: "/images/kitchen-sink-repair.jpg",
   },
 ];

@@ -1,5 +1,6 @@
 import React from "react";
-import { Compass, Radio } from "lucide-react";
+import Link from "next/link";
+import { Compass, Radio, MapPin, ArrowRight } from "lucide-react";
 import { SERVICE_AREAS_DATA } from "@/data/serviceAreas";
 import { AreaCard } from "@/components/shared/AreaCard";
 import { SectionHeading } from "@/components/shared/SectionHeading";
@@ -35,6 +36,18 @@ export function ServiceAreasSection() {
           ))}
         </div>
 
+        {/* Explore All Service Areas Hub Link */}
+        <div className="mt-12 flex justify-center text-center">
+          <Link
+            href="/service-areas/"
+            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 text-[#0F172A] border-2 border-slate-200 hover:border-[#168DFF] font-bold text-sm shadow-sm hover:shadow-md transition-all group"
+          >
+            <MapPin className="w-4 h-4 text-[#168DFF]" />
+            <span>Explore All 10 Irvine Neighborhood Service Hubs</span>
+            <ArrowRight className="w-4 h-4 text-[#168DFF] transition-transform group-hover:translate-x-1" />
+          </Link>
+        </div>
+
         {/* Section bottom banner */}
         <div className="mt-16 p-8 sm:p-10 rounded-3xl bg-gradient-to-r from-[#030C17] via-[#051426] to-[#09223D] text-white border border-cyan-400/25 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6 card-sheen">
           <div className="flex items-center gap-5 text-center md:text-left">
@@ -50,14 +63,14 @@ export function ServiceAreasSection() {
                 Located near Irvine or unincorporated Orange County?
               </h3>
               <p className="text-xs sm:text-sm text-[#94A3B8] mt-1">
-                We also connect homeowners in adjacent communities including Tustin, Newport Coast, and Costa Mesa.
+                We also connect homeowners in adjacent communities including Tustin, Newport Coast, and Costa Mesa. Call to schedule any residential work.
               </p>
             </div>
           </div>
 
           <PhoneCTA
             placement="service_areas_bottom"
-            label={`Call ${BUSINESS_PHONE.display}`}
+            label={`Call to Schedule • ${BUSINESS_PHONE.display}`}
             variant="hero"
             className="w-full md:w-auto text-sm py-4 px-8 font-bold whitespace-nowrap shadow-xl shadow-[#168DFF]/30 btn-3d"
             showIcon={true}
