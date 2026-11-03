@@ -1,17 +1,16 @@
 import React from "react";
-import { FAQS_DATA } from "@/data/faqs";
+import { FAQS_DATA, FAQItem } from "@/data/faqs";
 import { FAQAccordion } from "@/components/shared/FAQAccordion";
 import { PhoneCTA } from "@/components/shared/PhoneCTA";
 import { BUSINESS_PHONE } from "@/config/business";
 import { ServiceFAQ } from "@/types/service";
 import { PhoneCall, Sparkles } from "lucide-react";
 
-
 export interface FAQSectionProps {
   badge?: string;
   title?: React.ReactNode;
   subtitle?: string;
-  faqs?: ServiceFAQ[] | typeof FAQS_DATA;
+  faqs?: ServiceFAQ[] | FAQItem[];
   serviceName?: string;
   sidebarTitle?: string;
   sidebarText?: string;
@@ -22,11 +21,10 @@ export function FAQSection({
   title = <>Frequently Asked Questions <span className="gradient-text-accent">About Irvine Plumbing</span></>,
   subtitle = "Helpful answers to common homeowner questions regarding emergency repairs, water heaters, slab leak warning signs, and finding local plumbing assistance.",
   faqs,
-  serviceName = "Irvine Plumbing",
   sidebarTitle = "Have a Question Not Listed Here?",
   sidebarText = "Call our Irvine line directly to explain your situation, ask about technician availability, or request guidance on water shutoff valves.",
 }: FAQSectionProps = {}) {
-  const displayFaqs = (faqs && faqs.length > 0 ? faqs : FAQS_DATA) as any[];
+  const displayFaqs = (faqs && faqs.length > 0 ? faqs : FAQS_DATA) as FAQItem[];
 
   return (
     <section

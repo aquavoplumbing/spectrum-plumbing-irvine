@@ -42,6 +42,9 @@ next-env.d.ts
 
 # scratch & temporary previews
 scratch/
+.audit/
+*.zip
+*.tar.gz
 public/*_preview.png
 public/*_desktop_*.png
 public/*_mobile_*.png

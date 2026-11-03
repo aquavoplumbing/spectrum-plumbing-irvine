@@ -21,14 +21,11 @@ export function TableOfContents({
   className,
   isMobileDrawer = false,
 }: TableOfContentsProps) {
-  const [activeId, setActiveId] = useState<string>("");
+  const [activeId, setActiveId] = useState<string>(items[0]?.id || "");
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
   useEffect(() => {
     if (!items.length) return;
-
-    // Set first item active initially
-    setActiveId(items[0].id);
 
     let ticking = false;
 

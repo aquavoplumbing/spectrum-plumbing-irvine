@@ -58,6 +58,21 @@ const URL_LIST = [
   "https://spectrumplumbingirvine.com/blog/why-drains-keep-clogging/",
   "https://spectrumplumbingirvine.com/blog/water-heater-not-heating/",
   "https://spectrumplumbingirvine.com/blog/irvine-hard-water-plumbing/",
+  "https://spectrumplumbingirvine.com/blog/pex-vs-copper-repipe-irvine/",
+  "https://spectrumplumbingirvine.com/blog/repipe-cost-orange-county/",
+  "https://spectrumplumbingirvine.com/blog/failed-prv-symptoms-irvine/",
+  "https://spectrumplumbingirvine.com/blog/water-hammer-banging-pipes-causes-fix/",
+  "https://spectrumplumbingirvine.com/blog/salt-vs-salt-free-water-softener-irvine/",
+  "https://spectrumplumbingirvine.com/blog/reverse-osmosis-vs-whole-house-filtration/",
+  "https://spectrumplumbingirvine.com/blog/tree-roots-sewer-line-signs-solutions/",
+  "https://spectrumplumbingirvine.com/blog/toilet-gurgling-shower-drain-causes/",
+  "https://spectrumplumbingirvine.com/blog/sewer-camera-inspection-buying-home-irvine/",
+  "https://spectrumplumbingirvine.com/blog/water-heater-leaking-from-bottom/",
+  "https://spectrumplumbingirvine.com/blog/tank-vs-tankless-water-heater-irvine/",
+  "https://spectrumplumbingirvine.com/blog/tankless-cold-water-sandwich-effect-fix/",
+  "https://spectrumplumbingirvine.com/blog/toilet-keeps-running-ghost-flushing-fix/",
+  "https://spectrumplumbingirvine.com/blog/low-water-pressure-single-faucet-shower/",
+  "https://spectrumplumbingirvine.com/blog/outdoor-gas-line-installation-bbq-fire-pit-irvine/",
   "https://spectrumplumbingirvine.com/authors/spectrum-editorial-team/"
 ];
 

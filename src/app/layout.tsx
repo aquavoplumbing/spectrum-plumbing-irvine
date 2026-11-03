@@ -3,7 +3,7 @@ import Script from "next/script";
 import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { DEFAULT_SEO } from "@/config/seo";
-import { generateHomepageStructuredData } from "@/lib/structuredData";
+import { generateGlobalStructuredData } from "@/lib/structuredData";
 
 const outfitFont = Outfit({
   subsets: ["latin"],
@@ -26,7 +26,7 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const structuredData = generateHomepageStructuredData();
+  const structuredData = generateGlobalStructuredData();
 
   return (
     <html

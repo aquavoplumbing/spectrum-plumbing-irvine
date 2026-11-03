@@ -1,6 +1,6 @@
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 
-export function generateHomepageStructuredData() {
+export function generateGlobalStructuredData() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -47,6 +47,10 @@ export function generateHomepageStructuredData() {
     inLanguage: "en-US",
   };
 
+  return [organizationSchema, websiteSchema];
+}
+
+export function generateHomepageStructuredData() {
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -135,7 +139,7 @@ export function generateHomepageStructuredData() {
     },
   };
 
-  return [organizationSchema, websiteSchema, webPageSchema, serviceSchema];
+  return [webPageSchema, serviceSchema];
 }
 
 import { ServicePageData } from "@/types/service";
@@ -157,7 +161,7 @@ export function generateServiceStructuredData(service: ServicePageData) {
         "@type": "ListItem",
         position: 2,
         name: "Services",
-        item: `${BUSINESS_INFO.domain}/#services`,
+        item: `${BUSINESS_INFO.domain}/services/`,
       },
       {
         "@type": "ListItem",
@@ -405,7 +409,7 @@ export function generateBlogPostStructuredData(post: BlogPost) {
       url: BUSINESS_INFO.domain,
       logo: {
         "@type": "ImageObject",
-        url: `${BUSINESS_INFO.domain}/images/hero-pipes-3d.jpg`,
+        url: `${BUSINESS_INFO.domain}/logo.png`,
       },
     },
     articleSection: post.category,

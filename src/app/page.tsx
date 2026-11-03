@@ -14,10 +14,22 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { FinalCTA } from "@/components/home/FinalCTA";
 import { Footer } from "@/components/layout/Footer";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
+import { generateHomepageStructuredData } from "@/lib/structuredData";
 
 export default function HomePage() {
+  const homepageSchemas = generateHomepageStructuredData();
+
   return (
     <div className="flex flex-col min-h-screen">
+      {/* Homepage Specific Structured Data */}
+      {homepageSchemas.map((schema, index) => (
+        <script
+          key={index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
+
       {/* Global Sticky Header */}
       <Header />
 
