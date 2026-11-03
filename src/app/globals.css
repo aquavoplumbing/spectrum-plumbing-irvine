@@ -8,6 +8,8 @@
 
 @layer base {
   :root {
+    --font-heading: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     --navy-obsidian: #030C17;
     --navy-dark: #051426;
     --navy-surface: #09223D;
