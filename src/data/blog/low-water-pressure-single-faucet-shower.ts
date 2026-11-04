@@ -70,7 +70,7 @@ export const lowWaterPressureSingleFaucetPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Low Water Pressure in Only One Faucet? Irvine Diagnostic Guide | Spectrum Plumbing",
+    title: "Low Water Pressure in One Faucet?",
     description:
       "Weak flow in a single sink or shower in Irvine? Step-by-step diagnostic guide to clean mineral-choked aerators, replace shower cartridges, and restore pressure.",
     canonical: `${BUSINESS_INFO.domain}/blog/low-water-pressure-single-faucet-shower/`,

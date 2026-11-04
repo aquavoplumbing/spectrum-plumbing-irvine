@@ -7,16 +7,17 @@ import { Footer } from "@/components/layout/Footer";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Terms of Use | Spectrum Plumbing Irvine",
+  title: "Terms of Use",
   description:
     "Review the terms and conditions governing the use of Spectrum Plumbing Irvine's website, referral directory, and informational content.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/terms-of-use/`,
   },
   openGraph: {
-    title: "Terms of Use | Spectrum Plumbing Irvine",
+    title: "Terms of Use | Spectrum Plumbing",
     description:
       "Review the terms and conditions governing the use of Spectrum Plumbing Irvine's website, referral directory, and informational content.",
     url: `${BUSINESS_INFO.domain}/terms-of-use/`,
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Terms of Use | Spectrum Plumbing Irvine",
+    title: "Terms of Use | Spectrum Plumbing",
     description:
       "Review the terms and conditions governing the use of Spectrum Plumbing Irvine's website, referral directory, and informational content.",
     images: ["/og-image.jpg"],
@@ -63,8 +64,20 @@ export default function TermsOfUsePage() {
     { id: "contact-information", title: "12. Contact Information" },
   ];
 
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/terms-of-use/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Terms of Use", url: `${BUSINESS_INFO.domain}/terms-of-use/` },
+    ]
+  );
+
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Header />
 
       <main id="main-content" className="flex-1 py-14 md:py-20">
@@ -78,6 +91,7 @@ export default function TermsOfUsePage() {
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Terms &amp; Conditions"
             title={
               <>

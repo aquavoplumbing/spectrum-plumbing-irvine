@@ -12,7 +12,7 @@ export const quailHillLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Quail Hill, Irvine | Spectrum Plumbing",
+    title: "Plumbers in Quail Hill, Irvine, CA",
     description:
       "Trusted plumbing services in Quail Hill, Irvine. Water pressure regulator replacement, water heater repair, slab leak detection, and drain cleaning. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/quail-hill/`,

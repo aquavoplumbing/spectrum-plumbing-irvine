@@ -87,7 +87,7 @@ export const signsOfASlabLeakPost: BlogPost = {
     },
   ],
   seo: {
-    title: "7 Warning Signs of a Slab Leak in Your Irvine Home | Spectrum Plumbing",
+    title: "7 Signs of an Under-Slab Leak",
     description:
       "Learn how to recognize hidden slab leak symptoms in Irvine homes. Expert guide covering warm floor spots, water meter tests, repair options, and Orange County soil risks.",
     canonical: `${BUSINESS_INFO.domain}/blog/signs-of-a-slab-leak/`,

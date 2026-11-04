@@ -6,7 +6,7 @@ export const emergencyPlumbingData: ServicePageData = {
   primaryKeyword: "Emergency Plumber Irvine, CA",
   badge: "Immediate Telephone Priority",
   seo: {
-    title: "Emergency Plumber Irvine, CA | Spectrum Plumbing",
+    title: "24/7 Emergency Plumber Irvine, CA",
     description:
       "Active water leak, burst pipe, or severe sewer backup in Irvine? Connect immediately by phone for damage mitigation advice and urgent plumbing assistance. Call (949) 539-8503 now.",
     canonical: "https://spectrumplumbingirvine.com/services/emergency-plumbing-irvine-ca/",

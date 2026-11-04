@@ -6,7 +6,7 @@ export const leakDetectionData: ServicePageData = {
   primaryKeyword: "Leak Detection in Irvine, CA",
   badge: "Non-Invasive Electronic Locating",
   seo: {
-    title: "Leak Detection in Irvine, CA | Spectrum Plumbing",
+    title: "Water Leak Detection Irvine, CA",
     description:
       "Unexplained water bill spikes, warm floor patches, or sound of running water in Irvine? Non-invasive acoustic, thermal, and electronic leak detection. Call (949) 539-8503 for phone assistance.",
     canonical: "https://spectrumplumbingirvine.com/services/leak-detection-irvine-ca/",

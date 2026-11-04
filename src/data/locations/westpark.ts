@@ -12,7 +12,7 @@ export const westparkLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Westpark, Irvine | Spectrum Plumbing",
+    title: "Plumbers in Westpark, Irvine, CA",
     description:
       "Expert plumbing services in Westpark, Irvine. Pressure regulator replacement, slab leak detection, water heater service, and drain cleaning. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/westpark/`,

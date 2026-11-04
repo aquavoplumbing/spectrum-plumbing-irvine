@@ -6,7 +6,7 @@ export const pipeRepairAndRepipingData: ServicePageData = {
   primaryKeyword: "Pipe Repair and Repiping Irvine, CA",
   badge: "Whole-Home PEX & Copper Upgrades",
   seo: {
-    title: "Pipe Repair and Repiping Irvine, CA | Spectrum Plumbing",
+    title: "Repiping & Pipe Repair Irvine, CA",
     description:
       "Recurring pinhole leaks, rusty water, or low pressure in Irvine? Whole-home PEX-A expansion repiping and precision copper pipe repairs. Call (949) 539-8503 for phone guidance.",
     canonical: "https://spectrumplumbingirvine.com/services/pipe-repair-and-repiping-irvine-ca/",

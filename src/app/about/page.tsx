@@ -32,7 +32,7 @@ import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 import { SERVICES_DATA } from "@/data/services";
 
 export const metadata: Metadata = {
-  title: "About Us | Spectrum Plumbing Irvine",
+  title: "About Our Irvine Plumbing Team",
   description:
     "Learn how Spectrum Plumbing Irvine connects Irvine residents and property owners with experienced, independent plumbing professionals. Transparent phone-first assistance.",
   alternates: {

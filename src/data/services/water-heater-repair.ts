@@ -6,7 +6,7 @@ export const waterHeaterRepairData: ServicePageData = {
   primaryKeyword: "Water Heater Repair Irvine, CA",
   badge: "Tank & Conventional Diagnostics",
   seo: {
-    title: "Water Heater Repair Irvine, CA | Spectrum Plumbing",
+    title: "Water Heater Repair Irvine, CA",
     description:
       "No hot water, rumbling tanks, or leaking water heaters in Irvine? Explore diagnostic troubleshooting, element repairs, and sediment flushing. Call (949) 539-8503 for direct phone assistance.",
     canonical: "https://spectrumplumbingirvine.com/services/water-heater-repair-irvine-ca/",

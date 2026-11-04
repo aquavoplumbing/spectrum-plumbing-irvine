@@ -7,9 +7,10 @@ import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { SearchClient } from "./SearchClient";
 import { BUSINESS_INFO } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Search Plumbing Services & Guides | Spectrum Plumbing Irvine",
+  title: "Search Services & Guides",
   description:
     "Search across Spectrum Plumbing Irvine's services directory, Irvine neighborhood guides, troubleshooting articles, and FAQs.",
   robots: {
@@ -20,7 +21,7 @@ export const metadata: Metadata = {
     canonical: `${BUSINESS_INFO.domain}/search/`,
   },
   openGraph: {
-    title: "Search Plumbing Services & Guides | Spectrum Plumbing Irvine",
+    title: "Search Services & Guides | Spectrum Plumbing",
     description:
       "Search across Spectrum Plumbing Irvine's services directory, Irvine neighborhood guides, and troubleshooting articles.",
     url: `${BUSINESS_INFO.domain}/search/`,
@@ -46,8 +47,20 @@ export const metadata: Metadata = {
 };
 
 export default function SearchPage() {
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/search/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Search", url: `${BUSINESS_INFO.domain}/search/` },
+    ]
+  );
+
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Header />
 
       <main id="main-content" className="flex-1 py-12 md:py-20">
@@ -61,6 +74,7 @@ export default function SearchPage() {
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Instant Site Search"
             title={
               <>

@@ -70,7 +70,7 @@ export const sewerCameraInspectionBuyingHomePost: BlogPost = {
     },
   ],
   seo: {
-    title: "Sewer Camera Inspection for Irvine Home Buyers | Spectrum Plumbing",
+    title: "Sewer Camera Inspection Guide",
     description:
       "Buying a home in Irvine? Learn why a sewer camera inspection is essential during escrow, what hidden flaws it reveals, and how to negotiate seller credits.",
     canonical: `${BUSINESS_INFO.domain}/blog/sewer-camera-inspection-buying-home-irvine/`,

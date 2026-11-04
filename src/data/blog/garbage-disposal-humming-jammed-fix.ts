@@ -76,7 +76,7 @@ export const garbageDisposalHummingPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Garbage Disposal Humming? How to Unjam & Reset | Spectrum Plumbing",
+    title: "Fix a Humming Garbage Disposal",
     description:
       "Safe guide to fixing a humming or jammed garbage disposal in your Irvine kitchen. Learn the Allen wrench trick, reset button steps, and when to replace.",
     canonical: `${BUSINESS_INFO.domain}/blog/garbage-disposal-humming-jammed-fix/`,

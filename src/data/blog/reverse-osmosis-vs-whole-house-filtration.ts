@@ -70,7 +70,7 @@ export const reverseOsmosisVsWholeHousePost: BlogPost = {
     },
   ],
   seo: {
-    title: "Reverse Osmosis vs. Whole House Filtration in Irvine | Spectrum Plumbing",
+    title: "RO vs. Whole-House Filtration",
     description:
       "Comparing under-sink Reverse Osmosis (RO) with whole-home filtration in Irvine, CA. Learn about PFAS removal, chloramines, TDS, costs, and which system is right for you.",
     canonical: `${BUSINESS_INFO.domain}/blog/reverse-osmosis-vs-whole-house-filtration/`,

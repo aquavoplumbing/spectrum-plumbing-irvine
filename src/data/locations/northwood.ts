@@ -12,7 +12,7 @@ export const northwoodLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Northwood, Irvine | Spectrum Plumbing",
+    title: "Plumbers in Northwood, Irvine, CA",
     description:
       "Reliable plumbing services in Northwood, Irvine. Tree root sewer clearing, slab leak detection, water heater repair, and repiping. Call (949) 539-8503 for fast phone triage.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/northwood/`,

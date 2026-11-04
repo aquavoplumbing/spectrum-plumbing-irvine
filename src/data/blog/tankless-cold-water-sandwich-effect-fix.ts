@@ -70,7 +70,7 @@ export const tanklessColdWaterSandwichPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Tankless Cold Water Sandwich Effect: Causes & Permanent Fixes | Spectrum Plumbing",
+    title: "Fix Tankless Cold Water Sandwich",
     description:
       "Does your tankless water heater turn cold mid-shower in Irvine? Understand the cold water sandwich effect and how recirculating pumps eliminate temperature swings.",
     canonical: `${BUSINESS_INFO.domain}/blog/tankless-cold-water-sandwich-effect-fix/`,

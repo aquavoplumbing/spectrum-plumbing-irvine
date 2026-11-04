@@ -7,16 +7,17 @@ import { Footer } from "@/components/layout/Footer";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateAccessibilityStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Accessibility Statement | Spectrum Plumbing Irvine",
+  title: "Accessibility Statement",
   description:
     "Spectrum Plumbing Irvine is committed to digital accessibility. Learn about our WCAG 2.1 AA conformance targets, assistive technology features, and feedback channels.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/accessibility/`,
   },
   openGraph: {
-    title: "Accessibility Statement | Spectrum Plumbing Irvine",
+    title: "Accessibility Statement | Spectrum Plumbing",
     description:
       "Spectrum Plumbing Irvine is committed to digital accessibility. Learn about our WCAG 2.1 AA conformance targets and assistive features.",
     url: `${BUSINESS_INFO.domain}/accessibility/`,
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Accessibility Statement | Spectrum Plumbing Irvine",
+    title: "Accessibility Statement | Spectrum Plumbing",
     description:
       "Spectrum Plumbing Irvine is committed to digital accessibility. Learn about our WCAG 2.1 AA conformance targets and assistive features.",
     images: ["/og-image.jpg"],
@@ -46,6 +47,7 @@ export const metadata: Metadata = {
 };
 
 export default function AccessibilityStatementPage() {
+  const accessibilitySchemas = generateAccessibilityStructuredData();
   const lastReviewed = "October 19, 2026";
 
   const accessibilityFeatures = [
@@ -77,6 +79,14 @@ export default function AccessibilityStatementPage() {
 
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      {/* Accessibility Statement Structured Data (Article & WebPage) */}
+      {accessibilitySchemas.map((schema, index) => (
+        <script
+          key={index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
       <Header />
 
       <main id="main-content" className="flex-1 py-14 md:py-20">
@@ -86,10 +96,11 @@ export default function AccessibilityStatementPage() {
             <Link href="/" className="hover:text-[#087BDB]">
               Home
             </Link>{" "}
-            / <span className="text-[#0F172A] font-semibold">Accessibility</span>
+            / <span className="text-[#0F172A] font-semibold">Accessibility Statement</span>
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Digital Inclusion"
             title={
               <>

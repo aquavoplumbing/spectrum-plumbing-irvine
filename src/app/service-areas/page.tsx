@@ -27,9 +27,10 @@ import { FinalCTA } from "@/components/home/FinalCTA";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { PhoneCTA } from "@/components/shared/PhoneCTA";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Plumbing Service Areas in Irvine, CA | Spectrum Plumbing",
+  title: "Plumbing Service Areas in Irvine, CA",
   description:
     "Explore plumbing services across Irvine neighborhoods including Woodbridge, Turtle Rock, Northwood, Westpark, and Great Park. Call (949) 539-8503 for telephone diagnostic triage.",
   alternates: {
@@ -63,9 +64,20 @@ export const metadata: Metadata = {
 
 export default function ServiceAreasHubPage() {
   const publishedSlugs = getAllLocationSlugs();
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/service-areas/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Service Areas", url: `${BUSINESS_INFO.domain}/service-areas/` },
+    ]
+  );
 
   return (
     <div className="flex flex-col min-h-screen">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Header />
 
       <main id="main-content" className="flex-1">

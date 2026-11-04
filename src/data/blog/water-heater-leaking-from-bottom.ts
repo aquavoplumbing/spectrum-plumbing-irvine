@@ -70,7 +70,7 @@ export const waterHeaterLeakingFromBottomPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Water Heater Leaking from the Bottom? Repair vs Replace | Spectrum Plumbing",
+    title: "Water Heater Leaking from Bottom?",
     description:
       "Water pooling around your water heater in Irvine? Discover if a bottom leak is a simple valve repair or a rusted tank emergency, plus how to shut it off safely.",
     canonical: `${BUSINESS_INFO.domain}/blog/water-heater-leaking-from-bottom/`,
@@ -121,6 +121,7 @@ export const waterHeaterLeakingFromBottomPost: BlogPost = {
         "1. Turn Off the Water Supply: Locate the cold water shutoff valve directly above the water heater (a brass gate valve wheel or quarter-turn lever) and turn it completely off clockwise. This stops pressurized water from continuously replenishing the leak.",
         "2. Shut Off the Power / Gas Source: For gas water heaters, rotate the gas control thermostat dial to 'OFF' or 'PILOT'. For electric water heaters, switch off the dedicated double-pole 30-amp circuit breaker at your main electrical panel.",
         "3. Attach a Garden Hose to the Drain Valve: If water is flooding your floor, screw a garden hose onto the bottom brass/plastic drain valve and run the open end out to a driveway or exterior drain to relieve tank water volume.",
+        "When handling severe tank ruptures outside normal business hours, regional emergency plumbing specialists like [SoCal Plumbing 24/7](https://socalplumbing247.com/) emphasize keeping the incoming water supply strictly isolated until a licensed technician can safely depressurize the cylinder and coordinate an emergency replacement.",
       ],
       callout: {
         type: "safety",

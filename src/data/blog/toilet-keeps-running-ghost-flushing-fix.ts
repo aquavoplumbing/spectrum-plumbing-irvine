@@ -70,7 +70,7 @@ export const toiletGhostFlushingPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Toilet Keeps Running Randomly (Ghost Flushing) | Spectrum Plumbing Irvine",
+    title: "Why Toilets Run (Ghost Flushing)",
     description:
       "Hearing your toilet refill for a few seconds randomly in Irvine? Learn what causes ghost flushing, how to perform the dye test, and easy replacement fixes.",
     canonical: `${BUSINESS_INFO.domain}/blog/toilet-keeps-running-ghost-flushing-fix/`,

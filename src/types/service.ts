@@ -52,6 +52,7 @@ export interface ServiceWhyChooseBenefit {
 
 export interface ServiceScenario {
   village: string;
+  villageSlug?: string;
   title: string;
   scenario: string;
   resolution: string;

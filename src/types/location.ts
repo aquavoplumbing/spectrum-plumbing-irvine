@@ -55,6 +55,7 @@ export interface LocationWhyChooseBenefit {
 
 export interface LocationScenario {
   village: string;
+  villageSlug?: string;
   title: string;
   scenario: string;
   resolution: string;

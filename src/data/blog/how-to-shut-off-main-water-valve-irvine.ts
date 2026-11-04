@@ -76,7 +76,7 @@ export const howToShutOffMainWaterValvePost: BlogPost = {
     },
   ],
   seo: {
-    title: "How to Shut Off Your Main Water Valve in Irvine | Spectrum Plumbing",
+    title: "How to Shut Off Main Water Valve",
     description:
       "Find your Irvine main water shut-off valve quickly in an emergency. Locations for single-family homes, condos, and IRWD meter boxes explained.",
     canonical: `${BUSINESS_INFO.domain}/blog/how-to-shut-off-main-water-valve-irvine/`,

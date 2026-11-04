@@ -70,7 +70,7 @@ export const waterHammerBangingPipesPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Water Hammer: Why Pipes Bang When Water Shuts Off & How to Fix It",
+    title: "Water Hammer: Why Pipes Bang & Fix",
     description:
       "Tired of loud thudding and vibrating pipes in your Irvine home? Discover the causes of hydraulic water hammer, risks to copper lines, and permanent solutions.",
     canonical: `${BUSINESS_INFO.domain}/blog/water-hammer-banging-pipes-causes-fix/`,

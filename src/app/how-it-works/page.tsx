@@ -25,14 +25,14 @@ import { PhoneCTA } from "@/components/shared/PhoneCTA";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "How It Works | Phone-First Plumbing Triage in Irvine, CA",
+  title: "How Our Plumbing Triage Works",
   description:
     "Learn how Spectrum Plumbing Irvine connects homeowners with independent plumbing contractors. Step-by-step phone inquiry process, what to expect, and key questions to ask.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/how-it-works/`,
   },
   openGraph: {
-    title: "How It Works | Spectrum Plumbing Irvine",
+    title: "How Our Plumbing Triage Works | Spectrum Plumbing",
     description:
       "Understand our transparent phone inquiry and referral process connecting Irvine callers with independent plumbing contractors.",
     url: `${BUSINESS_INFO.domain}/how-it-works/`,

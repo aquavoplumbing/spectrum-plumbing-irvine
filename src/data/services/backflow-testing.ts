@@ -6,7 +6,7 @@ export const backflowTestingData: ServicePageData = {
   primaryKeyword: "Backflow Testing Irvine, CA",
   badge: "Certified Backflow Specialists",
   seo: {
-    title: "Backflow Testing & Prevention Irvine, CA | Spectrum Plumbing",
+    title: "Backflow Testing & Cert Irvine, CA",
     description:
       "Certified backflow testing, repair, and installation in Irvine, CA. Fast IRWD cross-connection compliance, RPZ valves, and annual certifications. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/backflow-testing-irvine-ca/",
@@ -271,7 +271,8 @@ export const backflowTestingData: ServicePageData = {
   },
   scenarios: [
     {
-      village: "Irvine Spectrum Business Park",
+      village: "Irvine Spectrum",
+      villageSlug: "great-park",
       title: "Commercial Restaurant RPZ Relief Valve Overflowing",
       scenario:
         "A commercial restaurant along Alton Parkway noticed hot water pouring from their outdoor RPZ backflow preventer, threatening an IRWD inspection penalty.",
@@ -280,7 +281,8 @@ export const backflowTestingData: ServicePageData = {
       keyTakeaway: "Prompt backflow rebuilds prevent water waste and immediate non-compliance fines.",
     },
     {
-      village: "Westpark HOA",
+      village: "Westpark",
+      villageSlug: "westpark",
       title: "Annual HOA Greenbelt Irrigation Backflow Inspection",
       scenario:
         "A Westpark community property manager needed 14 backflow devices inspected and certified across four community parks before their IRWD deadline.",

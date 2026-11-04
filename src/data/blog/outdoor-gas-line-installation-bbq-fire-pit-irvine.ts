@@ -76,7 +76,7 @@ export const outdoorGasLineBbqPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Installing an Outdoor Gas Line in Irvine (BBQ, Fire Pit) | Spectrum Plumbing",
+    title: "Outdoor Gas Line Installation",
     description:
       "Planning a backyard BBQ island, gas fire pit, or pool heater in Irvine? Learn about gas line trenching, SoCalGas meter sizing, city permits, and costs.",
     canonical: `${BUSINESS_INFO.domain}/blog/outdoor-gas-line-installation-bbq-fire-pit-irvine/`,

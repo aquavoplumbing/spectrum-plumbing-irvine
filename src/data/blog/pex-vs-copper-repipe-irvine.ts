@@ -76,7 +76,7 @@ export const pexVsCopperRepipePost: BlogPost = {
     },
   ],
   seo: {
-    title: "PEX vs. Copper Repiping: Which Is Better in Irvine? | Spectrum Plumbing",
+    title: "PEX vs. Copper Repiping Guide",
     description:
       "Evaluating PEX-A vs. copper pipe replacement for Irvine homeowners. Discover why IRWD chloramines attack copper, cost differences, and warranty benefits.",
     canonical: `${BUSINESS_INFO.domain}/blog/pex-vs-copper-repipe-irvine/`,

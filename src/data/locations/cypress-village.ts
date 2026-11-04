@@ -12,7 +12,7 @@ export const cypressVillageLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Cypress Village, Irvine | Spectrum Plumbing",
+    title: "Cypress Village Plumbers Irvine, CA",
     description:
       "Expert plumbing in Cypress Village, Irvine. Tankless water heater flushing, garbage disposal repair, townhome plumbing, and drain cleaning. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/cypress-village/`,

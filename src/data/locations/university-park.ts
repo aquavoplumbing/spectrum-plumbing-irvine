@@ -12,7 +12,7 @@ export const universityParkLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in University Park, Irvine | Spectrum Plumbing",
+    title: "University Park Plumbers Irvine, CA",
     description:
       "Expert plumbing in University Park, Irvine. Whole-home repiping, slab leak detection, cast iron sewer repair, and water heater service. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/university-park/`,

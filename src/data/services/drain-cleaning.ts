@@ -6,7 +6,7 @@ export const drainCleaningData: ServicePageData = {
   primaryKeyword: "Drain Cleaning in Irvine, CA",
   badge: "High-Flow Motorized Clearing",
   seo: {
-    title: "Drain Cleaning in Irvine, CA | Spectrum Plumbing Irvine",
+    title: "Drain Cleaning in Irvine, CA",
     description:
       "Struggling with slow or blocked drains in Irvine? Explore professional motorized snaking, cleanout diagnostics, and mainline clearing. Call (949) 539-8503 for immediate phone assistance.",
     canonical: "https://spectrumplumbingirvine.com/services/drain-cleaning-irvine-ca/",

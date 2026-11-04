@@ -6,7 +6,7 @@ export const sumpPumpRepairData: ServicePageData = {
   primaryKeyword: "Sump Pump Repair Irvine, CA",
   badge: "Subterranean Drainage Defense",
   seo: {
-    title: "Sump Pump Repair & Installation Irvine, CA | Spectrum Plumbing",
+    title: "Sump Pump Repair & Install Irvine",
     description:
       "Basement & subterranean drainage experts in Irvine, CA. Sump pump repair, replacement, battery backup systems, and pit maintenance. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/sump-pump-repair-irvine-ca/",

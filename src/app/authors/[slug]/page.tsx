@@ -22,6 +22,7 @@ import { FinalCTA } from "@/components/home/FinalCTA";
 import { getAuthorBySlug, getAllAuthorSlugs } from "@/data/authors";
 import { getAllBlogPosts } from "@/data/blog";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -41,13 +42,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
 
   return {
-    title: `${author.name} | Author Profile | Spectrum Plumbing Irvine`,
+    title: author.name,
     description: author.bio,
     alternates: {
       canonical: `${BUSINESS_INFO.domain}/authors/${author.slug}/`,
     },
     openGraph: {
-      title: `${author.name} | Spectrum Plumbing Irvine`,
+      title: `${author.name} | Spectrum Plumbing`,
       description: author.bio,
       url: `${BUSINESS_INFO.domain}/authors/${author.slug}/`,
       siteName: BUSINESS_INFO.name,
@@ -92,11 +93,20 @@ export default async function AuthorProfilePage({ params }: Props) {
     knowsAbout: author.expertise,
   };
 
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/authors/${author.slug}/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Resources", url: `${BUSINESS_INFO.domain}/blog/` },
+      { name: author.name, url: `${BUSINESS_INFO.domain}/authors/${author.slug}/` },
+    ]
+  );
+
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd, breadcrumbSchema]) }}
       />
       <Header />
 

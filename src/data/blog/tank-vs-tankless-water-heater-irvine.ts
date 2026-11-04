@@ -70,7 +70,7 @@ export const tankVsTanklessWaterHeaterPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Tank vs. Tankless Water Heater in Irvine: 2026 Guide | Spectrum Plumbing",
+    title: "Tank vs. Tankless Water Heaters",
     description:
       "Comparing tank vs tankless water heaters for Irvine homes. Evaluate Title 24 efficiency, upfront conversion costs, SoCalGas rebates, and 20-year lifespan.",
     canonical: `${BUSINESS_INFO.domain}/blog/tank-vs-tankless-water-heater-irvine/`,

@@ -78,7 +78,7 @@ export const copperPinholeLeaksPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Copper Pinhole Leaks in Irvine Homes: Causes & PEX Repiping Guide",
+    title: "Copper Pinhole Leaks & PEX Repipe",
     description:
       "Why are copper pipes failing across Irvine? Understand IRWD chloramines, pitting corrosion, warning signs, and the pros and cons of PEX-A whole-home repiping.",
     canonical: `${BUSINESS_INFO.domain}/blog/copper-pinhole-leaks-irvine-repipe/`,

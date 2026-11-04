@@ -76,7 +76,7 @@ export const tanklessWaterHeaterDescalingPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Tankless Water Heater Descaling Guide in Irvine, CA | Spectrum Plumbing",
+    title: "How to Descale a Tankless Heater",
     description:
       "Step-by-step guide to flushing your tankless water heater in Irvine. Learn how hard water scale causes error codes, voids warranties, and how to descale safely.",
     canonical: `${BUSINESS_INFO.domain}/blog/tankless-water-heater-descaling-flush-guide/`,

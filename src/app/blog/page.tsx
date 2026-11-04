@@ -12,14 +12,14 @@ import { getAllBlogPosts } from "@/data/blog";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "Plumbing Tips, Guides & Resources | Spectrum Plumbing Irvine",
+  title: "Plumbing Guides, Tips & Advice",
   description:
     "Explore helpful information about common plumbing problems, maintenance, repair options, and when professional assistance may be appropriate in Irvine, CA.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/blog/`,
   },
   openGraph: {
-    title: "Plumbing Tips, Guides & Resources | Spectrum Plumbing Irvine",
+    title: "Plumbing Guides, Tips & Advice | Spectrum Plumbing",
     description:
       "Educational articles and troubleshooting guides for Irvine residential plumbing systems.",
     url: `${BUSINESS_INFO.domain}/blog/`,

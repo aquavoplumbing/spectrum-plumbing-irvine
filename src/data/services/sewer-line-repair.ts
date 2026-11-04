@@ -6,7 +6,7 @@ export const sewerLineRepairData: ServicePageData = {
   primaryKeyword: "Sewer Line Repair Irvine, CA",
   badge: "Trenchless & HD Camera Diagnostics",
   seo: {
-    title: "Sewer Line Repair Irvine, CA | Spectrum Plumbing",
+    title: "Sewer Line Repair Irvine, CA",
     description:
       "Recurring drain backups, root intrusion, or cracked sewer mainline in Irvine? Explore HD camera inspections, trenchless pipe relining, and cleanout repairs. Call (949) 539-8503 today.",
     canonical: "https://spectrumplumbingirvine.com/services/sewer-line-repair-irvine-ca/",

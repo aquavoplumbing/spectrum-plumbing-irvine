@@ -76,7 +76,7 @@ export const hydroJettingVsSnakingPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Hydro Jetting vs. Snaking: Which Clears Irvine Drains Best? | Spectrum Plumbing",
+    title: "Hydro Jetting vs. Snaking Drains",
     description:
       "Compare hydro jetting vs mechanical snaking for Irvine sewer lines. Discover how 4,000 PSI water pressure removes stubborn roots, grease, and scale for good.",
     canonical: `${BUSINESS_INFO.domain}/blog/hydro-jetting-vs-snaking-sewer-cleaning/`,

@@ -6,7 +6,7 @@ export const toiletRepairData: ServicePageData = {
   primaryKeyword: "Toilet Repair in Irvine, CA",
   badge: "Fixture & Flange Diagnostics",
   seo: {
-    title: "Toilet Repair in Irvine, CA | Spectrum Plumbing",
+    title: "Toilet Repair & Install Irvine, CA",
     description:
       "Running toilets, leaking wax rings, stubborn clogs, or weak flush in Irvine? Professional toilet repairs, flange rebuilding, and replacement. Call (949) 539-8503 for phone assistance.",
     canonical: "https://spectrumplumbingirvine.com/services/toilet-repair-irvine-ca/",

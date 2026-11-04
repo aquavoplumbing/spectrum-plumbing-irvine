@@ -24,14 +24,14 @@ import { ContactForm } from "@/components/contact/ContactForm";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "Contact Spectrum Plumbing Irvine | Call (949) 539-8503",
+  title: "Contact Us | Call (949) 539-8503",
   description:
     "Have a plumbing question or urgent issue in Irvine, CA? Call (949) 539-8503 for direct telephone triage and connection with experienced local plumbers.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/contact/`,
   },
   openGraph: {
-    title: "Contact Spectrum Plumbing Irvine | Call (949) 539-8503",
+    title: "Contact Us | Call (949) 539-8503 | Spectrum Plumbing",
     description:
       "Get in touch with Spectrum Plumbing Irvine. Direct phone line at (949) 539-8503 for plumbing assistance across Irvine, CA.",
     url: `${BUSINESS_INFO.domain}/contact/`,

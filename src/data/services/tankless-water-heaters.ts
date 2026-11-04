@@ -6,7 +6,7 @@ export const tanklessWaterHeatersData: ServicePageData = {
   primaryKeyword: "Tankless Water Heaters Irvine, CA",
   badge: "On-Demand Efficiency",
   seo: {
-    title: "Tankless Water Heaters Irvine, CA | Spectrum Plumbing",
+    title: "Tankless Water Heaters Irvine, CA",
     description:
       "Looking for tankless water heater maintenance, descaling, or installation in Irvine? Explore on-demand hot water, error code diagnostics, and gas sizing. Call (949) 539-8503 today.",
     canonical: "https://spectrumplumbingirvine.com/services/tankless-water-heaters-irvine-ca/",

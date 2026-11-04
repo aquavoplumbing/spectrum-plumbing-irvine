@@ -70,7 +70,7 @@ export const toiletGurglingShowerDrainPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Why Is My Toilet Gurgling When the Shower Runs? | Spectrum Plumbing",
+    title: "Toilet Gurgling When Shower Runs?",
     description:
       "Find out why your toilet makes bubbling or gurgling noises when showers, sinks, or washers drain. Diagnosing sewer blockages and blocked roof vent pipes in Irvine.",
     canonical: `${BUSINESS_INFO.domain}/blog/toilet-gurgling-shower-drain-causes/`,

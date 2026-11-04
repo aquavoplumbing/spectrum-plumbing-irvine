@@ -29,14 +29,14 @@ import { getAllServices } from "@/data/services";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 
 export const metadata: Metadata = {
-  title: "Plumbing Services in Irvine, CA | Spectrum Plumbing Irvine",
+  title: "Plumbing Services in Irvine, CA",
   description:
     "Explore our complete directory of 15 residential and commercial plumbing services in Irvine, CA. Drain cleaning, water heaters, slab leak repair, and emergency assistance. Call (949) 539-8503.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/services/`,
   },
   openGraph: {
-    title: "Plumbing Services in Irvine, CA | Spectrum Plumbing Irvine",
+    title: "Plumbing Services in Irvine, CA | Spectrum Plumbing",
     description:
       "Complete directory of professional plumbing services across Irvine, CA. Immediate phone triage at (949) 539-8503.",
     url: `${BUSINESS_INFO.domain}/services/`,

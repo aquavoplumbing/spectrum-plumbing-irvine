@@ -93,7 +93,7 @@ export const whyDrainsKeepCloggingPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Why Does My Drain Keep Clogging? Causes & Solutions | Spectrum Plumbing",
+    title: "Why Drains Keep Clogging & Fixes",
     description:
       "Learn why drains clog repeatedly in Irvine homes. Explore branch line vs main sewer blockages, root intrusion, chemical cleaner hazards, and hydro jetting.",
     canonical: `${BUSINESS_INFO.domain}/blog/why-drains-keep-clogging/`,
@@ -219,7 +219,7 @@ export const waterHeaterNotHeatingPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Water Heater Not Heating? Troubleshooting Guide | Spectrum Plumbing",
+    title: "Water Heater Not Heating? 5 Fixes",
     description:
       "Step-by-step diagnostic guide for gas, electric, and tankless water heaters in Irvine, CA. Learn about pilot lights, thermocouples, sediment, and when to call.",
     canonical: `${BUSINESS_INFO.domain}/blog/water-heater-not-heating/`,
@@ -329,7 +329,7 @@ export const irvineHardWaterPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Managing Hard Water & Pressure in Irvine Homes | Spectrum Plumbing",
+    title: "Hard Water Plumbing Solutions",
     description:
       "Guide to Irvine water hardness, IRWD water sources, pressure-reducing valves (PRVs), and protecting water heaters and plumbing fixtures from scale.",
     canonical: `${BUSINESS_INFO.domain}/blog/irvine-hard-water-plumbing/`,

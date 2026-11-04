@@ -4,8 +4,8 @@ import { BUSINESS_INFO, BUSINESS_PHONE } from "./business";
 export const DEFAULT_SEO: Metadata = {
   metadataBase: new URL(BUSINESS_INFO.domain),
   title: {
-    default: "Plumber in Irvine, CA | Spectrum Plumbing Irvine",
-    template: "%s | Spectrum Plumbing Irvine",
+    default: "Plumber Irvine, CA | 24/7 Service | Spectrum Plumbing",
+    template: "%s | Spectrum Plumbing",
   },
   description:
     "Looking for plumbing help in Irvine, CA? Explore drain cleaning, water heater repair, leak detection, and local plumbing solutions. Call (949) 539-8503 to speak with a plumbing professional.",

@@ -6,7 +6,7 @@ export const waterSoftenerInstallationData: ServicePageData = {
   primaryKeyword: "Water Softener Installation Irvine, CA",
   badge: "IRWD Hard Water Solutions",
   seo: {
-    title: "Water Softener Installation Irvine, CA | Spectrum Plumbing",
+    title: "Water Softener Installation Irvine",
     description:
       "Tackle Irvine's 15-22 GPG hard water. Whole-home water softener installation, salt-free conditioners, and reverse osmosis in Irvine, CA. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/water-softener-installation-irvine-ca/",

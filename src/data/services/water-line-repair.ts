@@ -6,7 +6,7 @@ export const waterLineRepairData: ServicePageData = {
   primaryKeyword: "Water Line Repair Irvine, CA",
   badge: "Main Water Service Specialists",
   seo: {
-    title: "Water Line Repair Irvine, CA | Spectrum Plumbing",
+    title: "Water Line Repair Irvine, CA",
     description:
       "Underground water main leak, low water pressure, or failing pressure regulator valve in Irvine? Main water line repairs, trenchless replacements, and PRV calibration. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/water-line-repair-irvine-ca/",

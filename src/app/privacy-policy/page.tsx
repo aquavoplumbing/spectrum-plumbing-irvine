@@ -7,16 +7,17 @@ import { Footer } from "@/components/layout/Footer";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Spectrum Plumbing Irvine",
+  title: "Privacy Policy",
   description:
     "Review Spectrum Plumbing Irvine's privacy practices, including call tracking disclosure, information collection, data sharing with independent contractors, and California privacy rights.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/privacy-policy/`,
   },
   openGraph: {
-    title: "Privacy Policy | Spectrum Plumbing Irvine",
+    title: "Privacy Policy | Spectrum Plumbing",
     description:
       "Review Spectrum Plumbing Irvine's privacy practices, call tracking disclosure, and California privacy rights.",
     url: `${BUSINESS_INFO.domain}/privacy-policy/`,
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Privacy Policy | Spectrum Plumbing Irvine",
+    title: "Privacy Policy | Spectrum Plumbing",
     description:
       "Review Spectrum Plumbing Irvine's privacy practices, call tracking disclosure, and California privacy rights.",
     images: ["/og-image.jpg"],
@@ -62,8 +63,20 @@ export default function PrivacyPolicyPage() {
     { id: "contact-us", title: "11. Contact Details & Privacy Inquiries" },
   ];
 
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/privacy-policy/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Privacy Policy", url: `${BUSINESS_INFO.domain}/privacy-policy/` },
+    ]
+  );
+
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Header />
 
       <main id="main-content" className="flex-1 py-14 md:py-20">
@@ -77,6 +90,7 @@ export default function PrivacyPolicyPage() {
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Legal Transparency"
             title={
               <>

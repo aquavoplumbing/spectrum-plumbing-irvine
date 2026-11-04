@@ -12,7 +12,7 @@ export const turtleRockLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Turtle Rock, Irvine | Spectrum Plumbing",
+    title: "Plumbers in Turtle Rock, Irvine, CA",
     description:
       "Looking for trusted plumbing services in Turtle Rock, Irvine? Hillside leak detection, slab leak diagnosis, water pressure regulation, and emergency repairs. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/turtle-rock/`,

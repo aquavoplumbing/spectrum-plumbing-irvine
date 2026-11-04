@@ -76,7 +76,7 @@ export const commercialPlumbingBackflowPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Commercial Plumbing & IRWD Backflow Testing in Irvine | Spectrum Plumbing",
+    title: "Commercial Backflow Testing Guide",
     description:
       "Essential guide for Irvine commercial property managers. Annual IRWD backflow certification, grease interceptor regulations, and commercial hydro jetting.",
     canonical: `${BUSINESS_INFO.domain}/blog/commercial-plumbing-backflow-testing-irvine/`,

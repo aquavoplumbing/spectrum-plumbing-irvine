@@ -70,7 +70,7 @@ export const treeRootsSewerLinePost: BlogPost = {
     },
   ],
   seo: {
-    title: "Tree Roots in Sewer Line: Signs & Trenchless Fixes | Spectrum Plumbing Irvine",
+    title: "Tree Roots in Sewer Line: Fixes",
     description:
       "Are tree roots clogging your sewer pipes in Irvine? Learn early warning signs, hydro jetting root removal, and trenchless pipe lining without destroying your yard.",
     canonical: `${BUSINESS_INFO.domain}/blog/tree-roots-sewer-line-signs-solutions/`,

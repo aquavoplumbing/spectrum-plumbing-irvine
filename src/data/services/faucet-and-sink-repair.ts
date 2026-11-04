@@ -6,7 +6,7 @@ export const faucetAndSinkRepairData: ServicePageData = {
   primaryKeyword: "Faucet and Sink Repair Irvine, CA",
   badge: "Fixture & Cartridge Specialists",
   seo: {
-    title: "Faucet and Sink Repair Irvine, CA | Spectrum Plumbing",
+    title: "Faucet & Sink Repair Irvine, CA",
     description:
       "Dripping faucets, under-sink pipe leaks, loose handles, or low water pressure in Irvine? Ceramic cartridge repairs, P-trap rebuilds, and fixture replacements. Call (949) 539-8503 today.",
     canonical: "https://spectrumplumbingirvine.com/services/faucet-and-sink-repair-irvine-ca/",

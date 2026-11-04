@@ -7,6 +7,50 @@ import { BUSINESS_PHONE } from "@/config/business";
 
 import { ServiceScenario } from "@/types/service";
 
+const VALID_LOCATION_SLUGS = new Set([
+  "cypress-village",
+  "great-park",
+  "northwood",
+  "orchard-hills",
+  "portola-springs",
+  "quail-hill",
+  "turtle-rock",
+  "university-park",
+  "westpark",
+  "woodbridge",
+]);
+
+const SUB_AREA_TO_SLUG: Record<string, string> = {
+  "stonecreek": "woodbridge",
+  "south-lake": "woodbridge",
+  "north-lake": "woodbridge",
+  "westpark-hoa": "westpark",
+};
+
+function resolveAreaUrl(item: { village: string; villageSlug?: string }): string {
+  if (item.villageSlug && VALID_LOCATION_SLUGS.has(item.villageSlug)) {
+    return `/service-areas/${item.villageSlug}/`;
+  }
+  const rawSlug = item.village
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+  if (VALID_LOCATION_SLUGS.has(rawSlug)) {
+    return `/service-areas/${rawSlug}/`;
+  }
+  if (SUB_AREA_TO_SLUG[rawSlug]) {
+    return `/service-areas/${SUB_AREA_TO_SLUG[rawSlug]}/`;
+  }
+  if (rawSlug.startsWith("woodbridge")) {
+    return "/service-areas/woodbridge/";
+  }
+  if (rawSlug.startsWith("westpark")) {
+    return "/service-areas/westpark/";
+  }
+  return "/service-areas/";
+}
+
 const DEFAULT_SERVICE_SCENARIOS = [
   {
     village: "Woodbridge",
@@ -62,8 +106,7 @@ export function CustomerProof({
         {/* Real Service Scenario Cards in 3D Bento Layout */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-14 items-stretch">
           {displayScenarios.map((item, index) => {
-            const villageSlug = item.village.toLowerCase().replace(/\s+/g, "-");
-            const areaUrl = `/service-areas/${villageSlug}/`;
+            const areaUrl = resolveAreaUrl(item);
 
             return (
               <div

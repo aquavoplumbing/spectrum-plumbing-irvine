@@ -19,16 +19,17 @@ import { Footer } from "@/components/layout/Footer";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Editorial Standards & Content Integrity Policy | Spectrum Plumbing Irvine",
+  title: "Editorial Policy & Standards",
   description:
     "Learn about Spectrum Plumbing Irvine's editorial research process, technical verification standards, fact checking, corrections policy, and content disclosure.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/editorial-policy/`,
   },
   openGraph: {
-    title: "Editorial Standards & Content Integrity Policy | Spectrum Plumbing Irvine",
+    title: "Editorial Policy & Standards | Spectrum Plumbing",
     description:
       "Our transparent commitment to publishing accurate, technically verified plumbing educational resources for Irvine property owners.",
     url: `${BUSINESS_INFO.domain}/editorial-policy/`,
@@ -46,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Editorial Standards & Content Integrity Policy | Spectrum Plumbing Irvine",
+    title: "Editorial Policy & Standards | Spectrum Plumbing",
     description:
       "Our transparent commitment to publishing accurate, technically verified plumbing educational resources for Irvine property owners.",
     images: ["/og-image.jpg"],
@@ -54,8 +55,21 @@ export const metadata: Metadata = {
 };
 
 export default function EditorialPolicyPage() {
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/editorial-policy/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Resources", url: `${BUSINESS_INFO.domain}/blog/` },
+      { name: "Editorial Policy", url: `${BUSINESS_INFO.domain}/editorial-policy/` },
+    ]
+  );
+
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Header />
 
       <main id="main-content" className="flex-1 py-16 md:py-24">
@@ -73,6 +87,7 @@ export default function EditorialPolicyPage() {
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Content Governance &amp; Ethics"
             title={
               <>

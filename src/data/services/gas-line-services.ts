@@ -6,7 +6,7 @@ export const gasLineServicesData: ServicePageData = {
   primaryKeyword: "Gas Line Services Irvine, CA",
   badge: "Safety & Diagnostic Compliance",
   seo: {
-    title: "Gas Line Services Irvine, CA | Spectrum Plumbing",
+    title: "Gas Line Repair & Install Irvine",
     description:
       "Need gas line repair, appliance hookups, or earthquake shutoff valve installation in Irvine? Explore diagnostic safety, seismic standards, and professional assistance. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/gas-line-services-irvine-ca/",

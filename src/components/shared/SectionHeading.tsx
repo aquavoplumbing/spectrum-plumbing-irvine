@@ -8,6 +8,7 @@ export interface SectionHeadingProps {
   centered?: boolean;
   theme?: "light" | "dark";
   className?: string;
+  as?: "h1" | "h2" | "h3";
 }
 
 export function SectionHeading({
@@ -17,6 +18,7 @@ export function SectionHeading({
   centered = true,
   theme = "light",
   className,
+  as: Component = "h2",
 }: SectionHeadingProps) {
   const isDark = theme === "dark";
 
@@ -46,14 +48,14 @@ export function SectionHeading({
           {badge}
         </div>
       )}
-      <h2
+      <Component
         className={cn(
           "text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading tracking-tight leading-[1.12]",
           isDark ? "text-white" : "text-[#071D35]"
         )}
       >
         {title}
-      </h2>
+      </Component>
       {subtitle && (
         <p
           className={cn(

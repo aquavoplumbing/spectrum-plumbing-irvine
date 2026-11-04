@@ -70,7 +70,7 @@ export const repipeCostOrangeCountyPost: BlogPost = {
     },
   ],
   seo: {
-    title: "How Much Does It Cost to Repipe a House in Orange County? (2026) | Spectrum Plumbing",
+    title: "Home Repipe Cost Guide (2026)",
     description:
       "2026 pricing guide for repiping homes in Irvine and Orange County. Real cost breakdowns by home size, bathroom count, PEX vs copper, and drywall restoration.",
     canonical: `${BUSINESS_INFO.domain}/blog/repipe-cost-orange-county/`,

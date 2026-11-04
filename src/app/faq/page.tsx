@@ -2,6 +2,7 @@ import React from "react";
 import { Metadata } from "next";
 import Link from "next/link";
 import {
+  Home,
   HelpCircle,
   PhoneCall,
   ArrowRight,
@@ -21,16 +22,17 @@ import { PhoneCTA } from "@/components/shared/PhoneCTA";
 import { FAQHubClient } from "@/components/faq/FAQHubClient";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 import { SERVICES_DATA } from "@/data/services";
+import { generateFAQPageStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Plumbing Frequently Asked Questions | Spectrum Plumbing Irvine",
+  title: "Plumbing FAQs & Common Questions",
   description:
     "Find clear answers to common residential plumbing questions in Irvine, CA. Slab leaks, water heater maintenance, drain clogs, pricing, and phone triage. Call (949) 539-8503.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/faq/`,
   },
   openGraph: {
-    title: "Plumbing Frequently Asked Questions | Spectrum Plumbing Irvine",
+    title: "Plumbing FAQs & Common Questions | Spectrum Plumbing",
     description:
       "Comprehensive answers to homeowner plumbing, diagnostic, and pricing questions in Irvine, California.",
     url: `${BUSINESS_INFO.domain}/faq/`,
@@ -56,10 +58,19 @@ export const metadata: Metadata = {
 };
 
 export default function FAQPage() {
+  const faqSchemas = generateFAQPageStructuredData();
   const featuredServices = SERVICES_DATA.slice(0, 4);
 
   return (
     <div className="flex flex-col min-h-screen">
+      {/* FAQ Page Structured Data (FAQPage, WebPage, BreadcrumbList) */}
+      {faqSchemas.map((schema, index) => (
+        <script
+          key={index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
       <Header />
 
       <main id="main-content" className="flex-1">
@@ -69,9 +80,27 @@ export default function FAQPage() {
           <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-[#168DFF]/20 rounded-full blur-[180px] pointer-events-none" />
 
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#09223D]/90 border border-[#38BDF8]/40 text-[#38BDF8] text-xs font-bold uppercase tracking-wider mb-6 backdrop-blur-xl">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>IRVINE HOMEOWNER RESOURCE CENTER</span>
+            {/* Breadcrumb Navigation */}
+            <nav
+              aria-label="Breadcrumb"
+              className="mb-6 inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white/[0.04] border border-white/10 text-xs text-[#94A3B8] backdrop-blur-md"
+            >
+              <Link
+                href="/"
+                className="flex items-center gap-1 hover:text-[#38BDF8] transition-colors"
+              >
+                <Home className="w-3.5 h-3.5" />
+                <span>Home</span>
+              </Link>
+              <span className="text-slate-500">/</span>
+              <span className="text-white font-medium">Plumbing FAQ</span>
+            </nav>
+
+            <div>
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#09223D]/90 border border-[#38BDF8]/40 text-[#38BDF8] text-xs font-bold uppercase tracking-wider mb-6 backdrop-blur-xl">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                <span>IRVINE HOMEOWNER RESOURCE CENTER</span>
+              </div>
             </div>
 
             <h1 className="hero-title font-extrabold font-heading text-white tracking-tight mb-6 max-w-4xl mx-auto">

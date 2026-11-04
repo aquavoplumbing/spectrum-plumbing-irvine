@@ -12,7 +12,7 @@ export const orchardHillsLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Orchard Hills, Irvine | Spectrum Plumbing",
+    title: "Orchard Hills Plumbers Irvine, CA",
     description:
       "Luxury plumbing in Orchard Hills, Irvine. Cascading tankless water heaters, high-capacity gas lines, water filtration, and pressure regulation. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/orchard-hills/`,

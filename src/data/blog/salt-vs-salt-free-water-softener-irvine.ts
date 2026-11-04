@@ -70,7 +70,7 @@ export const saltVsSaltFreeSoftenerPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Salt vs. Salt-Free Water Softeners in Irvine: Honest Comparison | Spectrum Plumbing",
+    title: "Salt vs. Salt-Free Water Softener",
     description:
       "Comparing salt-based water softeners vs salt-free conditioners for Irvine homes. Discover how each handles IRWD 15–22 GPG water, maintenance, and tankless protection.",
     canonical: `${BUSINESS_INFO.domain}/blog/salt-vs-salt-free-water-softener-irvine/`,

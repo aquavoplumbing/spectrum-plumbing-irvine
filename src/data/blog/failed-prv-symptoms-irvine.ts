@@ -70,7 +70,7 @@ export const failedPrvSymptomsPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Signs Your Water Pressure Regulator (PRV) Has Failed | Spectrum Plumbing Irvine",
+    title: "Signs Your Water PRV Has Failed",
     description:
       "Is your water pressure too high in Irvine? Learn symptoms of a failing pressure reducing valve, how to test PSI at home, and when to replace your PRV.",
     canonical: `${BUSINESS_INFO.domain}/blog/failed-prv-symptoms-irvine/`,

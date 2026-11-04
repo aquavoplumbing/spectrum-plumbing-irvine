@@ -12,7 +12,7 @@ export const portolaSpringsLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Portola Springs, Irvine | Spectrum Plumbing",
+    title: "Portola Springs Plumbers Irvine, CA",
     description:
       "Expert plumbing in Portola Springs, Irvine. Tankless water heater flushing, PEX piping repair, water softener loops, and drain cleaning. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/portola-springs/`,

@@ -12,7 +12,7 @@ export const woodbridgeLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbing Services in Woodbridge, Irvine | Spectrum Plumbing",
+    title: "Plumbers in Woodbridge, Irvine, CA",
     description:
       "Looking for plumbing help in Woodbridge, Irvine? Explore drain cleaning, leak detection, water heater repair, and slab leak diagnosis. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/woodbridge/`,
@@ -597,6 +597,7 @@ export const woodbridgeLocationData: LocationPageData = {
   scenarios: [
     {
       village: "Woodbridge (North Lake)",
+      villageSlug: "woodbridge",
       title: "Pinhole Slab Leak Diagnostic in a 1978 Single-Family Home",
       scenario:
         "A Woodbridge homeowner noticed an unexplained warm spot on their kitchen vinyl flooring and a $140 jump in their monthly IRWD water statement.",
@@ -607,6 +608,7 @@ export const woodbridgeLocationData: LocationPageData = {
     },
     {
       village: "Woodbridge (South Lake)",
+      villageSlug: "woodbridge",
       title: "Water Heater Scale Flush & Element Replacement",
       scenario:
         "A resident reported loud knocking and rumbling sounds coming from their 9-year-old gas water heater in the garage, accompanied by lukewarm showers.",
@@ -617,6 +619,7 @@ export const woodbridgeLocationData: LocationPageData = {
     },
     {
       village: "Woodbridge (Stonecreek)",
+      villageSlug: "woodbridge",
       title: "Mainline Sewer Root Clearing Near Mature Eucalyptus",
       scenario:
         "A family experienced simultaneous gurgling in their downstairs guest toilet and slow drainage in the primary bathtub whenever laundry ran.",

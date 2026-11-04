@@ -76,7 +76,7 @@ export const earthquakeGasShutOffValvesPost: BlogPost = {
     },
   ],
   seo: {
-    title: "Earthquake Gas Shut-Off Valves in Irvine, CA | Spectrum Plumbing",
+    title: "Earthquake Gas Shut-Off Valves",
     description:
       "Is an automatic earthquake gas shut-off valve required in Irvine? Learn how seismic valves protect homes from post-quake fires, installation costs, and codes.",
     canonical: `${BUSINESS_INFO.domain}/blog/earthquake-gas-shut-off-valves-irvine/`,

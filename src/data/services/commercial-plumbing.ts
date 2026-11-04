@@ -6,7 +6,7 @@ export const commercialPlumbingData: ServicePageData = {
   primaryKeyword: "Commercial Plumbing Irvine, CA",
   badge: "Commercial & Business Facilities",
   seo: {
-    title: "Commercial Plumbing Irvine, CA | Spectrum Plumbing",
+    title: "Commercial Plumbing Irvine, CA",
     description:
       "Plumbing disruption at your Irvine business? Explore commercial drain clearing, grease interceptor maintenance, backflow testing, and emergency pipe repair. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/commercial-plumbing-irvine-ca/",

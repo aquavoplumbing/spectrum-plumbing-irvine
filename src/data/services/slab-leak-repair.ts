@@ -6,7 +6,7 @@ export const slabLeakRepairData: ServicePageData = {
   primaryKeyword: "Slab Leak Repair Irvine, CA",
   badge: "Concrete Foundation Specialists",
   seo: {
-    title: "Slab Leak Repair Irvine, CA | Spectrum Plumbing",
+    title: "Slab Leak Repair Irvine, CA",
     description:
       "Suspect an under-slab pipe leak in your Irvine home? Explore non-invasive detection, overhead PEX reroutes, and direct repair options. Call (949) 539-8503 for direct phone guidance.",
     canonical: "https://spectrumplumbingirvine.com/services/slab-leak-repair-irvine-ca/",

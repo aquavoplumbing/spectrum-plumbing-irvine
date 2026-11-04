@@ -6,7 +6,7 @@ export const garbageDisposalRepairData: ServicePageData = {
   primaryKeyword: "Garbage Disposal Repair Irvine, CA",
   badge: "Motor & Jam Diagnostics",
   seo: {
-    title: "Garbage Disposal Repair Irvine, CA | Spectrum Plumbing",
+    title: "Garbage Disposal Repair Irvine, CA",
     description:
       "Garbage disposal humming, jammed, leaking, or won't turn on in Irvine? Professional disposal unjamming, internal seal repairs, and high-torque replacements. Call (949) 539-8503 today.",
     canonical: "https://spectrumplumbingirvine.com/services/garbage-disposal-repair-irvine-ca/",

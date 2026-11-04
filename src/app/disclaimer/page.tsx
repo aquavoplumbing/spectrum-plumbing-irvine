@@ -7,16 +7,17 @@ import { Footer } from "@/components/layout/Footer";
 import { MobileCallBar } from "@/components/layout/MobileCallBar";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateBreadcrumbsStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "Website Disclaimer & Plumbing Advisory | Spectrum Plumbing Irvine",
+  title: "Website Disclaimer & Advisory",
   description:
     "Important advisory regarding general educational plumbing content, emergency safety procedures, and independent service contractor relationships in Irvine, CA.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/disclaimer/`,
   },
   openGraph: {
-    title: "Website Disclaimer & Plumbing Advisory | Spectrum Plumbing Irvine",
+    title: "Website Disclaimer & Advisory | Spectrum Plumbing",
     description:
       "Important advisory regarding general educational plumbing content, emergency safety procedures, and independent contractor relationships in Irvine, CA.",
     url: `${BUSINESS_INFO.domain}/disclaimer/`,
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website Disclaimer & Plumbing Advisory | Spectrum Plumbing Irvine",
+    title: "Website Disclaimer & Advisory | Spectrum Plumbing",
     description:
       "Important advisory regarding general educational plumbing content, emergency safety procedures, and independent contractor relationships in Irvine, CA.",
     images: ["/og-image.jpg"],
@@ -47,9 +48,20 @@ export const metadata: Metadata = {
 
 export default function DisclaimerPage() {
   const lastUpdated = "October 19, 2026";
+  const breadcrumbSchema = generateBreadcrumbsStructuredData(
+    `${BUSINESS_INFO.domain}/disclaimer/`,
+    [
+      { name: "Home", url: `${BUSINESS_INFO.domain}/` },
+      { name: "Disclaimer", url: `${BUSINESS_INFO.domain}/disclaimer/` },
+    ]
+  );
 
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
       <Header />
 
       <main id="main-content" className="flex-1 py-14 md:py-20">
@@ -63,6 +75,7 @@ export default function DisclaimerPage() {
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Homeowner Advisory"
             title={
               <>

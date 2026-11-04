@@ -1,17 +1,32 @@
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { FAQ_CATEGORIES } from "@/data/faqs";
 
 export function generateGlobalStructuredData() {
   const organizationSchema = {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": ["Organization", "Plumber"],
     "@id": `${BUSINESS_INFO.domain}/#organization`,
     name: BUSINESS_INFO.name,
-    url: BUSINESS_INFO.domain,
-    logo: `${BUSINESS_INFO.domain}/logo.png`,
+    legalName: BUSINESS_INFO.name,
+    alternateName: ["Spectrum Plumbing", "Spectrum Plumbing Irvine CA"],
+    url: `${BUSINESS_INFO.domain}/`,
+    logo: {
+      "@type": "ImageObject",
+      "@id": `${BUSINESS_INFO.domain}/#logo`,
+      url: `${BUSINESS_INFO.domain}/logo.png`,
+      contentUrl: `${BUSINESS_INFO.domain}/logo.png`,
+      caption: `${BUSINESS_INFO.name} Logo`,
+      width: 512,
+      height: 512,
+    },
     image: `${BUSINESS_INFO.domain}/logo.png`,
     description:
       "Local plumbing referral and information platform connecting Irvine homeowners with independent plumbing specialists.",
     telephone: BUSINESS_PHONE.raw,
+    email: "contact@spectrumplumbingirvine.com",
+    priceRange: "$$",
+    currenciesAccepted: "USD",
+    paymentAccepted: "Cash, Credit Card, Check",
     address: {
       "@type": "PostalAddress",
       streetAddress: BUSINESS_INFO.address.street,
@@ -20,29 +35,95 @@ export function generateGlobalStructuredData() {
       postalCode: BUSINESS_INFO.address.zip,
       addressCountry: "US",
     },
-    areaServed: {
-      "@type": "AdministrativeArea",
-      name: "Irvine, California",
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 33.6509,
+      longitude: -117.7447,
     },
-    contactPoint: {
-      "@type": "ContactPoint",
-      telephone: BUSINESS_PHONE.raw,
-      contactType: "customer service",
-      areaServed: "US-CA",
-      availableLanguage: "en",
-    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday",
+        ],
+        opens: "00:00",
+        closes: "23:59",
+      },
+    ],
+    areaServed: [
+      {
+        "@type": "City",
+        name: "Irvine",
+        containedInPlace: {
+          "@type": "State",
+          name: "California",
+        },
+      },
+      {
+        "@type": "AdministrativeArea",
+        name: "Orange County, California",
+      },
+    ],
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: BUSINESS_PHONE.raw,
+        contactType: "customer service",
+        areaServed: "US-CA",
+        availableLanguage: ["en", "English"],
+        contactOption: "TollFree",
+      },
+      {
+        "@type": "ContactPoint",
+        telephone: BUSINESS_PHONE.raw,
+        contactType: "emergency",
+        areaServed: "US-CA",
+        availableLanguage: ["en", "English"],
+      },
+    ],
+    sameAs: [
+      "https://www.facebook.com/spectrumplumbingirvine",
+      "https://www.linkedin.com/company/spectrumplumbingirvine",
+      "https://twitter.com/spectrumirvine",
+      "https://www.yelp.com/biz/spectrum-plumbing-irvine",
+    ],
+    knowsAbout: [
+      "Residential Plumbing",
+      "Commercial Plumbing",
+      "Emergency Drain Cleaning",
+      "Water Heater Repair & Replacement",
+      "Tankless Water Heater Descaling",
+      "Electronic Slab Leak Detection",
+      "Whole-Home Repiping",
+      "Backflow Testing & Certification",
+      "Hydro Jetting Sewer Lines",
+    ],
   };
 
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": `${BUSINESS_INFO.domain}/#website`,
-    url: BUSINESS_INFO.domain,
+    url: `${BUSINESS_INFO.domain}/`,
     name: BUSINESS_INFO.name,
     description:
       "Plumbing information and phone referral service for Irvine, CA residents.",
     publisher: {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
+    },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${BUSINESS_INFO.domain}/search/?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
     },
     inLanguage: "en-US",
   };
@@ -150,6 +231,7 @@ export function generateServiceStructuredData(service: ServicePageData) {
   const breadcrumbsSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": `${serviceUrl}#breadcrumbs`,
     itemListElement: [
       {
         "@type": "ListItem",
@@ -252,6 +334,7 @@ export function generateLocationStructuredData(location: LocationPageData) {
   const breadcrumbsSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": `${locationUrl}#breadcrumbs`,
     itemListElement: [
       {
         "@type": "ListItem",
@@ -358,6 +441,7 @@ export function generateBlogPostStructuredData(post: BlogPost) {
   const breadcrumbsSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
+    "@id": `${postUrl}#breadcrumbs`,
     itemListElement: [
       {
         "@type": "ListItem",
@@ -434,6 +518,232 @@ export function generateBlogPostStructuredData(post: BlogPost) {
 
   return [breadcrumbsSchema, blogPostingSchema, ...(faqSchema ? [faqSchema] : [])];
 }
+
+export function generateSitemapStructuredData() {
+  const sitemapUrl = `${BUSINESS_INFO.domain}/sitemap/`;
+
+  const breadcrumbsSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${sitemapUrl}#breadcrumbs`,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${BUSINESS_INFO.domain}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "HTML Sitemap",
+        item: sitemapUrl,
+      },
+    ],
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${sitemapUrl}#webpage`,
+    url: sitemapUrl,
+    name: "HTML Sitemap & Complete Directory | Spectrum Plumbing Irvine",
+    description:
+      "Explore the complete index of plumbing services, Irvine neighborhood guides, educational troubleshooting articles, company information, and legal policies.",
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${BUSINESS_INFO.domain}/#website`,
+      url: `${BUSINESS_INFO.domain}/`,
+      name: BUSINESS_INFO.name,
+    },
+    about: {
+      "@id": `${BUSINESS_INFO.domain}/#organization`,
+    },
+    breadcrumb: {
+      "@id": `${sitemapUrl}#breadcrumbs`,
+    },
+    inLanguage: "en-US",
+  };
+
+  return [breadcrumbsSchema, webPageSchema];
+}
+
+export function generateAccessibilityStructuredData() {
+  const pageUrl = `${BUSINESS_INFO.domain}/accessibility/`;
+
+  const breadcrumbsSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumbs`,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${BUSINESS_INFO.domain}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Accessibility Statement",
+        item: pageUrl,
+      },
+    ],
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: "Accessibility Statement | Spectrum Plumbing Irvine",
+    description:
+      "Spectrum Plumbing Irvine is committed to digital accessibility. Learn about our WCAG 2.1 AA conformance targets, assistive technology features, and feedback channels.",
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${BUSINESS_INFO.domain}/#website`,
+      url: `${BUSINESS_INFO.domain}/`,
+      name: BUSINESS_INFO.name,
+    },
+    about: {
+      "@id": `${BUSINESS_INFO.domain}/#organization`,
+    },
+    breadcrumb: {
+      "@id": `${pageUrl}#breadcrumbs`,
+    },
+    inLanguage: "en-US",
+  };
+
+  const articleSchema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": `${pageUrl}#article`,
+    isPartOf: {
+      "@type": "WebPage",
+      "@id": `${pageUrl}#webpage`,
+    },
+    headline: "Accessibility Statement | Spectrum Plumbing Irvine",
+    description:
+      "Spectrum Plumbing Irvine is committed to digital accessibility. Learn about our WCAG 2.1 AA conformance targets, assistive technology features, and feedback channels.",
+    url: pageUrl,
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": pageUrl,
+    },
+    image: [`${BUSINESS_INFO.domain}/og-image.jpg`],
+    datePublished: "2026-10-19T00:00:00Z",
+    dateModified: "2026-10-19T00:00:00Z",
+    author: {
+      "@type": "Organization",
+      "@id": `${BUSINESS_INFO.domain}/#organization`,
+      name: BUSINESS_INFO.name,
+      url: `${BUSINESS_INFO.domain}/`,
+    },
+    publisher: {
+      "@type": "Organization",
+      "@id": `${BUSINESS_INFO.domain}/#organization`,
+      name: BUSINESS_INFO.name,
+      url: `${BUSINESS_INFO.domain}/`,
+      logo: {
+        "@type": "ImageObject",
+        "@id": `${BUSINESS_INFO.domain}/#logo`,
+        url: `${BUSINESS_INFO.domain}/logo.png`,
+      },
+    },
+    inLanguage: "en-US",
+  };
+
+  return [breadcrumbsSchema, webPageSchema, articleSchema];
+}
+
+export function generateFAQPageStructuredData() {
+  const pageUrl = `${BUSINESS_INFO.domain}/faq/`;
+
+  const breadcrumbsSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumbs`,
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${BUSINESS_INFO.domain}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Plumbing FAQ",
+        item: pageUrl,
+      },
+    ],
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${pageUrl}#webpage`,
+    url: pageUrl,
+    name: "Plumbing Frequently Asked Questions | Spectrum Plumbing Irvine",
+    description:
+      "Find clear answers to common residential plumbing questions in Irvine, CA. Slab leaks, water heater maintenance, drain clogs, pricing, and phone triage. Call (949) 539-8503.",
+    isPartOf: {
+      "@type": "WebSite",
+      "@id": `${BUSINESS_INFO.domain}/#website`,
+      url: `${BUSINESS_INFO.domain}/`,
+      name: BUSINESS_INFO.name,
+    },
+    about: {
+      "@id": `${BUSINESS_INFO.domain}/#organization`,
+    },
+    breadcrumb: {
+      "@id": `${pageUrl}#breadcrumbs`,
+    },
+    inLanguage: "en-US",
+  };
+
+  const allFaqItems = FAQ_CATEGORIES.flatMap((cat) => cat.items);
+
+  const faqPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${pageUrl}#faq`,
+    isPartOf: {
+      "@type": "WebPage",
+      "@id": `${pageUrl}#webpage`,
+    },
+    mainEntity: allFaqItems.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
+  return [breadcrumbsSchema, webPageSchema, faqPageSchema];
+}
+
+export function generateBreadcrumbsStructuredData(
+  pageUrl: string,
+  items: { name: string; url?: string }[]
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": `${pageUrl}#breadcrumbs`,
+    itemListElement: items.map((item, idx) => ({
+      "@type": "ListItem",
+      position: idx + 1,
+      name: item.name,
+      item: item.url || pageUrl,
+    })),
+  };
+}
+
+
+
 
 
 

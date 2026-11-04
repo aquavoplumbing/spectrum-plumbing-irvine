@@ -23,16 +23,17 @@ import { SERVICE_AREAS_DATA } from "@/data/serviceAreas";
 import { getAllBlogPosts } from "@/data/blog";
 import { getAllLocationSlugs } from "@/data/locations";
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
+import { generateSitemapStructuredData } from "@/lib/structuredData";
 
 export const metadata: Metadata = {
-  title: "HTML Sitemap & Complete Directory | Spectrum Plumbing Irvine",
+  title: "HTML Sitemap & Site Directory",
   description:
     "Explore the complete index of plumbing services, Irvine neighborhood guides, educational troubleshooting articles, company information, and legal policies.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/sitemap/`,
   },
   openGraph: {
-    title: "HTML Sitemap & Complete Directory | Spectrum Plumbing Irvine",
+    title: "HTML Sitemap & Site Directory | Spectrum Plumbing",
     description:
       "Explore the complete index of plumbing services, Irvine neighborhood guides, educational troubleshooting articles, and policies.",
     url: `${BUSINESS_INFO.domain}/sitemap/`,
@@ -50,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "HTML Sitemap & Complete Directory | Spectrum Plumbing Irvine",
+    title: "HTML Sitemap & Site Directory | Spectrum Plumbing",
     description:
       "Explore the complete index of plumbing services, Irvine neighborhood guides, educational troubleshooting articles, and policies.",
     images: ["/og-image.jpg"],
@@ -62,6 +63,7 @@ export const metadata: Metadata = {
 };
 
 export default function HTMLSitemapPage() {
+  const sitemapSchemas = generateSitemapStructuredData();
   const services = ALL_SERVICES_DATA;
   const publishedLocationSlugs = getAllLocationSlugs();
   const blogPosts = getAllBlogPosts();
@@ -92,6 +94,14 @@ export default function HTMLSitemapPage() {
 
   return (
     <div className="flex flex-col min-h-screen bg-[#F8FAFC]">
+      {/* HTML Sitemap Specific Structured Data */}
+      {sitemapSchemas.map((schema, index) => (
+        <script
+          key={index}
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+        />
+      ))}
       <Header />
 
       <main id="main-content" className="flex-1 py-14 md:py-20">
@@ -105,6 +115,7 @@ export default function HTMLSitemapPage() {
           </nav>
 
           <SectionHeading
+            as="h1"
             badge="Directory &amp; Navigation"
             title={
               <>
