@@ -301,9 +301,6 @@ export function generateServiceStructuredData(service: ServicePageData) {
       url: BUSINESS_INFO.domain,
       name: BUSINESS_INFO.name,
     },
-    breadcrumb: {
-      "@id": `${serviceUrl}#breadcrumbs`,
-    },
     inLanguage: "en-US",
   };
 
@@ -407,9 +404,6 @@ export function generateLocationStructuredData(location: LocationPageData) {
       "@id": `${BUSINESS_INFO.domain}/#website`,
       url: BUSINESS_INFO.domain,
       name: BUSINESS_INFO.name,
-    },
-    breadcrumb: {
-      "@id": `${locationUrl}#breadcrumbs`,
     },
     inLanguage: "en-US",
   };
@@ -559,9 +553,6 @@ export function generateSitemapStructuredData() {
     about: {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
     },
-    breadcrumb: {
-      "@id": `${sitemapUrl}#breadcrumbs`,
-    },
     inLanguage: "en-US",
   };
 
@@ -607,9 +598,6 @@ export function generateAccessibilityStructuredData() {
     },
     about: {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
-    },
-    breadcrumb: {
-      "@id": `${pageUrl}#breadcrumbs`,
     },
     inLanguage: "en-US",
   };
@@ -695,9 +683,6 @@ export function generateFAQPageStructuredData() {
     },
     about: {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
-    },
-    breadcrumb: {
-      "@id": `${pageUrl}#breadcrumbs`,
     },
     inLanguage: "en-US",
   };
