@@ -39,30 +39,30 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string; "aria-h
 const DEFAULT_TRUST_ITEMS = [
   {
     icon: MapPin,
-    title: "Irvine Villages & HOA Standards",
+    title: "Licensed Local Plumbing Contractors",
     metric: "10+ Villages",
-    description: "Specialized for Woodbridge, Northwood, Turtle Rock, and all Irvine HOAs.",
+    description: "CSLB-verified pros specialized for Woodbridge, Northwood, Turtle Rock, and Irvine HOAs.",
     gradient: "from-[#168DFF] to-[#38BDF8]",
   },
   {
     icon: Droplets,
     title: "IRWD Water Hardness Standards",
-    metric: "16–18 GPG",
-    description: "Irvine Ranch Water District mineral scale protection & tankless descaling.",
+    metric: "15–22 GPG",
+    description: "Irvine Ranch Water District mineral scale protection, softeners & tankless descaling.",
     gradient: "from-[#087BDB] to-[#168DFF]",
   },
   {
     icon: Gauge,
     title: "Municipal Pressure Regulators",
     metric: "55–75 PSI",
-    description: "PRV calibration against 90–120 PSI street supply surges.",
+    description: "PRV valve calibration and replacement against 90–120 PSI street supply surges.",
     gradient: "from-[#38BDF8] to-[#0284C7]",
   },
   {
     icon: PhoneCall,
-    title: "Call to Schedule Any Work",
+    title: "24/7 Emergency Dispatch Line",
     metric: "(949) 539-8503",
-    description: "Immediate phone triage & direct dispatch. Zero automated phone trees.",
+    description: "Immediate phone triage & same-day plumber dispatch. Zero automated phone trees.",
     gradient: "from-emerald-500 to-teal-400",
   },
 ];

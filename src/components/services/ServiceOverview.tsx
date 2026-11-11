@@ -91,9 +91,9 @@ export function ServiceOverview({ service }: ServiceOverviewProps) {
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold font-heading text-white">
+                    <h3 className="text-sm font-bold font-heading text-white">
                       Professional Diagnostic Standard
-                    </h4>
+                    </h3>
                     <p className="text-[11px] text-[#38BDF8]">
                       Irvine, CA Local Assistance
                     </p>

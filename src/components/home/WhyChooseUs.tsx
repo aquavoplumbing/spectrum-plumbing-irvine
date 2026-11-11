@@ -16,35 +16,35 @@ import { BUSINESS_PHONE } from "@/config/business";
 const DEFAULT_BENEFITS = [
   {
     icon: MapPin,
-    title: "Irvine-Focused Technical Guidance",
+    title: "Irvine HOA & Foundation Expertise",
     description:
-      "Guidance tailored specifically to Irvine villages, HOA architectural guidelines, concrete slab foundations, and municipal water hardness conditions (16–18 GPG).",
+      "Specialized guidance for Woodbridge, Northwood, Turtle Rock, and Great Park. Full compliance with Irvine post-tension slab foundations, architectural covenants, and IRWD water hardness (15–22 GPG).",
     highlight: "Slab & HOA Specialized",
   },
   {
-    icon: Droplets,
-    title: "Clear, Upfront Engineering Explanations",
+    icon: ShieldCheck,
+    title: "Licensed & Insured Plumbing Contractors",
     description:
-      "Understand what symptoms indicate an active emergency, what questions to ask, and what repair pathways exist before any technician steps foot into your home.",
-    highlight: "Transparent Advice",
+      "Connect exclusively with verified, CSLB-licensed local plumbing companies carrying full general liability and workers' compensation coverage.",
+    highlight: "CSLB Licensed",
   },
   {
     icon: PhoneCall,
-    title: "Direct Master Plumber Telephony",
+    title: "24/7 Master Phone Triage & Fast Dispatch",
     description:
-      "No waiting for email replies or filling out 10-step online forms. Call (949) 539-8503 to schedule any work and speak immediately with someone who understands residential plumbing.",
-    highlight: "Call to Schedule",
+      "No waiting for email replies or filling out 10-step online forms. Call (949) 539-8503 to schedule same-day plumbing repair directly with an experienced local specialist.",
+    highlight: "24/7 Phone Dispatch",
   },
   {
-    icon: Layers,
-    title: "Access to Qualified Local Specialists",
+    icon: Droplets,
+    title: "Upfront Estimates & Transparent Pricing",
     description:
-      "Connect with experienced, independent plumbing professionals specializing in your exact symptom, from water heater flushes to electronic slab leak locating.",
-    highlight: "Independent Pros",
+      "Receive honest, upfront diagnostic explanations and clear flat-rate quotes before any work begins. From same-day drain snaking to whole-home repiping, zero hidden fees.",
+    highlight: "Upfront Estimates",
   },
 ];
 
-const BENEFIT_ICONS = [MapPin, Droplets, PhoneCall, Layers, Sparkles, ShieldCheck];
+const BENEFIT_ICONS = [MapPin, ShieldCheck, PhoneCall, Droplets, Layers, Sparkles];
 
 export interface WhyChooseUsProps {
   heading?: string;
@@ -56,11 +56,11 @@ export interface WhyChooseUsProps {
 }
 
 export function WhyChooseUs({
-  heading = "Plumbing Help, Without the Guesswork",
-  subtitle = "When water is leaking under concrete or water heaters fail, you need fast, direct telephone clarity — not frustrating online forms or automated call queues.",
+  heading = "Trusted Irvine Plumbers — Fast, Reliable & Transparent",
+  subtitle = "When water is leaking under concrete foundations, sewer lines back up, or water heaters fail, you need an experienced licensed plumber in Irvine, CA — not frustrating online forms or automated call queues.",
   benefits,
   image = "/images/kitchen-sink-repair.jpg",
-  imageAlt = "Plumbing professional working on residential sink installation in Irvine home",
+  imageAlt = "Licensed plumber performing precision plumbing repair in Irvine home",
   ctaPlacement = "why_choose_cta",
 }: WhyChooseUsProps = {}) {
   const displayBenefits = benefits && benefits.length > 0
@@ -104,9 +104,9 @@ export function WhyChooseUs({
                     <ShieldCheck className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold font-heading text-white">
+                    <p className="text-sm font-bold font-heading text-white">
                       Verified Irvine Plumbing Network
-                    </h4>
+                    </p>
                     <p className="text-xs text-[#38BDF8]">
                       Serving Single-Family Homes, Condos & Estates
                     </p>

@@ -80,7 +80,7 @@ export function Header() {
                           Residential &amp; Commercial Plumbing Capabilities
                         </span>
                         <span className="text-[10px] font-semibold bg-cyan-500/15 text-cyan-300 px-2 py-0.5 rounded-full border border-cyan-500/30">
-                          18 Services
+                          Featured Services
                         </span>
                       </div>
 
@@ -117,7 +117,7 @@ export function Header() {
                           className="text-xs font-bold text-[#38BDF8] hover:text-white flex items-center gap-1.5 py-1 transition-colors group"
                           onClick={() => setServicesDropdownOpen(false)}
                         >
-                          <span>Explore All 18 Capabilities</span>
+                          <span>Explore All 23 Capabilities</span>
                           <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
                         </Link>
                         <a

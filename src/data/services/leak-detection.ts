@@ -2,35 +2,59 @@ import { ServicePageData } from "@/types/service";
 
 export const leakDetectionData: ServicePageData = {
   slug: "leak-detection-irvine-ca",
-  name: "Leak Detection",
-  primaryKeyword: "Leak Detection in Irvine, CA",
-  badge: "Non-Invasive Electronic Locating",
+  name: "Water Leak Detection",
+  primaryKeyword: "Water Leak Detection in Irvine, CA",
+  badge: "Non-Invasive Acoustic & Thermal Locating",
   seo: {
-    title: "Water Leak Detection Irvine, CA",
+    title: "Water Leak Detection Irvine CA | Non-Invasive Pipe Locating",
     description:
-      "Unexplained water bill spikes, warm floor patches, or sound of running water in Irvine? Non-invasive acoustic, thermal, and electronic leak detection. Call (949) 539-8503 for phone assistance.",
+      "Expert non-invasive water leak detection in Irvine, CA. Acoustic ground sonar & thermal infrared to locate hidden slab & wall leaks. Call (949) 539-8503 today.",
     canonical: "https://spectrumplumbingirvine.com/services/leak-detection-irvine-ca/",
     ogImage: "/images/leak-detection-acoustic.jpg",
     keywords: [
-      "Leak Detection Irvine CA",
-      "Hidden water leak detection Irvine",
-      "Acoustic pipe leak locating",
-      "Thermal imaging water leak Irvine",
-      "Underground pipe leak detection",
+      "leak detection",
+      "water leak detection",
+      "leak detection services",
+      "leak detection near me",
+      "plumbing leak detection",
+      "leak detection service",
+      "water leak detection near me",
+      "leak detection company",
+      "leak detection company near me",
+      "water leak detection company",
+      "leak detection services near me",
+      "water leak detection services",
+      "underground leak detection",
+      "leak detection and repair",
+      "leak detection specialist",
+      "water leak detection service",
+      "commercial leak detection",
+      "residential leak detection services",
+      "leak detection plumber",
+      "underground water leak detection",
+      "pipe leak detection",
+      "leak detection orange county",
+      "water leak detection orange county",
+      "water leak detection irvine",
+      "non-invasive leak detection",
+      "hidden leak detection",
+      "acoustic leak detection services",
+      "thermal imaging water leak irvine",
     ],
   },
   hero: {
-    eyebrow: "Non-Destructive Acoustic & Thermal Diagnostic",
-    heading: "Leak Detection Services in Irvine, CA",
+    eyebrow: "Irvine Non-Invasive Leak Detection Specialists • Orange County",
+    heading: "Water Leak Detection in Irvine, CA",
     description:
-      "Unexplained water bill spikes, warm floor patches, and damp baseboards often signal hidden pipe leaks. Discuss advanced acoustic and thermal locating techniques with an Irvine plumbing professional.",
+      "Unexplained water bill spikes, warm floor patches, damp baseboards, or the faint hiss of running water behind drywall frequently signal hidden pressurized pipe leaks. Left undetected, concealed pipe pinholes can undermine concrete foundations and trigger toxic mold growth. Spectrum Plumbing Irvine connects homeowners and commercial property managers with vetted, licensed leak detection specialists throughout Irvine, CA. Using advanced acoustic ground microphones, FLIR thermal infrared cameras, and precision pressure decay testing, independent diagnostic technicians locate subterranean slab leaks, wall pipe ruptures, and underground water main breaks within inches—completely eliminating speculative demolition. Call (949) 539-8503 for direct phone triage and same-day emergency leak locating.",
     image: "/images/leak-detection-acoustic.jpg",
-    imageAlt: "Plumbing specialist using electronic ground microphone acoustic listening disc to locate pressurized water leak",
+    imageAlt:
+      "Licensed plumber using electronic acoustic ground microphone and digital sensor to locate pressurized water leak in Irvine CA",
     ctaText: "Call (949) 539-8503",
     telemetryBadges: [
-      { icon: "Activity", title: "Acoustic Sonar", subtitle: "Microphone Disc" },
-      { icon: "Search", title: "Thermal Infrared", subtitle: "Temperature Mapping" },
-      { icon: "PhoneCall", title: "Direct Phone Call", subtitle: "Immediate Guidance" },
+      { icon: "Activity", title: "Acoustic Ground Sonar", subtitle: "Decibel Pinpointing" },
+      { icon: "Search", title: "Thermal Infrared", subtitle: "FLIR Temperature Mapping" },
+      { icon: "PhoneCall", title: "Direct Dispatch Line", subtitle: "(949) 539-8503" },
     ],
   },
   highlights: [
@@ -38,318 +62,418 @@ export const leakDetectionData: ServicePageData = {
       icon: "Activity",
       title: "Non-Invasive Precision",
       metric: "Zero Random Holes",
-      description: "Isolating pipe pinhole ruptures behind walls, under concrete, and beneath lawns without destructive demolition.",
+      description:
+        "Isolating pressurized pipe pinholes beneath concrete foundations, behind finished tile, and under landscaped yards with zero destructive exploratory trenching.",
     },
     {
       icon: "Search",
       title: "Thermal Infrared Cameras",
       metric: "FLIR Diagnostics",
-      description: "Visualizing temperature differentials to trace hot water lines and subfloor moisture blooms through flooring.",
+      description:
+        "Visualizing minute temperature differentials (as low as 0.05°C) to map escaping hot water blooms through hardwood, tile, and concrete slab subfloors.",
     },
     {
       icon: "Gauge",
       title: "Pressure Decay Testing",
       metric: "Pneumatic Isolation",
-      description: "Pressurizing individual plumbing zones to confirm whether hot or cold lines are compromised.",
+      description:
+        "Pressurizing separate domestic hot and cold lines with precision digital manometers to isolate which plumbing circuit has lost hydraulic pressure.",
     },
     {
       icon: "PhoneCall",
-      title: "Direct Master Telephony",
-      metric: "Immediate Call",
-      description: "Discuss meter readings, floor symptoms, and shutoff guidance directly over the phone.",
+      title: "Emergency Same-Day Hotline",
+      metric: "Immediate Dispatch",
+      description:
+        "Call (949) 539-8503 to verify low-flow water meter status, get emergency water shutoff guidance, and dispatch an Irvine leak detection specialist.",
     },
   ],
   overview: {
-    eyebrow: "Advanced Leak Locating",
+    eyebrow: "Scientific Non-Destructive Leak Locating",
     heading: "Locating Hidden Water Leaks in Irvine Properties",
     paragraphs: [
-      "Water leaks that occur inside walls, ceilings, or underneath concrete slab foundations are among the most deceptive and damaging plumbing hazards facing Irvine homeowners. Unlike a dripping kitchen faucet, a pressurized supply pipe rupture can discharge hundreds of gallons of water per day unseen, saturating structural framing, drywall, and subflooring.",
-      "Most single-family homes and townhomes in Irvine utilize copper water distribution piping routed under concrete slabs or through interior partition walls. Over years of exposure to pressurized municipal water, slight pipe vibrations against concrete aggregate, combined with chemical pitting from chloramines and hard water minerals, create microscopic pinhole perforations.",
-      "In the past, plumbers searched for leaks by tearing open large sections of drywall or breaking apart flooring on speculation. Modern non-invasive leak detection replaces guesswork with scientific instrumentation. High-gain acoustic listening equipment, thermal infrared imaging, and ultrasonic frequency sensors allow technicians to pinpoint the exact leak location within inches, preserving your finishes and saving thousands of dollars in restoration costs.",
+      "Water leaks that develop inside walls, ceilings, or underneath concrete slab foundations are among the most deceptive and damaging plumbing hazards facing Irvine homeowners. Unlike a visible dripping kitchen faucet, a pressurized domestic water supply pipe rupture can discharge hundreds to thousands of gallons per day completely unseen, silently saturating structural framing, drywall insulation, and concrete subfloors.",
+      "Most single-family residences, condominiums, and townhomes across Irvine—especially in communities like Woodbridge, Northwood, Westpark, and Turtle Rock built between the 1970s and 2000s—utilize copper water distribution piping routed under monolithic concrete slabs. Over years of continuous exposure to pressurized municipal water from the Irvine Ranch Water District (IRWD), hard water mineral calcification (16–18 GPG), chloramine disinfectant chemical pitting, and friction against concrete aggregate cause microscopic pinhole perforations.",
+      "In the past, plumbers searched for hidden pipe leaks by randomly knocking holes in drywall or breaking through expensive finished flooring on guesswork. Modern non-invasive leak detection replaces destructive speculation with acoustic ground microphones, thermal infrared imaging, and electromagnetic pipe locators. By analyzing ultrasonic frequencies and thermal blooms, specialized technicians pinpoint the exact leak location within a 6- to 12-inch radius, protecting your flooring and saving thousands of dollars in restoration costs.",
     ],
-    image: "/images/leak-detection-acoustic.jpg",
-    imageAlt: "Technician operating thermal imaging camera displaying hot water leak signatures beneath flooring",
+    image: "/images/slab-leak-inspection.jpg",
+    imageAlt:
+      "Plumbing specialist utilizing thermal infrared camera and acoustic listening device to detect hidden water line leak",
     bulletPoints: [
-      "Water utility meters that continue spinning while every household valve and fixture is tightly closed",
-      "Warm or hot patches detected on hardwood, laminate, or tile flooring in hallways, kitchens, or bathrooms",
-      "Persistent sound of rushing or hissing water inside walls when no appliances are running",
-      "Damp baseboards, discolored drywall tape, or sudden musty odors near baseboards",
+      "Irvine Ranch Water District (IRWD) meter low-flow triangle spinning while all home fixtures are shut off",
+      "Localized warm or hot patches detected on hardwood, laminate, or tile flooring across living areas",
+      "Persistent sound of rushing, hissing, or trickling water inside wall cavities or beneath the foundation slab",
+      "Damp baseboards, bubbling paint, warped floorboards, or sudden mold odors along interior walls",
+      "Sudden, unexplained doubling or tripling of monthly municipal water bills without changes in usage",
+      "Noticeable drop in shower or sink water pressure accompanied by damp ceiling spots downstairs",
     ],
-    secondaryHeading: "The Importance of Fast Phone Triage",
+    secondaryHeading: "The Critical Importance of Immediate Water Leak Triage",
     secondaryParagraphs: [
-      "Every hour a pressurized water leak runs unchecked increases the risk of mold colonization, foundation destabilization, and wood rot. Learning how to check your water meter's low-flow indicator dial can verify within minutes whether you have an active leak.",
-      "Calling our Irvine phone line at (949) 539-8503 gives you immediate direct access to a plumbing professional who can walk you through the meter test, advise you on isolating hot versus cold lines, and coordinate specialized acoustic detection equipment.",
+      "A pressurized pinhole leak in a 1/2-inch or 3/4-inch copper pipe discharging at standard Irvine household pressure (60–80 PSI) can release hundreds of gallons of water per day into your foundation or subfloor. Left unaddressed, subterranean moisture erodes supporting soil, creates foundation voids, destabilizes concrete slabs, and triggers dangerous toxic mold growth inside wall cavities within 24 to 48 hours.",
+      "Calling our direct Irvine telephone line at (949) 539-8503 connects you immediately with an experienced plumbing professional. We walk you through checking your outdoor water meter's low-flow dial, guide you through isolating your main shutoff valve or water heater circuit, and dispatch a certified leak detection specialist equipped with acoustic sonar and thermal radiometers.",
     ],
   },
   symptoms: {
     heading: "Warning Signs of a Hidden Water Leak",
-    subtitle: "Watch for these key indicators that a pressurized water line has failed inside your home.",
+    subtitle:
+      "Watch for these critical indicators that a pressurized water line has failed inside your Irvine home or under the foundation.",
     items: [
       {
         icon: "Gauge",
         title: "Spike in Monthly Water Utility Bill",
-        description: "An unexpected doubling or tripling of your IRWD water bill without any change in irrigation or household usage.",
+        description:
+          "An unexpected doubling or tripling of your IRWD water bill without any change in household occupants or landscape irrigation schedules.",
         severity: "urgent",
       },
       {
         icon: "Activity",
-        title: "Spinning Water Meter Indicator",
-        description: "The small red or blue triangle or digital flow rate indicator on your outdoor meter spins with all faucets shut off.",
+        title: "Spinning Water Meter Low-Flow Dial",
+        description:
+          "The small triangular flow indicator or digital decimal flow meter at the curb moves continuously while all household taps are closed.",
         severity: "urgent",
       },
       {
         icon: "Flame",
-        title: "Warm Spots on Flooring",
-        description: "Noticeably warm tile or wood flooring indicating an under-slab hot water line rupture radiating heat upward.",
+        title: "Warm Flooring Patches",
+        description:
+          "Noticeably warm tile, hardwood, or carpeted areas indicating an under-slab hot water copper line rupture radiating heat upward through concrete.",
         severity: "high",
       },
       {
         icon: "Volume2",
-        title: "Hissing Sound Inside Walls",
-        description: "A faint continuous hissing or trickling sound behind drywall or beneath the foundation slab.",
+        title: "Continuous Hissing Sound in Walls",
+        description:
+          "A faint, steady hissing, whooshing, or trickling sound behind drywall or beneath flooring when all appliances are completely idle.",
         severity: "high",
       },
       {
         icon: "AlertTriangle",
-        title: "Damp Baseboards or Peeling Paint",
-        description: "Swelling baseboards, bubbling paint, or discolored drywall corners along interior partition walls.",
+        title: "Damp Baseboards & Warped Flooring",
+        description:
+          "Swelling baseboards, discolored drywall corners, buckling hardwood, or peeling linoleum along interior hallway and bathroom walls.",
         severity: "medium",
       },
       {
         icon: "Droplets",
-        title: "Unexplained Mold or Musty Smells",
-        description: "Persistent damp or earthy odors in closets, cabinets, or hallways without visible standing water.",
+        title: "Musty Odors & Unexplained Mold",
+        description:
+          "Persistent damp, earthy smells in closets, crawl spaces, or vanities, indicating sub-surface moisture accumulation and active microbial growth.",
         severity: "medium",
       },
     ],
   },
   serviceTypes: {
-    heading: "Types of Leak Detection Services Handled",
-    subtitle: "Precision non-invasive locating for pressurized, drainage, and irrigation systems.",
+    heading: "Types of Water Leak Detection Services in Irvine",
+    subtitle:
+      "Comprehensive non-destructive diagnostic locating for pressurized domestic supply lines, under-slab plumbing, and main service lines.",
     items: [
       {
-        title: "Slab Foundation Acoustic Locating",
-        description: "Using ground microphones to isolate pressurized copper pinhole ruptures buried beneath 4–6 inches of concrete.",
+        title: "Under-Slab Acoustic Water Leak Detection",
+        description:
+          "Deploying high-gain electronic ground microphones to isolate pressurized copper pinhole ruptures buried beneath 4–6 inches of concrete slab foundation.",
         icon: "Activity",
-        badge: "Slab Focus",
+        badge: "Slab Foundation Focus",
       },
       {
         title: "Thermal Infrared Wall & Floor Scanning",
-        description: "High-resolution infrared cameras detecting temperature anomalies that reveal hidden hot water line leaks and damp insulation.",
+        description:
+          "High-resolution FLIR infrared cameras detecting subtle temperature differentials to reveal hidden hot water line leaks and damp wall cavities.",
         icon: "Search",
-        badge: "Thermal FLIR",
+        badge: "FLIR Non-Invasive",
       },
       {
-        title: "Pneumatic Isolation Pressure Testing",
-        description: "Isolating hot and cold domestic water zones with air gauges to confirm which circuit has lost pressure integrity.",
-        icon: "Gauge",
-      },
-      {
-        title: "Outdoor Main Service Line Tracing",
-        description: "Locating underground water main pipe failures between the street meter box and your home's foundation shutoff.",
+        title: "Underground Main Water Service Line Tracing",
+        description:
+          "Electromagnetic pipe locators and ground sonar tracking buried water main lines between the street municipal meter box and the house shutoff.",
         icon: "GitBranch",
+        badge: "Yard & Trenchless",
       },
       {
-        title: "Ceiling & Second-Story Pipe Leaks",
-        description: "Tracing moisture paths from second-story bathroom waste stacks and supply risers down through first-story drywall.",
-        icon: "ArrowUpCircle",
+        title: "Residential Plumbing Leak Detection & Repair",
+        description:
+          "Comprehensive whole-home diagnostic locating for hidden bathroom supply risers, kitchen island lines, and multi-story ceiling pipe leaks.",
+        icon: "Wrench",
+        badge: "Whole-Home",
       },
       {
-        title: "Landscape Irrigation Leak Detection",
-        description: "Pinpointing broken underground sprinkler manifolds, cracked lateral PVC lines, and failing anti-siphon valves.",
-        icon: "Droplets",
+        title: "Commercial Water Leak Detection",
+        description:
+          "Precision non-destructive leak locating for Irvine commercial office buildings, retail plazas, restaurants, and homeowner association facilities.",
+        icon: "Building2",
+        badge: "Commercial ASME",
+      },
+      {
+        title: "Ultrasonic & Tracer Gas Micro-Leak Testing",
+        description:
+          "Evacuating water lines and charging them with non-toxic 95% nitrogen / 5% hydrogen tracer gas to locate deep, elusive micro-leaks under slabs.",
+        icon: "Gauge",
+        badge: "Deep Subterranean",
       },
     ],
   },
   midPageCTA: {
     eyebrow: "Direct Irvine Plumbing Assistance",
-    heading: "Concerned About a Hidden Water Leak?",
-    highlightText: "Speak With a Specialist Immediately.",
+    heading: "Suspect a Hidden Water Leak Under Your Slab or Inside Walls?",
+    highlightText: "Speak Directly With an Irvine Leak Detection Specialist.",
     description:
-      "Call to discuss your meter readings, symptoms, and non-invasive acoustic detection options in Irvine. Direct phone access with experienced local trade specialists.",
+      "Call (949) 539-8503 now to review your water meter flow indicator, receive immediate shutoff guidance, and schedule precision non-invasive acoustic leak detection.",
     ctaText: "Call (949) 539-8503",
-    bulletPoints: ["Zero waiting forms", "Direct phone conversation", "Non-invasive electronic precision"],
+    bulletPoints: [
+      "Same-day emergency leak locating dispatch",
+      "Non-invasive acoustic & FLIR thermal scanning",
+      "Direct phone triage with zero hold times",
+    ],
   },
   process: {
     badge: "Non-Destructive Procedure",
-    heading: "How Electronic Leak Detection Works",
-    subtitle: "A systematic 4-step diagnostic protocol designed to locate leaks without unnecessary demolition.",
+    heading: "Our 4-Step Code-Compliant Leak Detection Process",
+    subtitle:
+      "A systematic scientific diagnostic protocol designed to pinpoint pipe failures accurately without unnecessary demolition.",
     steps: [
       {
         step: "01",
-        title: "Phone Consultation & Meter Verification",
-        description: `Call ${"(949) 539-8503"} to review your water meter flow status, identify affected zones, and give shutoff advice.`,
+        title: "Phone Triage & Water Meter Verification",
+        description:
+          "Call (949) 539-8503 to review your water meter low-flow dial readings, identify affected plumbing zones, and receive step-by-step emergency water shutoff guidance.",
         highlight: "Phone Intake",
       },
       {
         step: "02",
-        title: "System Isolation & Pressure Decay Test",
-        description: "Shut off the water heater to separate hot and cold plumbing circuits, using digital gauges to identify which line leaks.",
-        highlight: "Zone Isolation",
+        title: "Pneumatic Pressure Decay & Zone Isolation",
+        description:
+          "Plumbers isolate the water heater to separate hot and cold domestic water circuits, attaching digital test gauges to verify the exact pressure drop rate on each line.",
+        highlight: "Circuit Isolation",
       },
       {
         step: "03",
-        title: "Acoustic Ground Microphone Scanning",
-        description: "Apply high-frequency acoustic listening discs across floors and walls to trace the sound of pressurized escaping water.",
+        title: "Acoustic Ground Sonar & Frequency Filtering",
+        description:
+          "Technicians position acoustic ground listening sensors along pipe trajectories, filtering out ambient background noise to pinpoint the sonic peak of escaping water.",
         highlight: "Acoustic Pinpointing",
       },
       {
         step: "04",
-        title: "Thermal Confirmation & Repair Plan",
-        description: "Confirm location with thermal imaging, mark the precise spot on the floor or wall, and explain optimal repair options.",
+        title: "Thermal Infrared Confirmation & Precise Marking",
+        description:
+          "Thermal cameras verify moisture spread and thermal blooms. The exact pipe failure coordinate is marked on the floor or wall within inches, accompanied by repair options.",
         highlight: "Exact Coordinate Marking",
       },
     ],
   },
   methods: {
-    heading: "Scientific Leak Detection Technologies",
-    subtitle: "How specialized diagnostic equipment locates subterranean and concealed pipe ruptures.",
+    heading: "Scientific Leak Detection Technologies & Instrumentation",
+    subtitle:
+      "How specialized diagnostic equipment locates subterranean and concealed pipe ruptures without invasive wall or floor damage.",
     items: [
       {
-        title: "Acoustic Ground Microphones",
+        title: "Acoustic Ground Microphones & Listening Discs",
         description:
-          "Pressurized water escaping a pipe creates distinct acoustic frequencies (often between 200 Hz and 2,500 Hz). High-sensitivity surface sensors filter out ambient background noise to pinpoint the loudest point of sonic emission.",
-        consideration: "The gold standard for locating slab leaks under tile, wood, and concrete.",
+          "Pressurized water escaping a pipe rupture creates distinctive acoustic vibrations (typically 200 Hz to 2,500 Hz). High-sensitivity surface sensors filter background noise to identify the loudest point of sonic emission beneath concrete slabs.",
+        consideration: "The industry standard for pinpointing under-slab copper pinhole leaks under tile, wood, and concrete.",
       },
       {
-        title: "FLIR Thermal Infrared Radiometers",
+        title: "FLIR High-Resolution Thermal Infrared Radiometers",
         description:
-          "Thermal radiometers detect minute surface temperature variations (as small as 0.05°C). Escaping hot water blooms outward through subflooring and drywall, creating high-contrast thermal patterns visible on the camera screen.",
-        consideration: "Rapidly maps hot water line pathways through finished living areas.",
+          "Thermal radiometers detect minute surface temperature differentials (as sensitive as 0.05°C). Escaping hot water blooms outward through concrete, subflooring, and drywall, creating high-contrast thermal patterns visible on the digital display.",
+        consideration: "Rapidly maps hot water supply line pathways and damp drywall without making a single cut.",
       },
       {
-        title: "Tracer Gas Sniffing (Nitrogen/Hydrogen)",
+        title: "Electromagnetic Pipe Locators & Signal Inducers",
         description:
-          "For very small or non-pressurized leaks, pipes are evacuated of water and charged with a harmless 95% nitrogen / 5% hydrogen tracer gas. Sensitive electronic gas detectors sniff the microscopic gas molecules rising through concrete.",
-        consideration: "Used for difficult, deep, or low-pressure line locating.",
+          "Transmitters induce a specific radio-frequency signal along buried metallic copper lines. A hand-held receiver traces the exact physical trajectory, bends, and depth of the pipe underground before any repair work begins.",
+        consideration: "Prevents accidental damage to adjacent post-tension cables, electrical conduits, or gas lines.",
       },
       {
-        title: "Electromagnetic Pipe Tracers",
+        title: "Non-Toxic Tracer Gas Testing (Nitrogen / Hydrogen)",
         description:
-          "Transmitters induce a radio frequency signal along buried metallic copper lines. A hand-held receiver traces the exact physical path and depth of the pipe underground before any cutting begins.",
-        consideration: "Prevents accidental damage to adjacent electrical conduits or gas pipes.",
+          "For very small or non-pressurized micro-leaks, water is evacuated from the line and replaced with a safe, non-flammable 95% nitrogen / 5% hydrogen gas mixture. Sensitive electronic sniffer probes detect the microscopic gas molecules rising through concrete.",
+        consideration: "Essential for extremely deep subterranean piping or intermittent slow-drip leaks.",
       },
     ],
     safetyNotice:
-      "If you notice water pooling near electrical outlets, baseboard heaters, or switchboards, immediately shut off the main electrical breaker to the affected room to prevent electrical shock or fire hazards.",
+      "If you notice water pooling near electrical baseboards, wall outlets, or service panels, immediately shut off the main electrical breaker to the affected room to prevent electrical shock or fire hazards before inspecting further.",
   },
   pricingFactors: {
-    heading: "What Affects Leak Detection Costs in Irvine?",
-    subtitle: "Understanding the factors that influence diagnostic locating pricing.",
+    heading: "Understanding Water Leak Detection Costs in Irvine",
+    subtitle:
+      "A transparent overview of factors influencing diagnostic locating fees and non-invasive testing.",
     factors: [
       {
-        title: "System Type (Hot, Cold, Drainage)",
-        description: "Pressurized hot water lines are the fastest to locate due to thermal imaging. Cold water lines or intermittent drain line leaks require more intricate acoustic or pressure decay testing.",
+        title: "Plumbing Circuit & System Type",
+        description:
+          "Pressurized domestic hot water lines are the fastest to locate using thermal imaging. Cold water lines, hidden drainage waste stacks, or irrigation systems require more intricate acoustic or pressure decay testing.",
         impact: "Diagnostic methodology",
       },
       {
-        title: "Foundation & Flooring Material",
-        description: "Thick concrete slab foundations covered with multiple layers of hardwood, soundproofing underlayment, or thick tile dampen sound and require specialized sensors.",
+        title: "Flooring & Foundation Construction",
+        description:
+          "Bare concrete slabs allow rapid acoustic transmission. Thick monolithic post-tension foundations covered with luxury vinyl, engineered hardwood, soundproofing cork underlayment, or stone tile dampen sound and require high-gain sensors.",
         impact: "Acoustic attenuation",
       },
       {
-        title: "Scope (Single Line vs. Whole Property)",
-        description: "Locating an isolated residential line leak requires less time than tracing complex multi-branch outdoor landscape irrigation or commercial distribution networks.",
+        title: "Scope & Property Footprint",
+        description:
+          "Locating an isolated residential line leak requires less time than tracing complex multi-branch outdoor landscape irrigation, pool supply lines, or commercial multi-story distribution networks.",
         impact: "Property scale",
       },
       {
         title: "Accessibility of Valves & Manifolds",
-        description: "Properties with clearly accessible shutoff valves, angle stops, and manifolds allow rapid circuit isolation, saving labor time.",
+        description:
+          "Properties with clearly accessible angle stops, water heater isolation valves, and exterior manifold shutoffs allow technicians to isolate circuits rapidly, reducing diagnostic labor time.",
         impact: "Diagnostic speed",
       },
     ],
     pricingNote:
-      "Professional leak detection is an investment that prevents tens of thousands of dollars in exploratory drywall demolition. Call (949) 539-8503 to discuss your symptoms and get diagnostic guidance.",
+      "In Irvine, professional residential water leak detection typically ranges from $250 to $550 for standard acoustic and thermal locating, depending on property size and whether the leak is on a hot or cold domestic supply line. Commercial and complex underground line locating ranges from $500 to $950+. Professional non-invasive leak detection saves thousands of dollars by preventing exploratory demolition of expensive tile or hardwood flooring. Call (949) 539-8503 for an upfront, transparent phone estimate tailored to your home.",
   },
   whyChooseUs: {
     heading: "Why Irvine Homeowners Call Spectrum Plumbing Irvine",
-    subtitle: "A trusted local telephone referral platform connecting you with qualified independent plumbing specialists.",
+    subtitle:
+      "A trusted local telephone referral platform connecting you with qualified independent plumbing specialists.",
     benefits: [
       {
         title: "Specialized in Irvine Slab Architecture",
-        description: "Deep understanding of post-tension slabs, copper manifolding, and local Irvine water supply conditions.",
+        description:
+          "Deep familiarity with monolithic and post-tension slabs, copper manifold configurations, and local Irvine Ranch Water District water chemistry.",
         highlight: "Irvine Focused",
       },
       {
-        title: "Direct Phone Dialogue",
-        description: "Speak directly with an experienced professional who can guide you on immediate shutoff procedures and meter checks.",
-        highlight: "Zero Phone Trees",
+        title: "Direct Master Telephony With Zero Hold Time",
+        description:
+          "Speak directly with an experienced professional at (949) 539-8503 who understands water leak diagnosis and can guide you through immediate shutoff steps.",
+        highlight: "Direct Access",
       },
       {
         title: "Non-Destructive Philosophy",
-        description: "We connect you with specialists who prioritize scientific locating over invasive, exploratory drywall cutting.",
+        description:
+          "We connect you with specialists who prioritize scientific electronic locating over invasive, exploratory drywall cutting or floor jackhammering.",
         highlight: "Preserve Finishes",
       },
       {
         title: "Licensed & Insured Local Network",
-        description: "Connect with independent local contractors equipped with professional acoustic and thermal detection gear.",
-        highlight: "Certified Specialists",
+        description:
+          "Connecting you with independent local contractors equipped with commercial-grade acoustic listening sensors and FLIR thermal radiometers.",
+        highlight: "Licensed & Insured",
       },
     ],
   },
   localInsights: {
-    heading: "Leak Dynamics in Irvine Neighborhoods",
-    subtitle: "Why hidden plumbing leaks occur frequently across Orange County residential properties.",
+    heading: "Water Leak Dynamics Across Irvine Communities",
+    subtitle:
+      "Why hidden plumbing leaks occur frequently in Orange County master-planned developments.",
     paragraphs: [
-      "In Irvine master-planned villages such as Woodbridge, Westpark, Northwood, and Turtle Rock, single-family residences and townhomes are predominantly constructed on continuous monolithic concrete slab foundations. The original plumbing utilized Type M copper tubing embedded directly in soil beneath the slab or routed through the concrete pour itself.",
-      "Over 20 to 40 years of continuous service, several factors converge: chemical reactions between aggressive local soils and copper, the scouring effect of high mineral content water (16–18 GPG), and excessive municipal water pressure spikes. These stresses create microscopic pinhole leaks that saturate foundation subsoils long before water visibly surfaces.",
+      "In Irvine master-planned villages such as Woodbridge, Westpark, Northwood, and Turtle Rock, single-family residences, townhomes, and condominiums are predominantly constructed on continuous monolithic concrete slab foundations. The original plumbing utilized Type M copper tubing embedded directly in soil beneath the slab or routed through the concrete pour itself.",
+      "Over 20 to 40 years of continuous service, several factors converge: chemical reactions between aggressive local soils and copper, the scouring effect of high mineral content water (16–18 GPG) supplied by the Irvine Ranch Water District (IRWD), chloramine disinfectant chemical pitting, and excessive municipal water pressure spikes (65–85+ PSI). These stresses create microscopic pinhole leaks that saturate foundation subsoils long before water visibly surfaces.",
     ],
-    villages: ["Woodbridge", "Turtle Rock", "Northwood", "Westpark", "University Park", "Orchard Hills"],
+    villages: [
+      "Woodbridge",
+      "Turtle Rock",
+      "Northwood",
+      "Westpark",
+      "University Park",
+      "Orchard Hills",
+      "Portola Springs",
+      "Quail Hill",
+      "Great Park",
+      "Cypress Village",
+    ],
     practicalTip:
-      "Check your water meter twice a year: turn off all household water for 20 minutes and verify whether the meter's small triangular flow dial moves at all.",
+      "Perform a 20-minute water meter test twice a year: turn off all household water fixtures completely and check if the meter's small triangular or digital flow indicator moves at all.",
   },
   scenarios: [
     {
       village: "Woodbridge",
-      title: "Warm Kitchen Tile Floor Leak",
-      scenario: "Homeowner noticed a 4-foot section of kitchen tile floor was noticeably warm to the touch and their gas and water bills were both elevated.",
-      resolution: "Technician utilized acoustic listening sensors and thermal infrared imaging to locate a hot water copper line pinhole leak beneath the kitchen island slab.",
-      keyTakeaway: "Accurate pinpointing allowed an overhead PEX bypass reroute through the attic, completely avoiding breaking through kitchen tile flooring.",
+      villageSlug: "woodbridge",
+      title: "Warm Kitchen Tile Floor Hot Water Slab Leak",
+      scenario:
+        "A Woodbridge homeowner noticed a 4-foot section of kitchen tile floor was noticeably warm to the touch and their monthly IRWD water bill had nearly doubled.",
+      resolution:
+        "The technician deployed acoustic listening sensors and thermal infrared imaging to pinpoint a hot water copper line pinhole leak beneath the kitchen island slab within an 8-inch circle.",
+      keyTakeaway:
+        "Precise locating enabled an overhead PEX bypass reroute through the attic, completely avoiding breaking through expensive kitchen tile flooring.",
     },
     {
       village: "Turtle Rock",
-      title: "Unexplained 400-Gallon Daily Water Meter Spin",
-      scenario: "Customer received an IRWD high-consumption alert indicating continuous water flow of 18 gallons per hour with no visible water inside the home.",
-      resolution: "Acoustic detection traced a ruptured underground main copper service line 18 inches below the front lawn near the entryway.",
-      keyTakeaway: "Locating the exact spot allowed a small 2x2 foot excavation to repair the line within hours, preserving surrounding landscaping.",
+      villageSlug: "turtle-rock",
+      title: "Unexplained 400-Gallon Daily Water Meter Spin Under Front Lawn",
+      scenario:
+        "A customer received an IRWD high-consumption alert indicating continuous water flow of 18 gallons per hour with no visible water inside the residence.",
+      resolution:
+        "Acoustic ground microphones traced a ruptured underground main copper service line 18 inches below the front lawn near the entryway.",
+      keyTakeaway:
+        "Locating the exact spot allowed a localized 2x2 foot excavation to repair the line within hours, preserving surrounding landscaping.",
+    },
+    {
+      village: "Westpark",
+      villageSlug: "westpark",
+      title: "Concealed Second-Story Bathroom Riser Leak in Wall Cavity",
+      scenario:
+        "A Westpark townhome owner detected a faint hissing sound inside their living room wall accompanied by slight drywall tape bubbling near the ceiling baseboard.",
+      resolution:
+        "Technicians utilized thermal imaging to trace moisture spread up to a cracked 3/4-inch copper elbow serving the upstairs master bathroom.",
+      keyTakeaway:
+        "Thermal infrared mapping isolated the exact joint, allowing a clean 6x6 inch drywall access port rather than demolishing the entire living room wall.",
     },
   ],
   faqs: [
     {
-      id: "faq-how-meter-detects-leak",
-      question: "How do I use my water meter to check for a hidden leak?",
+      id: "faq-water-leak-detection-cost-irvine",
+      question: "How much does water leak detection cost in Irvine, CA?",
       answer:
-        "Ensure all faucets, showers, washing machines, and irrigation valves are completely shut off. Locate your IRWD meter box at the front curb, open the lid, and look at the low-flow indicator (a small red or blue triangle, star, or digital screen). If it is moving or showing flow, water is escaping somewhere on your property.",
+        "Water leak detection in Irvine typically costs between $250 and $550 for standard residential acoustic and thermal infrared locating. Complex commercial properties, deep underground main service lines, or multi-branch landscape irrigation systems range from $500 to $950+. Professional electronic leak detection prevents thousands of dollars in exploratory drywall tearing and flooring demolition. Call (949) 539-8503 for an upfront, transparent phone estimate tailored to your home.",
     },
     {
-      id: "faq-how-accurate-detection",
-      question: "How accurate is electronic acoustic leak detection?",
+      id: "faq-how-plumbers-find-hidden-leaks",
+      question: "How do plumbers find hidden water leaks without breaking walls or floors?",
       answer:
-        "In the hands of an experienced plumbing diagnostic specialist, acoustic ground sensors combined with thermal imaging typically locate under-slab leaks within a 6-inch to 12-inch radius, eliminating the need for exploratory trenching.",
+        "Diagnostic plumbers use non-invasive scientific instrumentation: acoustic ground microphones that listen to ultrasonic frequencies (200 Hz to 2,500 Hz) created by pressurized water escaping pipe pinholes, FLIR thermal infrared cameras that detect minute temperature changes (0.05°C) caused by moisture blooms, and electromagnetic pipe locators to trace pipe depth and layout.",
+    },
+    {
+      id: "faq-hot-vs-cold-water-line-leak",
+      question: "How can I tell if a leak is on my hot water line versus my cold water line?",
+      answer:
+        "Hot water line leaks typically cause warm or hot spots on tile, laminate, or hardwood floors, make the water heater run continuously, and spike your gas or electric utility bills. You can also shut off the cold water inlet valve on top of your water heater; if your water meter's low-flow dial stops spinning, the leak is on the hot water side.",
+    },
+    {
+      id: "faq-how-meter-detects-leak",
+      question: "How do I use my Irvine water meter to confirm a plumbing leak?",
+      answer:
+        "Turn off all indoor and outdoor water fixtures, including faucets, showers, laundry machines, and irrigation valves. Open your Irvine Ranch Water District (IRWD) meter box near the curb and inspect the low-flow indicator (a small red or blue triangle, star, or digital decimal display). If the indicator is moving or spinning while all fixtures are off, water is actively leaking on your property.",
     },
     {
       id: "faq-does-homeowners-insurance-cover",
-      question: "Does homeowners insurance cover leak detection in California?",
+      question: "Does homeowners insurance in California cover water leak detection services?",
       answer:
-        "Most standard California homeowners insurance policies cover the cost of locating the leak (access) and repairing resulting water damage, though the specific pipe repair itself is often the owner's responsibility. Check your individual policy terms.",
+        "In most California homeowners insurance policies, the cost of locating the leak (the 'tear-out' or diagnostic access) and repairing the resulting water damage is covered if the leak was sudden and accidental. However, the cost of repairing the plumbing pipe itself is typically the homeowner's responsibility. Always consult your insurance claims adjuster regarding your specific coverage terms.",
     },
     {
-      id: "faq-signs-hot-vs-cold-leak",
-      question: "How can I tell if a leak is on the hot or cold water line?",
+      id: "faq-how-accurate-detection",
+      question: "How accurate is electronic acoustic leak detection on concrete slabs?",
       answer:
-        "If the leak is on the hot water line, you may feel warm patches on floors, hear the water heater constantly hissing or cycling, or notice higher gas/electric bills. You can also shut off the cold valve into the water heater; if the water meter stops spinning, the leak is on the hot water side.",
+        "When performed by an experienced diagnostic specialist using commercial-grade acoustic listening discs and digital sound filters, under-slab leaks are typically pinpointed within a 6-inch to 12-inch radius. This surgical accuracy allows pinpoint spot repairs or clean overhead PEX bypasses without damaging post-tension cables or trenching across rooms.",
     },
     {
-      id: "faq-what-happens-if-ignored",
-      question: "What happens if a slab leak or hidden leak is ignored?",
+      id: "faq-underground-water-main-leak-signs",
+      question: "What are the signs of an underground water main leak between the meter and house?",
       answer:
-        "Unaddressed hidden leaks can wash away soil beneath concrete foundations, leading to slab cracking and structural shifting. Furthermore, moisture promotes toxic mold colonization inside walls, rots sill plates, and leads to astronomical water utility bills.",
+        "Signs include unexplained soggy or unusually lush green patches on your front lawn, sunken pavers or driveway asphalt, a continuous drop in household water pressure, and a spinning water meter even when the main house shutoff valve is completely closed.",
+    },
+    {
+      id: "faq-what-to-do-suspected-leak",
+      question: "What should I do immediately if I suspect a severe hidden water leak?",
+      answer:
+        "First, locate your home's main water shutoff valve (usually on the exterior front wall or in the garage) and turn it off clockwise to stop active water flow. If water is pooling near electrical outlets, shut off the room's circuit breaker. Then call (949) 539-8503 for immediate phone triage and emergency diagnostic dispatch.",
     },
     {
       id: "faq-how-long-detection-takes",
-      question: "How long does a professional leak detection inspection take?",
+      question: "How long does a professional leak detection service take?",
       answer:
-        "A typical residential leak detection service takes approximately 1.5 to 3 hours, depending on the home's square footage, flooring materials, and whether the leak is on a domestic supply line or irrigation system.",
+        "A standard residential leak detection inspection usually takes between 1.5 and 3 hours. The technician performs initial meter verification, isolates hot and cold lines with pressure gauges, conducts acoustic surface scans, and confirms coordinates with thermal imaging.",
+    },
+    {
+      id: "faq-difference-leak-detection-vs-slab-leak-repair",
+      question: "What is the difference between leak detection and slab leak repair?",
+      answer:
+        "Water leak detection is the non-destructive diagnostic service that identifies the exact physical failure point of a hidden pipe. Once the leak is pinpointed, slab leak repair is the surgical plumbing solution to fix it—either via a direct under-slab spot repair, an overhead PEX bypass reroute through the attic or walls, or a targeted pipe replacement.",
     },
   ],
   relatedServiceSlugs: [
@@ -359,11 +483,11 @@ export const leakDetectionData: ServicePageData = {
     "emergency-plumbing-irvine-ca",
   ],
   finalCTA: {
-    eyebrow: "Fast Non-Invasive Locating",
-    heading: "Suspecting a Hidden Water Leak in Irvine?",
-    highlightText: "Call Our Direct Line Today.",
+    eyebrow: "Fast Non-Invasive Locating Across Irvine",
+    heading: "Need Fast, Professional Water Leak Detection in Irvine, CA?",
+    highlightText: "Call Our Direct Telephone Line at (949) 539-8503 Now.",
     description:
-      "Call to discuss your leak symptoms with an experienced plumbing professional. We connect you directly with specialized diagnostic technicians serving Irvine and surrounding Orange County communities.",
+      "Speak directly with an experienced plumbing specialist to discuss your meter status, evaluate symptoms, and schedule precision non-invasive acoustic leak detection today.",
     ctaText: "Call (949) 539-8503",
   },
 };

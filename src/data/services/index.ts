@@ -17,20 +17,30 @@ import { commercialPlumbingData } from "./commercial-plumbing";
 import { waterSoftenerInstallationData } from "./water-softener-installation";
 import { backflowTestingData } from "./backflow-testing";
 import { sumpPumpRepairData } from "./sump-pump-repair";
+import { kitchenAndBathroomRemodelData } from "./kitchen-and-bathroom-remodel";
+import { trenchlessSewerRepairData } from "./trenchless-sewer-repair";
+import { waterHeaterReplacementData } from "./water-heater-replacement";
+import { wholeHomeCopperRepipingData } from "./whole-home-copper-repiping";
+import { cloggedDrainRepairData } from "./clogged-drain-repair";
 
 export const ALL_SERVICES_DATA: ServicePageData[] = [
   emergencyPlumbingData,
   drainCleaningData,
+  cloggedDrainRepairData,
   waterHeaterRepairData,
+  waterHeaterReplacementData,
   tanklessWaterHeatersData,
   leakDetectionData,
   slabLeakRepairData,
   sewerLineRepairData,
+  trenchlessSewerRepairData,
   hydroJettingData,
   toiletRepairData,
   faucetAndSinkRepairData,
   garbageDisposalRepairData,
+  kitchenAndBathroomRemodelData,
   pipeRepairAndRepipingData,
+  wholeHomeCopperRepipingData,
   waterLineRepairData,
   gasLineServicesData,
   commercialPlumbingData,
@@ -84,4 +94,9 @@ export {
   waterSoftenerInstallationData,
   backflowTestingData,
   sumpPumpRepairData,
+  kitchenAndBathroomRemodelData,
+  trenchlessSewerRepairData,
+  waterHeaterReplacementData,
+  wholeHomeCopperRepipingData,
+  cloggedDrainRepairData,
 };

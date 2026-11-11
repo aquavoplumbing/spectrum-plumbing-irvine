@@ -17,18 +17,18 @@ export interface MidPageCTAProps {
 }
 
 export function MidPageCTA({
-  eyebrow = "Direct Irvine Phone Line • Immediate Response",
+  eyebrow = "24/7 Irvine Plumber Dispatch • Immediate Phone Response",
   heading,
   highlightText,
-  description = "Call to discuss your plumbing issue and schedule any work directly with Irvine specialists. We connect you immediately with knowledgeable local technicians without waiting in phone queues.",
-  ctaText = `Call to Schedule • ${BUSINESS_PHONE.display}`,
+  description = "Urgent leak, cold shower, or clogged mainline? Call (949) 539-8503 to discuss symptoms and dispatch a local licensed plumber immediately. Fast, direct telephone connection with zero waiting in automated phone queues.",
+  ctaText = `Call 24/7 Plumber • ${BUSINESS_PHONE.display}`,
   image = "/images/copper-pipe-repair.jpg",
-  imageAlt = "Plumbing craftsmanship and precision pipe connection in Irvine",
+  imageAlt = "Licensed plumber performing copper pipe repair in Irvine",
   placement = "mid_page_cta",
   bulletPoints = [
-    "Call to schedule any work",
-    "Zero forms to fill out",
-    "Direct telephone dispatch",
+    "24/7 Emergency Dispatch",
+    "Same-Day Plumber Near You",
+    "Licensed & Insured Contractors",
   ],
 }: MidPageCTAProps = {}) {
   return (
@@ -100,7 +100,7 @@ export function MidPageCTA({
 
               <div className="relative z-10 self-end bg-[#030C17]/85 border border-cyan-400/30 backdrop-blur-md rounded-xl px-3.5 py-1.5 text-[11px] font-mono text-cyan-300 flex items-center gap-2 shadow-lg">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                <span>EST. DISPATCH: 15–45 MIN</span>
+                <span>DIRECT LOCAL DISPATCH • IRVINE</span>
               </div>
 
               <div className="relative z-10 p-4 sm:p-5 rounded-2xl bg-[#051426]/90 border border-cyan-400/35 backdrop-blur-xl text-center shadow-2xl mt-auto">

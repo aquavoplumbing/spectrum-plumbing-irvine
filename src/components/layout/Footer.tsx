@@ -91,7 +91,7 @@ export function Footer() {
                   href="/services/"
                   className="text-[#38BDF8] hover:underline font-bold inline-flex items-center gap-1.5 pt-1"
                 >
-                  <span>View All 15 Services →</span>
+                  <span>View All 23 Services →</span>
                 </Link>
               </li>
             </ul>

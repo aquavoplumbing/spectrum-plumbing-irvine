@@ -11,89 +11,93 @@ export interface FAQItem {
 export const FAQS_DATA: FAQItem[] = [
   {
     id: "faq-find-plumber",
-    question: "How can I find a plumber in Irvine, CA?",
+    question: "How do I find a reliable, licensed plumber in Irvine, CA?",
     answer:
-      "When facing a plumbing issue in Irvine, calling (949) 539-8503 directly connects you with local plumbing support. Simply describe the symptoms you are experiencing, such as a clogged drain, water heater failure, or leaking pipe. A representative will discuss your situation and connect you with available service options suited to your neighborhood and property type.",
+      "When facing a plumbing issue in Irvine, calling (949) 539-8503 directly connects you with experienced local plumbing contractors. Simply describe the symptoms you are experiencing—such as a leaking pipe, slab leak warm spot, clogged drain, or water heater failure. Our telephone triage matches you immediately with qualified independent plumbers familiar with Irvine Ranch Water District (IRWD) plumbing codes and local HOA architectural requirements, eliminating automated phone trees and lengthy delays.",
     serviceLink: {
-      text: "View available plumbing services",
+      text: "View all Irvine plumbing services",
       href: "#services",
     },
   },
   {
-    id: "faq-pipe-leaking",
-    question: "What should I do if a pipe starts leaking in my home?",
+    id: "faq-emergency-response-time",
+    question: "How quickly can an emergency plumber arrive at my Irvine home?",
     answer:
-      "First, prioritize personal safety and property protection. If the leak is isolated to a sink, toilet, or appliance, locate the fixture angle stop shutoff valve and turn it clockwise until water stops flowing. If the leak is inside a wall or cannot be stopped locally, shut off your home's main water supply valve (commonly situated near the front hose bib or in the garage). Once the flow is stopped, call (949) 539-8503 to arrange professional leak detection and pipe repair.",
+      "For urgent plumbing emergencies—including active pressurized pipe bursts, sewer backups, gas odor warnings, or rapid under-slab leaks—local Irvine technicians can typically be dispatched within 15 to 45 minutes across Irvine villages including Woodbridge, Northwood, Turtle Rock, Westpark, and Great Park. Calling (949) 539-8503 initiates live 24/7 emergency dispatch, allowing a specialist to walk you through immediate water shutoff steps while a plumber is en route.",
     serviceLink: {
-      text: "Learn more about leak detection",
-      href: "#services-leak",
+      text: "24/7 Emergency plumbing details",
+      href: "/services/emergency-plumbing-irvine-ca/",
     },
   },
   {
-    id: "faq-repeated-clogs",
-    question: "What causes household drains to clog repeatedly?",
+    id: "faq-same-day-service",
+    question: "Can I get same-day plumbing service or repair in Irvine, CA?",
     answer:
-      "Recurring clogs typically indicate that the obstruction is deeper within the drainage line rather than at the fixture trap. In kitchen sinks, cooking oils, hardened animal fats, and soap scum accumulate along pipe walls. In bathrooms, hair combines with grooming products. Furthermore, older cast iron or clay pipes can develop scale or root intrusions that catch passing debris. A professional motorized snake or hydro jetting service thoroughly removes built-up deposits rather than temporarily poking a hole through the obstruction.",
+      "Yes. Same-day plumbing repairs are readily available throughout Irvine for time-sensitive issues such as failed water heaters, running toilets, clogged kitchen sinks, garbage disposals, and minor drain blockages. Calling early in the morning guarantees priority scheduling for same-day diagnostics and repair. Independent contractors carry fully stocked service trucks equipped with commercial snaking gear, replacement valves, pressure regulators, and fittings.",
     serviceLink: {
-      text: "Explore drain cleaning solutions",
-      href: "#services-drain",
-    },
-  },
-  {
-    id: "faq-water-heater-timing",
-    question: "When should I call about a water heater problem?",
-    answer:
-      "You should contact a plumbing professional at the first sign of irregular operation. Warning signs include water taking excessively long to heat, hot water running out much faster than usual, visible rust or mineral deposits around the tank base, or popping sounds during heating cycles. Addressing these symptoms early can often save the unit through component replacement (such as a heating element or thermocouple) before catastrophic tank rupture occurs.",
-    serviceLink: {
-      text: "Explore water heater repair services",
-      href: "#services-water-heater",
-    },
-  },
-  {
-    id: "faq-slab-leak-signs",
-    question: "What are common signs of a slab leak?",
-    answer:
-      "Slab leaks occur when pressurized copper pipes running underneath a concrete foundation fail. Common indicators include hot spots under flooring, the sound of rushing water when all faucets are off, damp baseboards or unexplained moisture on carpets, and an unexpected increase in your monthly water bill. Because slab leaks can compromise foundation stability if left unresolved, prompt electronic leak detection is recommended.",
-    serviceLink: {
-      text: "Read about slab leak diagnosis",
-      href: "#services-slab",
+      text: "Schedule same-day plumbing repair",
+      href: "#services",
     },
   },
   {
     id: "faq-repair-costs",
-    question: "What factors affect the cost of plumbing repairs in Irvine?",
+    question: "How much does a plumber cost per hour in Irvine, and how are repairs priced?",
     answer:
-      "Plumbing repair costs depend on several technical variables: the specific nature of the problem, accessibility of the affected piping (e.g., exposed under a vanity vs. buried beneath a concrete slab), the materials required (such as Type L copper, PEX, or ABS fittings), and the time required for comprehensive diagnosis and testing. Calling (949) 539-8503 allows you to describe your situation and discuss realistic pricing factors before scheduling service.",
+      "In Irvine and Orange County, professional plumbing rates typically range from $95 to $195 per hour depending on job complexity, emergency timing, and specialized machinery required (such as hydro jetters or acoustic ground microphones). Many standard services—such as drain clearing, water heater replacement, and pressure regulator valve (PRV) swaps—are quoted on transparent flat-rate pricing upfront before work begins. Calling (949) 539-8503 lets you discuss symptoms and receive realistic price estimates with zero obligations.",
   },
   {
-    id: "faq-sewer-line",
-    question: "How do I know if my sewer line needs attention?",
+    id: "faq-slab-leak-signs",
+    question: "What are the early warning signs of an under-slab water leak in Irvine?",
     answer:
-      "A compromised mainline sewer lateral often reveals itself through multiple fixture backups. For example, if flushing your upstairs toilet causes the downstairs bathtub to gurgle or back up with water, your primary sewer line is likely blocked. Other signs include persistent sewage odors around exterior cleanouts and soggy or overly green patches on your lawn. High-definition video camera inspections allow specialists to locate tree roots, misaligned joints, or pipe belly dips accurately.",
+      "Because most Irvine homes are constructed on concrete post-tension slab foundations with buried copper piping, slab leaks are a common regional problem. Key warning signs include unexplained hot spots on carpet or tile flooring, the sound of running water when all taps are closed, spinning flow indicators on your IRWD water meter, damp baseboards, and a spike on your monthly water bill. Calling (949) 539-8503 arranges non-invasive electronic acoustic leak detection and infrared thermal imaging to pinpoint the exact failure point without exploratory slab trenching.",
     serviceLink: {
-      text: "Learn about sewer line inspections",
-      href: "#services-sewer",
+      text: "Read about slab leak diagnosis & repair",
+      href: "/services/slab-leak-repair-irvine-ca/",
     },
   },
   {
-    id: "faq-info-ready",
-    question: "What information should I have ready before calling?",
+    id: "faq-water-heater-timing",
+    question: "When should I repair vs replace a leaking or noisy water heater?",
     answer:
-      "To ensure an efficient and helpful conversation, have a few key details ready: the specific symptoms you have observed (drips, gurgling, odors, lack of hot water), which fixtures or rooms are affected, whether you have shut off the water supply, and your general neighborhood in Irvine. If you know the approximate age of your water heater or home, that context is also very useful.",
+      "If your tank water heater is under 8 years old and experiencing a faulty thermocouple, burner assembly, or failed heating element, targeted repairs are cost-effective. However, if the tank is between 8 to 12 years old, actively weeping water from the bottom seam, or producing loud rumbling sounds from heavy calcium carbonate sediment accumulation (common under Irvine's 15–22 GPG water hardness), replacement is the safest, most economical choice. Technicians can replace failed units with high-efficiency Bradford White/Rheem tanks or modern Navien/Rinnai tankless systems.",
+    serviceLink: {
+      text: "Explore water heater replacement services",
+      href: "/services/water-heater-replacement-irvine-ca/",
+    },
   },
   {
-    id: "faq-water-damage",
-    question: "Can plumbing issues cause structural or mold damage?",
+    id: "faq-repeated-clogs",
+    question: "Why do household drains and sewer lines back up repeatedly?",
     answer:
-      "Yes. Even minor continuous pinhole leaks or slow drain seepages can saturate subflooring, drywall, and structural studs over time. In warm Southern California climates, damp enclosed spaces can foster mold growth within 24 to 48 hours. Quick mitigation, identifying the leak source, and shutting off water are crucial to minimizing repair expenses.",
+      "Recurring drain blockages usually indicate an obstruction deep within the secondary branch lines or primary sewer lateral rather than a simple fixture trap clog. In Irvine homes, common culprits include solidified fats, oils, and grease (FOG), hardened calcium scale, and invasive tree roots in older clay or cast iron sewer mains. Rather than chemical store-bought drain cleaners that corrode copper and cast iron, professional hydro jetting scours pipe walls clean using 3,000–4,000 PSI high-velocity water, restoring full internal pipe diameter.",
+    serviceLink: {
+      text: "Explore drain cleaning & hydro jetting",
+      href: "/services/hydro-jetting-irvine-ca/",
+    },
+  },
+  {
+    id: "faq-emergency-shutoff-steps",
+    question: "What should I do during an urgent plumbing emergency before the plumber arrives?",
+    answer:
+      "Immediate action prevents extensive drywall and flooring water damage: 1) Locate your main water shutoff valve—usually located in the garage, on an exterior front wall near a hose bib, or inside the sidewalk meter box—and turn the handle clockwise or perpendicular to the pipe. 2) Open outdoor hose faucets and lower-level cold taps to relieve remaining line pressure. 3) If the leak is near electrical outlets or your water heater, turn off the corresponding breaker or gas control valve. 4) Call (949) 539-8503 immediately for priority emergency plumbing dispatch.",
+    serviceLink: {
+      text: "Emergency response protocols",
+      href: "/services/emergency-plumbing-irvine-ca/",
+    },
+  },
+  {
+    id: "faq-licensed-hoa",
+    question: "Are your affiliated plumbers licensed, insured, and experienced with Irvine HOAs?",
+    answer:
+      "Yes. We connect homeowners exclusively with thoroughly verified, independent CSLB-licensed plumbing contractors holding full general liability insurance and workers' compensation coverage. Participating technicians possess decades of hands-on experience navigating Irvine's unique HOA architectural regulations (including soundproofing requirements for multi-family condo complexes and approved exterior penetrations in master-planned villages like Woodbridge, Westpark, and Woodbury).",
   },
   {
     id: "faq-coverage-areas",
-    question: "Which Irvine neighborhoods are covered?",
+    question: "Which Irvine neighborhoods and villages are covered for direct dispatch?",
     answer:
-      "Assistance is available for residential communities across Irvine, including Woodbridge, Turtle Rock, Northwood, Westpark, University Park, Portola Springs, Great Park, Orchard Hills, Quail Hill, and Cypress Village. Call (949) 539-8503 to verify current technician availability for your specific location.",
+      "Comprehensive plumbing coverage spans all Irvine villages and zip codes: Woodbridge (92604, 92614), Northwood (92620), Turtle Rock (92603, 92612), Westpark (92606, 92614), University Park (92612), Portola Springs (92618), Great Park (92618), Orchard Hills (92602), Quail Hill (92603), Cypress Village (92618), Woodbury (92620), and Oak Creek (92618). Call (949) 539-8503 for immediate technician availability in your neighborhood.",
     serviceLink: {
-      text: "View Irvine neighborhood coverage",
+      text: "View all Irvine service areas",
       href: "#service-areas",
     },
   },

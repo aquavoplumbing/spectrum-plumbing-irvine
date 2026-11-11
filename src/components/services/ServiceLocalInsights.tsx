@@ -4,6 +4,30 @@ import { MapPin, Lightbulb, CheckCircle2, Sparkles, Building } from "lucide-reac
 import { ServicePageData } from "@/types/service";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 
+const VALID_LOCATION_SLUGS = new Set([
+  "cypress-village",
+  "great-park",
+  "northwood",
+  "orchard-hills",
+  "portola-springs",
+  "quail-hill",
+  "turtle-rock",
+  "university-park",
+  "westpark",
+  "woodbridge",
+]);
+
+function getVillageHref(village: string): string {
+  const slug = village
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  if (VALID_LOCATION_SLUGS.has(slug)) {
+    return `/service-areas/${slug}/`;
+  }
+  return "/service-areas/";
+}
+
 interface ServiceLocalInsightsProps {
   service: ServicePageData;
 }
@@ -35,9 +59,9 @@ export function ServiceLocalInsights({ service }: ServiceLocalInsightsProps) {
                   <Lightbulb className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold font-heading text-[#0F172A] uppercase tracking-wider mb-1">
+                  <h3 className="text-sm font-bold font-heading text-[#0F172A] uppercase tracking-wider mb-1">
                     Irvine Homeowner Tip
-                  </h4>
+                  </h3>
                   <p className="text-xs sm:text-sm text-[#475569] leading-relaxed">
                     {localInsights.practicalTip}
                   </p>
@@ -72,7 +96,7 @@ export function ServiceLocalInsights({ service }: ServiceLocalInsightsProps) {
                 {localInsights.villages.map((village, idx) => (
                   <Link
                     key={idx}
-                    href={`/#area-${village.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                    href={getVillageHref(village)}
                     className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#F0F7FF] text-[#087BDB] border border-[#168DFF]/20 text-xs font-semibold hover:bg-[#168DFF] hover:text-white transition-all shadow-sm"
                   >
                     <MapPin className="w-3 h-3" />

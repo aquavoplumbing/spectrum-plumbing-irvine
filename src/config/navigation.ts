@@ -17,7 +17,7 @@ export const MAIN_NAVIGATION: NavItem[] = [
       {
         title: "All Plumbing Services",
         href: "/services/",
-        description: "Explore all 18 specialized residential and commercial plumbing capabilities.",
+        description: "Explore all 23 specialized residential and commercial plumbing capabilities.",
       },
       {
         title: "Emergency Plumbing",
@@ -25,19 +25,24 @@ export const MAIN_NAVIGATION: NavItem[] = [
         description: "Prompt phone connection for urgent residential plumbing issues in Irvine.",
       },
       {
-        title: "Water Softener Installation",
-        href: "/services/water-softener-installation-irvine-ca/",
-        description: "Whole-home hard water softening and filtration systems for IRWD water.",
+        title: "Clogged Drain Repair",
+        href: "/services/clogged-drain-repair-irvine-ca/",
+        description: "Fast mechanical snaking and clearing for backed-up sinks, showers, and toilets.",
       },
       {
-        title: "Drain Cleaning",
+        title: "Drain Cleaning & Rooter",
         href: "/services/drain-cleaning-irvine-ca/",
-        description: "Solutions for stubborn clogs, slow drains, and recurring blockages.",
+        description: "Motorized rooter cabling, mainline cleanout clearing, and camera diagnostics.",
       },
       {
         title: "Water Heater Repair",
         href: "/services/water-heater-repair-irvine-ca/",
         description: "Diagnosis and service for conventional tank water heater issues.",
+      },
+      {
+        title: "Water Heater Replacement",
+        href: "/services/water-heater-replacement-irvine-ca/",
+        description: "Code-compliant SCAQMD Ultra-Low NOx tank and high-efficiency replacements.",
       },
       {
         title: "Tankless Water Heaters",
@@ -55,14 +60,34 @@ export const MAIN_NAVIGATION: NavItem[] = [
         description: "Specialized assistance for foundation and under-slab copper pipe leaks.",
       },
       {
+        title: "Whole-Home Copper Repiping",
+        href: "/services/whole-home-copper-repiping-irvine-ca/",
+        description: "Complete Type L copper overhead reroutes and slab leak pipe replacements.",
+      },
+      {
         title: "Sewer Line Repair",
         href: "/services/sewer-line-repair-irvine-ca/",
         description: "Camera inspection and rehabilitation for mainline sewer concerns.",
       },
       {
+        title: "Trenchless Sewer Repair",
+        href: "/services/trenchless-sewer-repair-irvine-ca/",
+        description: "No-dig CIPP epoxy relining and hydraulic pipe bursting with zero lawn trenches.",
+      },
+      {
+        title: "Kitchen & Bathroom Remodel",
+        href: "/services/kitchen-and-bathroom-remodel-irvine-ca/",
+        description: "Precision plumbing rough-ins, valve installations, and fixture relocations.",
+      },
+      {
         title: "Hydro Jetting",
         href: "/services/hydro-jetting-irvine-ca/",
         description: "High-pressure water jetting to clear heavy grease and buildup.",
+      },
+      {
+        title: "Water Softener Installation",
+        href: "/services/water-softener-installation-irvine-ca/",
+        description: "Whole-home hard water softening and filtration systems for IRWD water.",
       },
       {
         title: "Backflow Testing & Prevention",

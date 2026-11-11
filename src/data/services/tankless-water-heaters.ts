@@ -2,368 +2,500 @@ import { ServicePageData } from "@/types/service";
 
 export const tanklessWaterHeatersData: ServicePageData = {
   slug: "tankless-water-heaters-irvine-ca",
-  name: "Tankless Water Heaters",
-  primaryKeyword: "Tankless Water Heaters Irvine, CA",
-  badge: "On-Demand Efficiency",
+  name: "Tankless Water Heater Installation & Repair",
+  primaryKeyword: "Tankless Water Heater Installation in Irvine, CA",
+  badge: "Continuous Hot Water & Title 24 High Efficiency",
   seo: {
-    title: "Tankless Water Heaters Irvine, CA",
+    title: "Tankless Water Heater Installation Irvine CA | On-Demand",
     description:
-      "Looking for tankless water heater maintenance, descaling, or installation in Irvine? Explore on-demand hot water, error code diagnostics, and gas sizing. Call (949) 539-8503 today.",
+      "Licensed tankless water heater installation in Irvine, CA. Gas & electric on-demand systems, descaling flushes & Title 24 code compliance. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/tankless-water-heaters-irvine-ca/",
     ogImage: "/images/tankless-water-heater.jpg",
     keywords: [
-      "Tankless Water Heaters Irvine CA",
-      "Tankless water heater descaling Irvine",
-      "On demand hot water Irvine",
-      "Navien Rinnai repair Irvine",
-      "Tankless installation Irvine",
+      "tankless water heater installation",
+      "tankless water heater installation near me",
+      "tankless water heater installation cost",
+      "tankless hot water heater installation",
+      "electric tankless water heater installation",
+      "tankless gas water heater installation",
+      "gas tankless water heater installation near me",
+      "cost of tankless water heater installation",
+      "electric tankless water heater installation cost",
+      "tankless water heater installation service",
+      "tankless water heater installation orange county",
+      "tankless water heater installation irvine ca",
+      "water heater tankless installation",
+      "installation of tankless water heater",
+      "gas tankless water heater installation cost",
+      "tankless hot water heater installation cost",
+      "tankless electric water heater installation",
+      "electric tankless water heater installation diagram",
+      "tankless water heater replacement",
+      "converting tank to tankless water heater",
+      "tankless water heater descaling irvine",
+      "on demand hot water heater installation",
+      "navien tankless water heater installation irvine",
+      "rinnai tankless water heater installation irvine",
+      "noritz tankless water heater installation",
     ],
   },
   hero: {
-    eyebrow: "Irvine On-Demand Water Heating Solutions",
-    heading: "Tankless Water Heaters in Irvine, CA",
+    eyebrow: "Irvine Tankless Water Heater Specialists • Orange County On-Demand Hot Water",
+    heading: "Tankless Water Heater Installation & Repair in Irvine, CA",
     description:
-      "Continuous hot water, compact wall-mounted footprints, and high energy efficiency make tankless units popular across Irvine homes. Explore professional descaling, error code troubleshooting, and replacement guidance.",
+      "Upgrade your home to endless on-demand hot water, lower monthly utility bills, and reclaimed square footage with professional tankless water heater installation in Irvine, CA. Spectrum Plumbing Irvine connects you directly with vetted, California-licensed plumbing contractors specializing in high-efficiency gas and electric tankless water heater installations, storage tank conversions, factory-certified brand diagnostics, and essential annual descaling flushes. Engineered strictly to California Title 24 energy standards, SCAQMD Ultra-Low NOx emissions rules, and Irvine Ranch Water District (IRWD) hard water demands. Call (949) 539-8503 for direct phone assistance and transparent, upfront estimates.",
     image: "/images/tankless-water-heater.jpg",
-    imageAlt: "Modern residential wall-mounted tankless water heater system installed in Irvine garage with copper connections",
+    imageAlt:
+      "Certified plumber installing a high-efficiency wall-mounted condensing gas tankless water heater with dual isolation valves in an Irvine garage",
     ctaText: "Call (949) 539-8503",
     telemetryBadges: [
-      { icon: "Zap", title: "Continuous Output", subtitle: "On-Demand Heating" },
-      { icon: "Droplets", title: "Annual Descaling", subtitle: "Scale Protection" },
-      { icon: "PhoneCall", title: "Direct Phone Line", subtitle: "Immediate Assistance" },
+      { icon: "Zap", title: "Endless Hot Water", subtitle: "Up to 0.96 UEF Efficiency" },
+      { icon: "ShieldCheck", title: "Title 24 & SCAQMD", subtitle: "Ultra-Low NOx Permitted" },
+      { icon: "PhoneCall", title: "Direct Dispatch Line", subtitle: "(949) 539-8503" },
     ],
   },
   highlights: [
     {
       icon: "Zap",
-      title: "On-Demand Efficiency",
-      metric: "Up to 0.96 UEF",
-      description: "Heats water only when fixtures open, eliminating standby energy losses from traditional storage tanks.",
+      title: "Endless On-Demand Output",
+      metric: "Up to 11.2 GPM",
+      description:
+        "Heats water instantaneously only when fixtures open, delivering continuous hot water for simultaneous showers without standby tank losses.",
     },
     {
       icon: "Droplets",
-      title: "Hard Water Descaling",
-      metric: "Annual Flush",
-      description: "Crucial chemical descaling flushes to dissolve calcium carbonate buildup in copper heat exchangers.",
+      title: "IRWD Hard Water Defense",
+      metric: "Annual Citric Flush",
+      description:
+        "Protecting dual stainless steel heat exchangers against Irvine Ranch Water District's 16–18 GPG mineral scale with dedicated isolation flush kits.",
     },
     {
       icon: "Flame",
-      title: "Gas Volume Sizing",
+      title: "Gas Capacity Upgrades",
       metric: "199,000 BTU/hr",
-      description: "Verifying adequate 3/4-inch gas line supply and dedicated venting for high-output modulating burners.",
+      description:
+        "Ensuring correct 3/4-inch or 1-inch gas line sizing, static/dynamic gas pressure calibration, and Category IV concentric direct-vent exhaust.",
     },
     {
       icon: "PhoneCall",
-      title: "Direct Specialist Call",
+      title: "Direct Specialist Hotline",
       metric: "Zero Waiting",
-      description: "Discuss error codes, temperature fluctuations, and maintenance requirements directly over the phone.",
+      description:
+        "Discuss tankless water heater installation cost, sizing, brand choices, and error codes directly by calling (949) 539-8503 today.",
     },
   ],
   overview: {
-    eyebrow: "High-Efficiency Technology",
-    heading: "Navigating Tankless Water Heating in Irvine Residences",
+    eyebrow: "Next-Generation Efficiency & Space Reclamation",
+    heading: "Expert Tankless Water Heater Installation & Conversions in Irvine, CA",
     paragraphs: [
-      "Tankless water heaters—often referred to as on-demand water heaters—represent the modern standard for energy efficiency and space conservation in residential plumbing. Unlike traditional 50-gallon tanks that continuously burn energy keeping water hot, tankless systems activate their high-output modulating burners only when a hot water fixture is opened.",
-      "Many modern Irvine developments in Great Park, Portola Springs, and Orchard Hills come pre-equipped with high-efficiency condensing tankless units manufactured by brands such as Navien, Rinnai, Noritz, and Takagi. These advanced units feature primary and secondary stainless steel or copper heat exchangers capable of delivering continuous hot water for simultaneous showers, dishwashers, and laundry.",
-      "However, tankless units require meticulous preventative maintenance in Irvine due to local water hardness (16–18 grains per gallon). Because water passes through ultra-narrow copper passages within the heat exchanger, high temperatures cause dissolved minerals to precipitate and bake onto the tube walls rapidly. Without an annual chemical descaling flush using food-grade virgin citric acid, heat transfer degrades, triggering diagnostic error codes, burner lockouts, and premature component failure.",
+      "Traditional 50-gallon water heaters continuously cycle fuel day and night to keep water hot, wasting energy through standby heat loss and occupying valuable garage floor space. Tankless water heaters—commonly known as on-demand hot water heaters—revolutionize residential efficiency by burning fuel only when a hot water tap is opened. Using modulating natural gas burners or high-draw electric micro-elements, a whole-home tankless water heater instantly heats cold supply water as it flows through compact, high-velocity heat exchangers, providing an endless supply of hot water that never runs cold mid-shower.",
+      "Throughout modern master-planned communities across Irvine—including Great Park, Portola Springs, Orchard Hills, and Cypress Village—tankless units from premium manufacturers like Navien, Rinnai, Noritz, and Rheem come standard to meet California Title 24 energy mandates. However, whether you are retrofitting an older home in Northwood or Turtle Rock from a bulky storage tank to a modern wall-mounted system, or replacing an aging first-generation tankless unit, professional tankless water heater installation requires precision engineering. High-capacity condensing units demand up to 199,000 BTUs of natural gas, requiring licensed technicians to verify supply pipe diameter, gas meter regulator capacity, and dedicated dual-pipe polypropylene direct-vent exhaust runs through exterior walls or roofs.",
+      "Furthermore, local water chemistry in Irvine creates unique operational challenges. Municipal tap water supplied by the Irvine Ranch Water District carries severe mineral hardness averaging 16 to 18 grains per gallon (GPG). When hard water is flash-heated across micro-passages inside a tankless heat exchanger, dissolved calcium and magnesium carbonates precipitate out and coat internal copper or stainless steel tube surfaces. Without proper system design—including full-port isolation service valves, inline sediment screens, anti-scale scale inhibitors, and annual citric acid descaling flushes—calcification restricts flow rates, trips diagnostic thermal overheat switches, and triggers costly burner shutdowns. Spectrum Plumbing Irvine connects you with seasoned local specialists who engineer, install, and service tankless water heaters tailored specifically to Irvine's municipal water and architectural standards.",
     ],
-    image: "/images/tankless-water-heater.jpg",
-    imageAlt: "Detailed view of wall-mounted condensing tankless water heater with stainless venting and isolation valve kit",
+    image: "/images/tank-vs-tankless-heater.jpg",
+    imageAlt:
+      "Comparison diagram showing traditional 50-gallon water heater replacement next to a compact wall-mounted tankless water heater installation",
     bulletPoints: [
-      "Diagnostic error code readouts (such as ignition failure, flame rod sense error, or exhaust blockage)",
-      "Sudden drops in hot water temperature during showers (the 'cold water sandwich' effect)",
-      "Recirculation pump malfunctions and smart digital timer synchronization issues",
-      "Gas supply line volume constraints when converting older homes from atmospheric tanks to 199,000 BTU units",
+      "Whole-home gas tankless water heater installation with 150,000 to 199,000 BTU high-efficiency burners",
+      "Electric tankless water heater installation with dedicated 240V multi-pole breaker panel configurations",
+      "Seamless tank-to-tankless conversion retrofits, reclaiming up to 16 square feet of garage or utility space",
+      "California Title 24 compliant concentric PVC, CPVC, and polypropylene (PP) direct-vent installation",
+      "ASME thermal expansion tank and full-port isolation service valve kits for effortless future descaling",
+      "Dedicated hot water recirculation pumps and smart digital control integration for instant hot water delivery",
+      "Emergency diagnostic troubleshooting for error codes, ignition lockouts, and cold water sandwich issues",
     ],
-    secondaryHeading: "Is a Tankless System Right for Your Irvine Home?",
+    secondaryHeading: "Tank vs. Tankless: Is an On-Demand Water Heater Right for Your Home?",
     secondaryParagraphs: [
-      "Converting from a conventional tank to a tankless water heater involves evaluating several structural factors: gas supply pipe diameter (often upgrading from 1/2-inch to 3/4-inch), electrical 120V outlet availability, direct dual-pipe PVC/polypropylene exhaust venting through an exterior wall or roof, and dedicated condensate drainage.",
-      "Calling our Irvine phone line at (949) 539-8503 enables you to speak with a technician who understands local gas pressures, IRWD water conditions, and Irvine HOA guidelines to determine the best path forward for your home.",
+      "Deciding between conventional storage water heater replacement and high-efficiency tankless water heater installation comes down to household hot water usage, long-term energy savings, and available infrastructure. While upfront tankless water heater installation cost is higher than a standard tank replacement due to gas line upsizing, venting modifications, and electrical supply needs, tankless units deliver up to a 20+ year expected lifespan—more than double the 8 to 12-year lifespan of a conventional tank—while slashing annual water heating energy consumption by 24% to 34%.",
+      "If your household frequently experiences simultaneous hot water demand—such as family members showering while the dishwasher runs—or if you want to reclaim cluttered garage space, converting to a tankless system is an exceptional long-term investment. Calling our direct Irvine telephone hotline at (949) 539-8503 connects you with an experienced plumbing technician who will calculate your home's peak flow rate (Gallons Per Minute), assess your existing gas meter volume, and provide clear, transparent pricing options with zero obligation.",
     ],
   },
   symptoms: {
-    heading: "Signs Your Tankless Water Heater Needs Service",
-    subtitle: "Identify early performance warnings to prevent emergency shutdowns and costly heat exchanger failures.",
+    heading: "Signs Your Tankless Water Heater Needs Repair or Replacement",
+    subtitle:
+      "Identify early performance red flags to resolve diagnostic faults before experiencing complete hot water failure.",
     items: [
       {
         icon: "AlertTriangle",
-        title: "Flashing Diagnostic Error Codes",
-        description: "The digital display blinks specific manufacturer fault codes indicating ignition failure, overheating, or air intake issues.",
+        title: "Flashing Digital Error Codes",
+        description:
+          "Digital front panels blinking error codes (e.g., Navien E012, E003, E110 or Rinnai Code 10, 11, 12) signal ignition lockouts, flame rod oxidation, or exhaust air pressure restrictions.",
         severity: "urgent",
       },
       {
         icon: "Droplets",
-        title: "Water Turns Cold Mid-Shower",
-        description: "Experiencing alternating hot and cold water surges due to scale buildup on internal water flow sensor turbines.",
+        title: "Sudden 'Cold Water Sandwich' Surges",
+        description:
+          "Experiencing intermittent blasts of icy cold water in the middle of a warm shower indicates flow sensor failure, delayed burner modulation, or lack of an internal buffer tank.",
         severity: "high",
       },
       {
-        icon: "Clock",
-        title: "Reduced Hot Water Flow Rate",
-        description: "Noticeable drop in water pressure only when using hot water, caused by mineral constriction inside the heat exchanger.",
-        severity: "medium",
+        icon: "Gauge",
+        title: "Severe Hot Water Flow Rate Reduction",
+        description:
+          "Water pressure drops significantly when hot faucets open while cold pressure remains strong, indicating mineral scale calcification constricting narrow heat exchanger tubes.",
+        severity: "high",
       },
       {
         icon: "Volume2",
-        title: "Unusual Whistling or Humming Sounds",
-        description: "High-pitched tea-kettle sounds or fan vibration caused by mineral hot spots or obstructed combustion intake vents.",
+        title: "Tea-Kettle Whistling or Humming Sounds",
+        description:
+          "High-pitched screeching, tea-kettle whistling, or vibration occurs when localized mineral hotspots cause micro-boiling inside the combustion chamber, or combustion blower fans become unbalanced.",
         severity: "medium",
       },
       {
         icon: "Flame",
-        title: "Burner Ignition Delays",
-        description: "Unit clicks repeatedly before lighting or trips the circuit breaker due to carbon buildup on flame detection rods.",
-        severity: "high",
+        title: "Burner Clicks Repeatedly Without Igniting",
+        description:
+          "The unit attempts to fire with repetitive clicking sounds before locking out, pointing to carbon-fouled spark electrodes, inadequate gas supply line pressure, or condensate drain backup.",
+        severity: "urgent",
       },
       {
-        icon: "HelpCircle",
-        title: "Overdue Annual Descaling",
-        description: "It has been more than 12 months since the system was flushed, leaving narrow waterways susceptible to calcification.",
+        icon: "Clock",
+        title: "Overdue for 12-Month Descaling Flush",
+        description:
+          "Operating a tankless water heater in Irvine for over 12 months without an isolation valve citric acid descaling flush allows IRWD minerals to glaze internal heat transfer surfaces.",
         severity: "medium",
+      },
+      {
+        icon: "ShieldAlert",
+        title: "Acidic Condensate Puddling Beneath Unit",
+        description:
+          "Water dripping from exhaust vent connections or the bottom chassis indicates cracked condensate drain tubing, a clogged neutralizer trap, or internal heat exchanger breach.",
+        severity: "high",
       },
     ],
   },
   serviceTypes: {
-    heading: "Tankless Water Heater Services Handled",
-    subtitle: "Specialized maintenance, diagnostic troubleshooting, and system upgrades across Irvine.",
+    heading: "Comprehensive Tankless Water Heater Services in Irvine",
+    subtitle:
+      "From new high-efficiency installations to factory error code diagnostics and annual preventative flushes.",
     items: [
       {
-        title: "Annual Chemical Descaling Flush",
-        description: "Circulating food-grade virgin citric acid or non-toxic descaling solvent through isolation service valves for 60–90 minutes.",
+        title: "Gas Tankless Water Heater Installation",
+        description:
+          "Installing premium condensing natural gas tankless water heaters (up to 199,000 BTU) with 0.96 UEF efficiency, dual stainless steel heat exchangers, and SCAQMD Rule 1121 Ultra-Low NOx certified burners.",
+        icon: "Flame",
+        badge: "Most Popular",
+      },
+      {
+        title: "Electric Tankless Water Heater Installation",
+        description:
+          "Configuring whole-home and point-of-use electric tankless water heaters, including electrical panel load evaluations, dedicated multi-pole 240V breakers, and micro-element flow modulation.",
+        icon: "Zap",
+        badge: "Zero Emissions",
+      },
+      {
+        title: "Storage Tank to Tankless Conversion Retrofits",
+        description:
+          "Complete architectural conversions replacing cumbersome 40, 50, or 75-gallon tanks with compact wall-mounted units, including gas line upsizing, electrical outlet additions, and venting reroutes.",
+        icon: "Repeat",
+        badge: "Space Saver",
+      },
+      {
+        title: "Annual Citric Acid Descaling & Scale Flushes",
+        description:
+          "Flushing internal heat exchangers using a specialized submersible pump, virgin food-grade citric acid, and dedicated isolation service valves to dissolve dense IRWD mineral scale buildup.",
         icon: "Droplets",
         badge: "Essential Maintenance",
       },
       {
-        title: "Diagnostic Fault Code Troubleshooting",
-        description: "Pinpointing sensor failures, gas pressure drops, blower fan faults, and circuit board errors on all major brands.",
+        title: "Diagnostic Fault Code & Sensor Troubleshooting",
+        description:
+          "Certified troubleshooting for Navien, Rinnai, Noritz, Rheem, and Takagi units, diagnosing flame sensors, igniters, thermistors, water flow control valves, and electronic PCB control boards.",
         icon: "Search",
       },
       {
-        title: "Flame Sensor & Spark Electrode Cleaning",
-        description: "Removing microscopic carbon oxidation from ignition electrodes to ensure instantaneous, reliable burner ignition.",
-        icon: "Flame",
+        title: "Recirculation Pump & Buffer Tank Setup",
+        description:
+          "Installing built-in and external dedicated hot water recirculation loops, cross-over bypass valves, and smart digital scheduling timers to deliver instantaneous hot water to distant master bathrooms.",
+        icon: "Clock",
       },
       {
-        title: "Recirculation Loop & Pump Servicing",
-        description: "Servicing internal and external dedicated recirculation pumps and cross-over valves to deliver instant hot water.",
-        icon: "Repeat",
-        badge: "Instant Hot Water",
-      },
-      {
-        title: "Gas Supply Line Capacity Upgrades",
-        description: "Evaluating meter gas pressure and upsizing branch supply lines to handle 150,000 to 199,000 BTU demand spikes.",
+        title: "Gas Line Sizing & Title 24 Concentric Venting",
+        description:
+          "Evaluating meter supply capacity, upgrading 1/2-inch lines to 3/4-inch or 1-inch black iron or CSST, and installing Category IV concentric polypropylene or PVC direct-exhaust venting to code.",
         icon: "Gauge",
       },
       {
-        title: "Condensing Vent & Intake Inspections",
-        description: "Clearing spider webs, debris, and condensation traps from direct-vent coaxial PVC and polypropylene flues.",
+        title: "Commercial Tankless Multi-Unit Cascading Systems",
+        description:
+          "Engineering manifolded multi-unit cascading tankless configurations for Irvine restaurants, multi-family apartment complexes, office buildings, and commercial facilities requiring redundancy.",
         icon: "ShieldCheck",
       },
     ],
   },
   midPageCTA: {
     eyebrow: "Direct Irvine Plumbing Assistance",
-    heading: "Need Tankless Water Heater Maintenance or Repair?",
-    highlightText: "Speak Directly With an Expert.",
+    heading: "Ready for Endless Hot Water & Title 24 Efficiency?",
+    highlightText: "Speak Directly With an Irvine Tankless Specialist.",
     description:
-      "Call to discuss your tankless unit's error code, schedule an essential descaling flush, or explore installation options in Irvine. Direct telephone access with knowledgeable trade specialists.",
+      "Whether you are upgrading from an aging storage tank, need emergency error code diagnostics, or require an annual descaling flush in Irvine, call our dedicated local line. We connect you with licensed, factory-experienced plumbing contractors ready to assist with clear pricing and rapid dispatch.",
     ctaText: "Call (949) 539-8503",
-    bulletPoints: ["Zero waiting forms", "Direct phone conversation", "Tankless certified experience"],
+    bulletPoints: [
+      "Direct phone triage with trade specialists",
+      "Navien, Rinnai, Noritz & Rheem certified expertise",
+      "Transparent water heater installation cost estimates",
+    ],
   },
   process: {
-    badge: "Specialized Protocol",
-    heading: "How Tankless Service Works",
-    subtitle: "A precise, multi-point diagnostic and maintenance sequence.",
+    badge: "Engineered Protocol",
+    heading: "Our Code-Compliant Tankless Installation & Service Process",
+    subtitle:
+      "A meticulous, multi-stage engineering workflow ensuring optimal flow rate, gas volume, and Title 24 safety.",
     steps: [
       {
         step: "01",
-        title: "Direct Intake & Brand Identification",
-        description: `Call ${"(949) 539-8503"} and share your unit's brand (Navien, Rinnai, Noritz), model, error code, and symptoms.`,
-        highlight: "Phone Triage",
+        title: "Household Demand & Infrastructure Assessment",
+        description:
+          "We analyze your peak concurrent hot water fixtures (GPM flow demand), incoming groundwater winter temperature, existing gas pipe diameter, meter capacity, and electrical circuit availability.",
+        highlight: "Demand Sizing",
       },
       {
         step: "02",
-        title: "Diagnostic Isolation & Safety",
-        description: "Close water isolation service valves, disconnect electrical power, and inspect the digital interface history.",
-        highlight: "Safe Isolation",
+        title: "Permitting, Gas & Direct-Vent Routing",
+        description:
+          "We secure City of Irvine building permits, calculate gas volume supply lines (upsizing to 3/4\" or 1\" as needed), and map Category IV direct-vent concentric intake and exhaust piping through exterior walls.",
+        highlight: "Code Permitting",
       },
       {
         step: "03",
-        title: "Descaling or Component Repair",
-        description: "Perform submersible pump descaling flush or replace faulty flow sensors, igniters, or gas diaphragms.",
-        highlight: "Precision Service",
+        title: "Unit Mounting & Plumbing Integration",
+        description:
+          "The condensing tankless unit is structurally mounted to garage studs with anti-vibration brackets. Technicians install copper/PEX-a water connections, full-port isolation service valves, an ASME thermal expansion tank, and condensate neutralizer.",
+        highlight: "Precision Mounting",
       },
       {
         step: "04",
-        title: "Operational Combustion & Flow Test",
-        description: "Fire all burners, test temperature rise under multi-fixture demand, and verify clean condensation drainage.",
-        highlight: "Performance Verification",
+        title: "Gas Manometer & Combustion Commissioning",
+        description:
+          "We measure dynamic gas pressure under 100% burner firing rate (verifying 5.0\" to 10.5\" W.C. natural gas), set water temperature parameters, balance recirculation pump timers, and conduct comprehensive leak checks.",
+        highlight: "Live Combustion Test",
       },
     ],
   },
   methods: {
-    heading: "Tankless Maintenance & Repair Methods",
-    subtitle: "Engineered procedures designed to protect delicate high-efficiency heat exchangers.",
+    heading: "Advanced Tankless Installation & Maintenance Methodologies",
+    subtitle:
+      "Engineered plumbing practices that protect delicate micro-channel heat exchangers and maximize unit lifespan.",
     items: [
       {
-        title: "Submersible Pump Descaling Loop",
+        title: "Closed-Loop Citric Acid Descaling Procedure",
         description:
-          "Plumbing technicians connect braided washing machine hoses to 3/4-inch isolation service valves, utilizing a 1/6 HP submersible pump in a bucket of citric acid to circulate solvent through the heat exchanger.",
-        consideration: "Dissolves rock-hard calcium scale without corroding delicate internal copper brazing.",
+          "Connecting high-flow washing machine hoses to 3/4-inch brass service isolation valves and circulating a 1/6 HP submersible pump submerged in non-toxic, food-grade virgin citric acid for 60 to 90 minutes. This dissolves stubborn calcium carbonate scale without corroding brazed copper or stainless steel heat exchanger walls.",
+        consideration:
+          "Restores factory thermal heat transfer efficiency and eliminates overheat lockouts caused by IRWD's 16–18 GPG mineral content.",
       },
       {
-        title: "Inlet Water Filter Screen Cleaning",
+        title: "Digital Manometer Dynamic Gas Pressure Calibration",
         description:
-          "Removing and scrubbing the microscopic cold water inlet screen mesh prevents debris from municipal water mains from restricting water turbine rotation.",
-        consideration: "Restores accurate flow rate measurement to the central logic board.",
+          "Connecting dual-port digital manometers to gas valve test ports to monitor static line pressure and dynamic pressure drop while the 199,000 BTU modulating burner fires at maximum output. Technicians verify fuel volume remains strictly between 5.0 and 10.5 inches of water column (W.C.).",
+        consideration:
+          "Prevents flame fluttering, carbon monoxide soot accumulation, and premature flame rod sensor oxidation.",
       },
       {
-        title: "Manometer Gas Pressure Testing",
+        title: "Condensate Neutralization & Direct Concentric Venting",
         description:
-          "Connecting digital manometers to gas valve test ports measures static and dynamic gas supply pressure in inches of water column (W.C.), verifying 5.0 to 10.5 inches W.C. for natural gas.",
-        consideration: "Prevents burner flame fluttering, soot accumulation, and error code 10/11 lockouts.",
+          "Condensing tankless units produce acidic water vapor (pH 3.0–5.0) during high-efficiency operation. Technicians route condensate drainage through inline calcium carbonate neutralization filters to protect household sewer piping, and run dedicated zero-clearance polypropylene concentric intake/exhaust vents.",
+        consideration:
+          "Protects home drainage infrastructure from acid pitting and satisfies California Title 24 building codes.",
       },
       {
-        title: "Neutralizer Condensate Replacement",
+        title: "Scale Prevention & Inline Filtration Integration",
         description:
-          "Condensing tankless units produce acidic runoff (pH 3–5). Refilling calcium carbonate limestone chips inside the inline neutralizer prevents acid corrosion of household drain pipes.",
-        consideration: "Mandatory for environmentally compliant plumbing in Irvine residences.",
+          "Installing specialized polyphosphate anti-scale media cartridges or whole-home water conditioning upstream of the tankless cold inlet, combined with regular cleaning of internal stainless steel water inlet turbine screens.",
+        consideration:
+          "Sequesters dissolved calcium minerals before they can crystallize inside high-heat micro-chambers.",
       },
     ],
     safetyNotice:
-      "Never flush a tankless heat exchanger with concentrated muriatic acid. Harsh industrial acids dissolve copper heat exchanger walls, leading to internal water-to-combustion chamber cross-contamination.",
+      "Never allow unqualified contractors to flush tankless heat exchangers with harsh muriatic acid or undiluted hydrochloric acids. Strong mineral acids aggressively dissolve copper heat exchanger tube walls, creating catastrophic internal cross-contamination between drinking water and burner combustion gas.",
   },
   pricingFactors: {
-    heading: "What Affects Tankless Water Heater Costs in Irvine?",
-    subtitle: "Understanding the cost variables associated with tankless maintenance, repairs, and conversions.",
+    heading: "Understanding Tankless Water Heater Installation Costs in Irvine",
+    subtitle:
+      "Honest breakdown of key variables that determine overall investment for new installs, replacements, and retrofits.",
     factors: [
       {
-        title: "Type of Service Required",
-        description: "A standard routine descaling flush requires approximately 1.5 hours of labor and specialized solvents, whereas replacing a proprietary computer PCB board or fan motor involves higher parts costs.",
-        impact: "Maintenance vs. Component Repair",
+        title: "Fuel Type & Power Delivery (Gas vs. Electric)",
+        description:
+          "Gas tankless water heater installation often requires gas line sizing upgrades from the meter, whereas whole-home electric tankless water heater installation requires substantial electrical service panel capacity (typically 120A to 150A dedicated over three to four 40A double-pole 240V breakers).",
+        impact: "Utility Supply Scope",
       },
       {
-        title: "Isolation Valve Presence",
-        description: "Units installed with pre-existing hot and cold isolation service valves are quick to service. If valves were omitted during original construction, they must be installed first.",
-        impact: "Labor & parts setup",
+        title: "Conversion Retrofit vs. Direct Replacement",
+        description:
+          "Replacing an existing tankless unit where gas, venting, and power already exist is substantially less labor-intensive than a conventional tank-to-tankless conversion requiring new wall penetrations, gas pipe extensions, and dedicated electrical outlets.",
+        impact: "Labor & Architectural Prep",
       },
       {
-        title: "Gas & Electrical Upgrades",
-        description: "For new conversions from tank systems, upgrading gas supply lines from the meter and running dedicated 120V circuits represent the largest installation variables.",
-        impact: "Infrastructure adaptation",
+        title: "Condensing vs. Non-Condensing Technology",
+        description:
+          "Condensing tankless units have higher upfront costs but achieve up to 0.96 UEF efficiency and vent safely through cost-effective PVC or polypropylene pipes. Non-condensing units require specialized, higher-cost Category III stainless steel venting.",
+        impact: "Unit Efficiency & Venting Materials",
       },
       {
-        title: "Venting Architecture",
-        description: "Running dual-pipe polypropylene concentric flues through multiple roof penetrations or exterior stucco walls varies by Irvine home layout.",
-        impact: "Venting complexity",
+        title: "Flow Rate Capacity (GPM) & Brand Selection",
+        description:
+          "Sizing a unit for a 2-bathroom Irvine townhouse (6.0 to 7.5 GPM) requires less capacity than a 5-bedroom home in Great Park or Orchard Hills needing a commercial-grade 9.5 to 11.2 GPM unit from Navien or Rinnai with built-in recirculation.",
+        impact: "Equipment Sizing",
+      },
+      {
+        title: "Service Isolation Valves & Water Treatment Additions",
+        description:
+          "Installing heavy-duty brass isolation valve kits, ASME expansion tanks, and upstream anti-scale filter systems adds minor initial material cost while saving thousands of dollars in future maintenance and warranty preservation.",
+        impact: "Component Protection",
       },
     ],
     pricingNote:
-      "Routine flushes and repairs have predictable pricing, while full tank-to-tankless conversions depend on gas pipe diameter and venting distance. Call (949) 539-8503 for direct guidance.",
+      "In Irvine, standard routine tankless descaling flushes generally cost between $175 and $350. Direct tankless-to-tankless replacements typically range from $2,400 to $4,500 depending on brand and capacity, while complex storage tank-to-tankless conversions requiring gas line upgrades, venting reroutes, and permits typically range from $3,500 to $6,500+. Call (949) 539-8503 for an upfront, transparent estimate tailored to your home's exact layout.",
   },
   whyChooseUs: {
     heading: "Why Irvine Homeowners Call Spectrum Plumbing Irvine",
-    subtitle: "A trusted local telephone referral platform connecting you with qualified independent plumbing specialists.",
+    subtitle:
+      "A trusted local phone referral platform connecting Orange County residents with vetted, licensed trade contractors.",
     benefits: [
       {
-        title: "Specialized in Modern Irvine Communities",
-        description: "Extensive experience with tankless systems installed in Great Park, Portola Springs, Orchard Hills, and Cypress Village.",
-        highlight: "Community Focused",
+        title: "Deep Irvine Architectural Knowledge",
+        description:
+          "We connect you with plumbers intimately familiar with home configurations in Portola Springs, Great Park, Orchard Hills, Woodbury, and older classic Irvine neighborhoods.",
+        highlight: "Neighborhood Experienced",
       },
       {
-        title: "Direct Phone Dialogue",
-        description: "Speak directly with someone who can interpret manufacturer error codes and give immediate diagnostic feedback.",
-        highlight: "Zero Phone Trees",
+        title: "Direct Phone Access — Zero Phone Trees",
+        description:
+          "Calling (949) 539-8503 connects you directly with someone who understands technical plumbing parameters, brand fault codes, and code requirements without tedious online scheduling queues.",
+        highlight: "Direct Connection",
       },
       {
-        title: "Honest Maintenance Guidance",
-        description: "We explain exactly how local hard water affects your unit and guide you on cost-effective preventative care.",
-        highlight: "Transparent Advice",
+        title: "Factory-Trained Brand Specialists",
+        description:
+          "Get connected with technicians trained on top-tier equipment including Navien NPE series, Rinnai Sensei, Noritz, Rheem Performance Platinum, and Takagi systems.",
+        highlight: "Top Brands Serviced",
       },
       {
-        title: "Access to Brand-Certified Specialists",
-        description: "Connect with independent local plumbers factory-trained on Navien, Rinnai, Noritz, and Rheem systems.",
-        highlight: "Certified Network",
+        title: "Strict Title 24 & CSLB Compliance",
+        description:
+          "Every connected contractor is verified, independent, CSLB-licensed, insured, and dedicated to meeting California Plumbing Code, Title 24 energy mandates, and City of Irvine permits.",
+        highlight: "Licensed & Permitted",
       },
     ],
   },
   localInsights: {
-    heading: "Tankless Water Heating Considerations for Irvine",
-    subtitle: "How Irvine's municipal water parameters and housing stock interact with on-demand water heaters.",
+    heading: "Irvine Municipal Water & Tankless Performance Considerations",
+    subtitle:
+      "How Irvine Ranch Water District chemistry and Orange County building codes impact on-demand water heating.",
     paragraphs: [
-      "In master-planned communities developed over the past decade in Irvine—such as Pavilion Park, Parasol Park, and Portola Springs—builders installed tankless water heaters as standard equipment to meet California Energy Commission Title 24 standards. While these units offer superior efficiency, Irvine's water hardness (16–18 GPG) means scale builds up inside on-demand units twice as fast as in softer water areas.",
-      "Without annual descaling, Irvine homeowners often experience premature error code 027 (water flow restriction) or error code 012 (flame loss). Installing a whole-home anti-scale water conditioner or scheduled annual citric flushes ensures your unit delivers its full 20-year rated lifespan.",
+      "In Irvine's master-planned developments, tankless water heaters are the gold standard for residential hot water. However, Irvine Ranch Water District (IRWD) municipal water presents a severe technical challenge: mineral hardness consistently ranges from 16 to 18 grains per gallon (GPG), classifying Irvine's tap water as 'very hard.' As water passes through high-efficiency heat exchangers operating at temperatures above 120°F, dissolved calcium and magnesium carbonates rapidly precipitate out of solution, baking onto internal heat exchanger walls.",
+      "Without annual descaling flushes using virgin citric acid, mineral scale restricts water flow, reduces thermal transfer efficiency, and triggers premature diagnostic error codes (such as Navien E027 for flow restriction or E012 for flame failure). To ensure your tankless system achieves its full 20+ year design lifespan, our connected technicians install dedicated brass isolation service valves, ASME-rated thermal expansion tanks, and recommend integrated anti-scale filters or whole-home water softening systems across all Irvine neighborhoods.",
     ],
-    villages: ["Portola Springs", "Great Park", "Orchard Hills", "Cypress Village", "Woodbury", "Stonegate"],
+    villages: [
+      "Portola Springs",
+      "Great Park",
+      "Orchard Hills",
+      "Cypress Village",
+      "Woodbury",
+      "Stonegate",
+      "Turtle Rock",
+      "Northwood",
+    ],
     practicalTip:
-      "Verify that your tankless unit has accessible isolation service valves (with blue and red service caps). If not, have a plumbing professional install an isolation kit during your next service.",
+      "Always inspect beneath your tankless unit for red and blue isolation service valve caps. If your system was installed without them, schedule an isolation kit installation during your next service so the system can be flushed annually without cutting copper pipes.",
   },
   scenarios: [
     {
       village: "Portola Springs",
-      title: "Navien Error Code E012 & Flame Loss",
-      scenario: "A 4-year-old tankless unit repeatedly locked out with Error E012 during morning showers, shutting off hot water after 3 minutes.",
-      resolution: "Technician cleaned carbonized flame detection electrodes, flushed the primary stainless steel heat exchanger with citric acid, and cleared the intake air filter.",
-      keyTakeaway: "Removing the mineral scale and carbon buildup restored continuous combustion and smooth water flow.",
+      title: "Navien Error Code E012 & Premature Flame Shutdown",
+      scenario:
+        "An Irvine homeowner in a 4-year-old Portola Springs residence noticed their Navien NPE-240A condensing unit repeatedly shut off during morning showers, flashing Error Code E012 (flame loss) after just 3 minutes of runtime.",
+      resolution:
+        "The connected plumbing specialist removed and polished the carbon-fouled flame detection rod, thoroughly descaled the primary and secondary stainless steel heat exchangers with a 90-minute citric acid loop, and cleaned the cold inlet turbine filter screen.",
+      keyTakeaway:
+        "Removing heavy calcification and carbon oxidation restored instantaneous ignition and consistent, continuous hot water delivery.",
     },
     {
       village: "Great Park",
-      title: "Rinnai Recirculation Pump Failure",
-      scenario: "Homeowner noticed it took over 90 seconds for hot water to reach the upstairs master bathroom despite having a built-in recirculation loop.",
-      resolution: "Connected customer with a specialist who identified a stuck check valve in the recirculation line and reconfigured the digital timer schedule.",
-      keyTakeaway: "Recirculation flow was restored to under 10 seconds without replacing the main heating unit.",
+      title: "Storage Tank to Tankless Conversion with Gas Line Upsizing",
+      scenario:
+        "A family in Great Park needed to reclaim garage floor space for a home gym while eliminating cold shower complaints from their four teenage children, requesting an upgrade from a failing 50-gallon atmospheric tank.",
+      resolution:
+        "Technicians installed a high-capacity 11.2 GPM Rinnai Sensei condensing gas tankless water heater, upsized the gas supply branch from 1/2-inch to 3/4-inch black iron, installed direct-vent concentric PVC exhaust through the exterior stucco, and integrated a dedicated recirculation pump.",
+      keyTakeaway:
+        "The home gained unlimited continuous hot water, cut water heating gas consumption by 30%, and freed up 14 square feet of garage space.",
+    },
+    {
+      village: "Orchard Hills",
+      title: "Recirculation Loop Failure & Cold Water Sandwich Resolution",
+      scenario:
+        "An Orchard Hills homeowner experienced severe 90-second wait times for hot water in the second-story master bathroom, along with sudden bursts of cold water during low-flow sink use.",
+      resolution:
+        "Connected specialists diagnosed a seized internal recirculation check valve and an uncalibrated low-flow flow sensor. They replaced the check valve assembly, installed a smart thermal bypass valve, and synced the digital recirculation schedule.",
+      keyTakeaway:
+        "Hot water arrival time dropped to under 6 seconds at every fixture with complete elimination of the cold water sandwich effect.",
     },
   ],
   faqs: [
     {
-      id: "faq-how-often-descale",
-      question: "How often does a tankless water heater need descaling in Irvine?",
+      id: "faq-tankless-installation-cost",
+      question: "How much does tankless water heater installation cost in Irvine, CA?",
       answer:
-        "Because Irvine water has a high mineral hardness of 16 to 18 grains per gallon, manufacturers recommend descaling tankless units every 12 months. Homes with heavy hot water usage may benefit from checking every 9 to 12 months.",
+        "Tankless water heater installation cost in Irvine generally ranges from $2,400 to $4,500 for a direct replacement of an existing tankless unit. For a complete conversion from a conventional storage tank to a tankless system—which requires gas supply line upsizing, Category IV direct-vent exhaust installation, electrical outlet wiring, and City of Irvine permits—costs typically range from $3,500 to $6,500+. Call (949) 539-8503 for an upfront, customized estimate based on your home's layout.",
     },
     {
-      id: "faq-cold-water-sandwich",
-      question: "What is a 'cold water sandwich' and how can it be fixed?",
+      id: "faq-gas-vs-electric-tankless",
+      question: "Is a gas or electric tankless water heater better for an Irvine home?",
       answer:
-        "A cold water sandwich occurs when you turn off a faucet and turn it back on shortly after. A small slug of unheated water that entered the pipes while the burner was restarting reaches your shower. This can be resolved by installing an internal buffer tank or a dedicated recirculation loop.",
+        "For most Irvine homes, natural gas tankless water heaters are superior because they deliver high flow rates (8.0 to 11.2 GPM) capable of supporting multiple simultaneous showers in large households. Whole-home electric tankless units require immense electrical capacity (often 120 to 150 amps across 3–4 dedicated 240V breakers), which frequently demands an expensive main electrical panel upgrade. However, electric units are ideal for point-of-use applications, detached ADUs, or homes with extensive solar panel systems.",
     },
     {
       id: "faq-gas-line-upgrade-needed",
       question: "Do I need to upgrade my gas line to install a tankless water heater?",
       answer:
-        "Often, yes. Traditional tank heaters use approximately 35,000 to 40,000 BTUs, while whole-home tankless units demand 150,000 to 199,000 BTUs. Many homes require upgrading the supply line to 3/4-inch to ensure adequate gas volume during peak demand.",
+        "In many cases, yes. A conventional 50-gallon water heater consumes 35,000 to 40,000 BTUs, whereas a whole-home gas tankless unit demands 150,000 to 199,000 BTUs during peak operation. While some modern condensing units (like the Navien NPE series) can utilize a 1/2-inch gas line for short distances up to 24 feet, most retrofits require upgrading to a 3/4-inch or 1-inch gas line from the meter to prevent burner flame starvation.",
+    },
+    {
+      id: "faq-how-often-descale",
+      question: "How often does a tankless water heater need descaling in Irvine?",
+      answer:
+        "Because Irvine Ranch Water District (IRWD) municipal water has severe mineral hardness (16–18 grains per gallon), manufacturers strongly recommend descaling your tankless water heater every 12 months. Homes with heavy daily usage or high temperature settings (above 125°F) may require descaling every 9 to 12 months to prevent calcium scale buildup from degrading heat transfer and causing error code lockouts.",
+    },
+    {
+      id: "faq-what-is-cold-water-sandwich",
+      question: "What causes a 'cold water sandwich' and how can it be fixed?",
+      answer:
+        "A 'cold water sandwich' happens when you pause a hot shower (e.g., lathering) and turn the faucet back on. A small pocket of unheated water enters the piping before the tankless burner reignites, delivering an unexpected burst of cold water seconds later. This is eliminated by installing a tankless unit with an integrated mini-buffer tank (like the Navien NPE-A2) or integrating a dedicated hot water recirculation loop.",
     },
     {
       id: "faq-tankless-lifespan",
-      question: "How long do tankless water heaters last compared to tank heaters?",
+      question: "How long do tankless water heaters last compared to storage tank heaters?",
       answer:
-        "A properly maintained tankless water heater typically lasts 20 years or more, compared to 8 to 12 years for a traditional storage tank heater. Heat exchanger longevity depends directly on regular annual descaling.",
+        "A properly maintained tankless water heater typically lasts 20 years or longer, compared to just 8 to 12 years for a traditional storage tank water heater. Because tankless units do not continuously store water, they are not susceptible to catastrophic internal tank corrosion and seam ruptures, provided they receive regular annual descaling.",
     },
     {
-      id: "faq-can-i-descale-myself",
-      question: "Can I descale my tankless water heater myself?",
+      id: "faq-permit-required-irvine",
+      question: "Is a building permit required to install a tankless water heater in Irvine?",
       answer:
-        "While DIY descaling is possible if you own a submersible pump, hoses, and virgin citric acid, hiring a certified technician ensures that internal inlet filters, flame sensors, gas pressures, and error logs are properly calibrated.",
+        "Yes. The City of Irvine Building and Safety Division mandates plumbing permits for all water heater installations and retrofits. Permitting ensures that gas line sizing, Title 24 energy efficiency ratings, Category IV direct-vent terminations, combustion air clearances, and ASME thermal expansion tanks meet California Plumbing Code standards.",
     },
     {
-      id: "faq-what-does-error-code-mean",
-      question: "What should I do if my tankless water heater displays an error code?",
+      id: "faq-size-tankless-heater",
+      question: "What size tankless water heater do I need for my Irvine home?",
       answer:
-        "Note the exact two-digit or three-digit code on the digital panel. Turn the power button off and on once to see if it resets. If the code persists, call (949) 539-8503 to discuss the specific fault code with a plumbing specialist.",
+        "Tankless water heaters are sized by Gallons Per Minute (GPM) rather than storage volume. Sizing is determined by adding the flow rates of fixtures you expect to run simultaneously (e.g., 2 showers at 2.5 GPM each + washing machine at 2.0 GPM = 7.0 GPM peak demand) and factoring in Irvine's winter groundwater temperature (~55°F). Most 3 to 4-bedroom Irvine homes perform best with an 8.0 to 11.2 GPM condensing unit rated at 180,000 to 199,000 BTUs.",
     },
   ],
   relatedServiceSlugs: [
+    "water-heater-replacement-irvine-ca",
     "water-heater-repair-irvine-ca",
     "gas-line-services-irvine-ca",
-    "pipe-repair-and-repiping-irvine-ca",
-    "water-line-repair-irvine-ca",
+    "water-softener-installation-irvine-ca",
   ],
   finalCTA: {
-    eyebrow: "Reliable Tankless Comfort",
-    heading: "Need Tankless Water Heater Help in Irvine?",
-    highlightText: "Call Our Direct Line Today.",
+    eyebrow: "Reliable On-Demand Hot Water",
+    heading: "Upgrade to Tankless Efficiency in Irvine Today",
+    highlightText: "Call Our Direct Line for Fast Dispatch.",
     description:
-      "Call to discuss your tankless water heater issue, book a descaling flush, or explore installation options. Direct telephone connection with experienced Orange County plumbing specialists.",
+      "Ready to eliminate cold showers, lower monthly utility bills, and reclaim garage floor space? Call (949) 539-8503 to speak directly with an Irvine tankless water heating specialist. We connect you with vetted, licensed local plumbers providing upfront pricing and emergency assistance across Orange County.",
     ctaText: "Call (949) 539-8503",
   },
 };

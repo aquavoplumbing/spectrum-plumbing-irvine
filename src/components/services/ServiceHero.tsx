@@ -24,6 +24,7 @@ import {
 import { ServicePageData } from "@/types/service";
 import { BUSINESS_PHONE } from "@/config/business";
 import { PhoneCTA } from "@/components/shared/PhoneCTA";
+import { trackPhoneClick } from "@/lib/analytics";
 
 const ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
   Droplets,
@@ -183,7 +184,9 @@ export function ServiceHero({ service }: ServiceHeroProps) {
                     </div>
                     <a
                       href={BUSINESS_PHONE.href}
-                      className="px-3 sm:px-3.5 py-2 rounded-xl bg-gradient-to-r from-[#168DFF] to-[#087BDB] text-white text-xs font-bold shadow-md hover:scale-105 active:scale-95 transition-all flex-shrink-0 whitespace-nowrap"
+                      onClick={() => trackPhoneClick(`service_hero_card_${service.slug}`, BUSINESS_PHONE.display)}
+                      aria-label={`Call ${BUSINESS_PHONE.display} for ${service.name}`}
+                      className="px-3 sm:px-3.5 py-2 min-h-[40px] inline-flex items-center rounded-xl bg-gradient-to-r from-[#168DFF] to-[#087BDB] text-white text-xs font-bold shadow-md hover:scale-105 active:scale-95 transition-all flex-shrink-0 whitespace-nowrap"
                     >
                       Call Now
                     </a>

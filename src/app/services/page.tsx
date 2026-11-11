@@ -31,7 +31,7 @@ import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
 export const metadata: Metadata = {
   title: "Plumbing Services in Irvine, CA",
   description:
-    "Explore our complete directory of 15 residential and commercial plumbing services in Irvine, CA. Drain cleaning, water heaters, slab leak repair, and emergency assistance. Call (949) 539-8503.",
+    "Explore our complete directory of 23 residential and commercial plumbing services in Irvine, CA. Drain cleaning, water heaters, slab leak repair, and emergency assistance. Call (949) 539-8503.",
   alternates: {
     canonical: `${BUSINESS_INFO.domain}/services/`,
   },
@@ -67,53 +67,61 @@ export default function ServicesHubPage() {
   // Categorize services based on user prompt specification
   const categories = [
     {
-      name: "Emergency & Leak Repair",
-      description: "Time-sensitive diagnostic locating, copper pipe repair, and pressurized slab leak mitigation.",
+      name: "Emergency & Piping",
+      description: "24/7 urgent dispatch, acoustic leak detection, slab leak repair, and whole-home copper repiping.",
       icon: ShieldAlert,
       slugs: [
         "emergency-plumbing-irvine-ca",
         "leak-detection-irvine-ca",
         "slab-leak-repair-irvine-ca",
         "pipe-repair-and-repiping-irvine-ca",
+        "whole-home-copper-repiping-irvine-ca",
       ],
     },
     {
-      name: "Drain & Sewer Solutions",
-      description: "Motorized snaking, high-pressure hydro jetting, and sewer line camera inspections.",
+      name: "Drains & Sewers",
+      description: "Motorized snaking, clogged drain relief, 4,000 PSI hydro jetting, and trenchless no-dig sewer repair.",
       icon: Droplets,
       slugs: [
         "drain-cleaning-irvine-ca",
+        "clogged-drain-repair-irvine-ca",
         "hydro-jetting-irvine-ca",
         "sewer-line-repair-irvine-ca",
+        "trenchless-sewer-repair-irvine-ca",
       ],
     },
     {
-      name: "Water Heater Systems",
-      description: "Diagnostics, heating element repair, flushing, and high-efficiency tankless installations.",
+      name: "Water Heaters & Gas",
+      description: "Tank and tankless repairs, SCAQMD Ultra-Low NOx replacements, water softeners, and gas line safety.",
       icon: Flame,
       slugs: [
         "water-heater-repair-irvine-ca",
+        "water-heater-replacement-irvine-ca",
         "tankless-water-heaters-irvine-ca",
+        "water-softener-installation-irvine-ca",
+        "gas-line-services-irvine-ca",
+        "sump-pump-repair-irvine-ca",
       ],
     },
     {
-      name: "Fixtures & Appliances",
-      description: "Precision repairs and updates for toilets, kitchen and bathroom sinks, and disposals.",
+      name: "Fixtures & Remodels",
+      description: "Toilets, faucets, garbage disposals, luxury kitchen & bathroom remodels, and backflow testing.",
       icon: Wrench,
       slugs: [
         "toilet-repair-irvine-ca",
         "faucet-and-sink-repair-irvine-ca",
         "garbage-disposal-repair-irvine-ca",
+        "kitchen-and-bathroom-remodel-irvine-ca",
+        "backflow-testing-irvine-ca",
       ],
     },
     {
-      name: "Piping & Commercial Infrastructure",
-      description: "Mainline water supply lines, natural gas safety systems, and commercial plumbing facilities.",
+      name: "Commercial & Water Supply",
+      description: "Commercial plumbing maintenance and municipal mainline water supply repair.",
       icon: Layers,
       slugs: [
-        "water-line-repair-irvine-ca",
-        "gas-line-services-irvine-ca",
         "commercial-plumbing-irvine-ca",
+        "water-line-repair-irvine-ca",
       ],
     },
   ];

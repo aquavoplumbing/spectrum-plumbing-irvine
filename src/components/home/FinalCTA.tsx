@@ -13,11 +13,11 @@ export interface FinalCTAProps {
 }
 
 export function FinalCTA({
-  eyebrow = "Irvine, California Support • Live Phone Connection",
+  eyebrow = "Irvine, California Dispatch • 24/7 Telephone Connection",
   heading,
   highlightText,
-  description = "Speak directly with local plumbing specialists to discuss your issue and schedule any plumbing work, diagnostic inspection, or emergency dispatch in Irvine, California.",
-  ctaText = `Call to Schedule Any Work • ${BUSINESS_PHONE.display}`,
+  description = "Speak directly with licensed local plumbing specialists to discuss your issue and schedule emergency dispatch, diagnostic inspection, or same-day plumbing repair in Irvine, California.",
+  ctaText = `Call 24/7 • ${BUSINESS_PHONE.display}`,
   placement = "final_closing_cta",
 }: FinalCTAProps = {}) {
   return (
@@ -67,15 +67,15 @@ export function FinalCTA({
         <div className="mt-12 flex flex-wrap items-center justify-center gap-6 text-xs text-[#94A3B8]">
           <span className="flex items-center gap-2 font-medium">
             <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
-            No Online Waiting Forms
+            Zero Waiting Forms
           </span>
           <span className="flex items-center gap-2 font-medium">
             <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
-            Direct Phone Call Connection
+            24/7 Emergency Plumber Dispatch
           </span>
           <span className="flex items-center gap-2 font-medium">
             <CheckCircle2 className="w-4 h-4 text-[#38BDF8]" />
-            Irvine Slab & Copper Precision
+            Licensed &amp; Insured Irvine Contractors
           </span>
         </div>
       </div>

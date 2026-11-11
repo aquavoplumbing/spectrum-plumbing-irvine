@@ -64,9 +64,9 @@ export function ServiceMethods({ service }: ServiceMethodsProps) {
               <ShieldAlert className="w-6 h-6" />
             </div>
             <div>
-              <h4 className="text-base font-bold font-heading text-rose-900 mb-1">
+              <h3 className="text-base font-bold font-heading text-rose-900 mb-1">
                 Important Safety Advisory
-              </h4>
+              </h3>
               <p className="text-xs sm:text-sm text-rose-800 leading-relaxed font-medium">
                 {methods.safetyNotice}
               </p>

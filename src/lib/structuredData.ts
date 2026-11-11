@@ -1,5 +1,5 @@
 import { BUSINESS_INFO, BUSINESS_PHONE } from "@/config/business";
-import { FAQ_CATEGORIES } from "@/data/faqs";
+import { FAQ_CATEGORIES, FAQS_DATA } from "@/data/faqs";
 
 export function generateGlobalStructuredData() {
   const organizationSchema = {
@@ -137,7 +137,7 @@ export function generateHomepageStructuredData() {
     "@type": "WebPage",
     "@id": `${BUSINESS_INFO.canonicalUrl}#webpage`,
     url: BUSINESS_INFO.canonicalUrl,
-    name: "Plumber in Irvine, CA | Spectrum Plumbing Irvine",
+    name: "Plumber in Irvine, CA | 24/7 Emergency Plumbing Services",
     isPartOf: {
       "@id": `${BUSINESS_INFO.domain}/#website`,
     },
@@ -145,7 +145,7 @@ export function generateHomepageStructuredData() {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
     },
     description:
-      "Find professional plumbing help in Irvine, CA. Fast phone assistance for water heater repairs, drain cleaning, leak detection, and residential plumbing problems.",
+      "Find professional plumbing help in Irvine, CA. Fast 24/7 phone assistance for emergency plumbing, slab leak detection, water heater repairs, and drain clearing.",
     inLanguage: "en-US",
   };
 
@@ -156,32 +156,38 @@ export function generateHomepageStructuredData() {
     provider: {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
     },
-    areaServed: {
-      "@type": "City",
-      name: "Irvine",
-      containedInPlace: {
-        "@type": "State",
-        name: "California",
+    areaServed: [
+      {
+        "@type": "City",
+        name: "Irvine",
+        containedInPlace: {
+          "@type": "State",
+          name: "California",
+        },
       },
-    },
+      {
+        "@type": "AdministrativeArea",
+        name: "Orange County, California",
+      },
+    ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Irvine Plumbing Solutions",
+      name: "Irvine Comprehensive Plumbing Solutions",
       itemListElement: [
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Emergency Plumbing Assistance",
-            description: "Phone connection to plumbers handling urgent residential pipe bursts and blockages.",
+            name: "24/7 Emergency Plumbing Services",
+            description: "Rapid telephone triage and dispatch for urgent residential pipe bursts, gas leaks, and mainline sewage backups.",
           },
         },
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Drain Cleaning Services",
-            description: "Clearing clogged kitchen sinks, mainlines, and persistent bathroom drains.",
+            name: "Electronic Slab Leak Detection & Repair",
+            description: "Non-invasive acoustic locating and infrared thermal imaging for pressurized copper leaks under concrete foundations.",
           },
         },
         {
@@ -189,38 +195,60 @@ export function generateHomepageStructuredData() {
           itemOffered: {
             "@type": "Service",
             name: "Water Heater Repair & Replacement",
-            description: "Diagnosis and maintenance for tank and tankless water heaters in Irvine homes.",
+            description: "Diagnosis, sediment flushing, and installation for tankless and high-efficiency tank water heaters in Irvine homes.",
           },
         },
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Electronic Leak Detection",
-            description: "Non-invasive acoustic locating for hidden wall, ceiling, and underground leaks.",
+            name: "Drain Cleaning & Hydro Jetting",
+            description: "Heavy-duty 4,000 PSI hydro jetting and motorized snaking for stubborn clogs, grease buildup, and root intrusion.",
           },
         },
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Slab Leak Diagnosis & Repair",
-            description: "Specialized guidance for foundation moisture and below-slab copper piping repairs.",
+            name: "Whole-Home Copper & PEX Repiping",
+            description: "Complete water supply line replacements with Type L copper and Uponor PEX-a piping for aging Irvine residences.",
           },
         },
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Sewer Line Inspection & Repair",
-            description: "Video camera pipeline diagnostics and sewer line rehabilitation options.",
+            name: "Sewer Line Inspection & Trenchless Repair",
+            description: "High-definition video camera pipeline diagnostics, pipe bursting, and epoxy cured-in-place pipe (CIPP) lining.",
+          },
+        },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Residential & Commercial Plumbing Services",
+            description: "Full-scale plumbing repairs, PRV pressure regulator calibrations, and fixture installations across Irvine properties.",
           },
         },
       ],
     },
   };
 
-  return [webPageSchema, serviceSchema];
+  const faqPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": `${BUSINESS_INFO.canonicalUrl}#faq`,
+    mainEntity: FAQS_DATA.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: faq.answer,
+      },
+    })),
+  };
+
+  return [webPageSchema, serviceSchema, faqPageSchema];
 }
 
 import { ServicePageData } from "@/types/service";

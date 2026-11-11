@@ -74,7 +74,7 @@ export default function HTMLSitemapPage() {
     { title: "Contact Us", href: "/contact/", desc: "Primary phone line, optional contact form, and triage details." },
     { title: "How It Works", href: "/how-it-works/", desc: "Step-by-step phone inquiry process and questions to ask." },
     { title: "Plumbing FAQs", href: "/faq/", desc: "Frequently asked questions organized by category." },
-    { title: "All Plumbing Services", href: "/services/", desc: "Categorized directory of all 15 plumbing capabilities." },
+    { title: "All Plumbing Services", href: "/services/", desc: "Categorized directory of all 23 plumbing capabilities." },
     { title: "Service Areas Hub", href: "/service-areas/", desc: "Irvine villages and community plumbing infrastructure." },
     { title: "Blog & Educational Guides", href: "/blog/", desc: "Homeowner diagnostic articles and maintenance guides." },
     { title: "Search Results", href: "/search/", desc: "Interactive keyword search across the entire website." },

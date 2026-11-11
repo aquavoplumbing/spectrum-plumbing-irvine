@@ -19,9 +19,9 @@ export function ServicesSection() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
-          badge="Comprehensive Irvine Solutions"
+          badge="Complete Local Plumbing Solutions"
           title={<>Plumbing Services in <span className="gradient-text-accent">Irvine, CA</span></>}
-          subtitle="Explore dedicated solutions for common plumbing problems affecting homes, condos, and estates across Irvine. Call (949) 539-8503 to discuss your repair needs."
+          subtitle="Looking for reliable plumbing services near you? Connect with licensed residential and commercial plumbers for 24/7 emergency repairs, non-invasive slab leak detection, water heater installation, and heavy-duty drain cleaning. Call (949) 539-8503 for fast dispatch."
           centered={true}
         />
 
@@ -43,7 +43,7 @@ export function ServicesSection() {
             className="inline-flex items-center gap-2.5 px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 text-[#0F172A] border-2 border-slate-200 hover:border-[#168DFF] font-bold text-sm shadow-sm hover:shadow-md transition-all group"
           >
             <Wrench className="w-4 h-4 text-[#168DFF]" />
-            <span>Explore All 18 Dedicated Plumbing Services</span>
+            <span>Explore All 23 Dedicated Plumbing Services</span>
             <ArrowRight className="w-4 h-4 text-[#168DFF] transition-transform group-hover:translate-x-1" />
           </Link>
         </div>
@@ -60,13 +60,13 @@ export function ServicesSection() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300 text-[11px] font-bold uppercase tracking-wider mb-2 border border-cyan-400/20">
                 <Zap className="w-3.5 h-3.5" />
-                <span>Call to Schedule Work</span>
+                <span>24/7 Live Plumber Dispatch</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
-                Need Help Diagnosing or Scheduling Your Plumbing Repair?
+                Need Fast Plumbing Repair or Emergency Service in Irvine?
               </h3>
               <p className="text-sm text-[#94A3B8] mt-1.5 max-w-xl leading-relaxed">
-                From water pressure regulators and slab leaks to tankless water heaters and drain clearing, call our Irvine dispatch line directly to schedule any work.
+                From emergency pipe bursts and slab leak acoustics to water heater replacements and sewer line clogs, call our Irvine dispatch line directly at (949) 539-8503 to schedule same-day service.
               </p>
             </div>
           </div>

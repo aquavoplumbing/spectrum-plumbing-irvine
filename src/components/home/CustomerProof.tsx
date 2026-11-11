@@ -173,9 +173,9 @@ export function CustomerProof({
               <ShieldCheck className="w-7 h-7" />
             </div>
             <div>
-              <h4 className="text-xl sm:text-2xl font-bold font-heading text-white">
+              <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
                 Our Commitment to Honest, Transparent Service
-              </h4>
+              </h3>
               <p className="text-xs sm:text-sm text-[#94A3B8] mt-2 max-w-2xl leading-relaxed">
                 We believe in straightforward communication. We do not publish fabricated star ratings or fake stock testimonials. When you call (949) 539-8503, you speak directly with experienced plumbing professionals ready to diagnose symptoms and schedule your work.
               </p>

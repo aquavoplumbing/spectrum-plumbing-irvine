@@ -98,23 +98,26 @@ export function MobileNavigation({ isOpen, onClose }: MobileNavigationProps) {
                 Primary Services
               </p>
               <div className="grid grid-cols-1 gap-1 pl-1">
-                {servicesNav?.children?.slice(0, 5).map((child) => (
-                  <Link
-                    key={child.title}
-                    href={child.href}
-                    onClick={onClose}
-                    className="min-h-[44px] py-2 px-3 text-sm text-white/90 hover:text-[#35C7F4] hover:bg-white/5 rounded-xl flex items-center justify-between transition-colors"
-                  >
-                    <span>{child.title}</span>
-                    <ChevronRight className="w-4 h-4 text-white/40" />
-                  </Link>
-                ))}
+                {servicesNav?.children
+                  ?.filter((child) => child.href !== "/services/")
+                  .slice(0, 5)
+                  .map((child) => (
+                    <Link
+                      key={child.title}
+                      href={child.href}
+                      onClick={onClose}
+                      className="min-h-[44px] py-2 px-3 text-sm text-white/90 hover:text-[#35C7F4] hover:bg-white/5 rounded-xl flex items-center justify-between transition-colors"
+                    >
+                      <span>{child.title}</span>
+                      <ChevronRight className="w-4 h-4 text-white/40" />
+                    </Link>
+                  ))}
                 <Link
                   href="/services/"
                   onClick={onClose}
                   className="min-h-[44px] flex items-center py-2 px-3 text-xs font-bold text-[#35C7F4] hover:underline"
                 >
-                  View All 15 Services →
+                  View All 23 Services →
                 </Link>
               </div>
             </div>
@@ -125,16 +128,19 @@ export function MobileNavigation({ isOpen, onClose }: MobileNavigationProps) {
                 Irvine Neighborhoods
               </p>
               <div className="grid grid-cols-2 gap-1.5 pl-1">
-                {areasNav?.children?.slice(0, 8).map((child) => (
-                  <Link
-                    key={child.title}
-                    href={child.href}
-                    onClick={onClose}
-                    className="min-h-[40px] flex items-center py-1.5 px-2.5 text-xs text-white/80 hover:text-[#35C7F4] hover:bg-white/5 rounded-lg transition-colors"
-                  >
-                    {child.title}
-                  </Link>
-                ))}
+                {areasNav?.children
+                  ?.filter((child) => child.href !== "/service-areas/")
+                  .slice(0, 10)
+                  .map((child) => (
+                    <Link
+                      key={child.title}
+                      href={child.href}
+                      onClick={onClose}
+                      className="min-h-[40px] flex items-center py-1.5 px-2.5 text-xs text-white/80 hover:text-[#35C7F4] hover:bg-white/5 rounded-lg transition-colors"
+                    >
+                      {child.title}
+                    </Link>
+                  ))}
               </div>
             </div>
 

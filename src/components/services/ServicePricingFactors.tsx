@@ -63,9 +63,9 @@ export function ServicePricingFactors({ service }: ServicePricingFactorsProps) {
               <PhoneCall className="w-5 h-5 sm:w-6 sm:h-6" />
             </div>
             <div>
-              <h4 className="text-xl sm:text-2xl font-bold font-heading text-white">
+              <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
                 Transparent Pricing, Zero Hidden Fees
-              </h4>
+              </h3>
               <p className="text-xs sm:text-sm text-[#CBD5E1] mt-2 max-w-2xl leading-relaxed">
                 {pricingFactors.pricingNote}
               </p>
