@@ -30,17 +30,17 @@ const DEFAULT_BENEFITS = [
   },
   {
     icon: PhoneCall,
-    title: "24/7 Master Phone Triage & Fast Dispatch",
+    title: "24/7 Live Phone Triage & Same-Day Dispatch",
     description:
-      "No waiting for email replies or filling out 10-step online forms. Call (949) 539-8503 to schedule same-day plumbing repair directly with an experienced local specialist.",
+      "Skip waiting on email callbacks or multi-step lead forms. Call (949) 539-8503 to connect directly with local plumbing contractors for same-day or emergency dispatch.",
     highlight: "24/7 Phone Dispatch",
   },
   {
     icon: Droplets,
-    title: "Upfront Estimates & Transparent Pricing",
+    title: "Upfront Estimates & Clear Plumbing Pricing",
     description:
-      "Receive honest, upfront diagnostic explanations and clear flat-rate quotes before any work begins. From same-day drain snaking to whole-home repiping, zero hidden fees.",
-    highlight: "Upfront Estimates",
+      "Request clear diagnostic explanations and upfront written estimates before plumbing repairs or installations begin—whether you need fixture repair, drain clearing, or system upgrades.",
+    highlight: "Upfront Quotes",
   },
 ];
 
@@ -56,8 +56,8 @@ export interface WhyChooseUsProps {
 }
 
 export function WhyChooseUs({
-  heading = "Trusted Irvine Plumbers — Fast, Reliable & Transparent",
-  subtitle = "When water is leaking under concrete foundations, sewer lines back up, or water heaters fail, you need an experienced licensed plumber in Irvine, CA — not frustrating online forms or automated call queues.",
+  heading = "Trusted Irvine Plumbers & Local Plumbing Contractors",
+  subtitle = "When you need an experienced licensed plumber in Irvine, CA for urgent repairs, plumbing inspections, or residential and commercial installations, call our direct line instead of waiting on automated queues.",
   benefits,
   image = "/images/kitchen-sink-repair.jpg",
   imageAlt = "Licensed plumber performing precision plumbing repair in Irvine home",

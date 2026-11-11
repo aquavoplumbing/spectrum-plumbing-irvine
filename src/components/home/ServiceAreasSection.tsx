@@ -20,8 +20,8 @@ export function ServiceAreasSection() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
           badge="Orange County Service Coverage"
-          title={<>Plumbing Service Coverage <span className="gradient-text-accent">Across Irvine</span></>}
-          subtitle="Explore plumbing information and available services for Irvine neighborhoods. Confirm technician availability for your community by calling (949) 539-8503."
+          title={<>Local Plumbers &amp; Plumbing Coverage <span className="gradient-text-accent">Across Irvine</span></>}
+          subtitle="Connecting homeowners and commercial properties across Irvine and Orange County neighborhoods with licensed local plumbers. Call (949) 539-8503 to confirm dispatch availability in your community."
           centered={true}
         />
 
@@ -60,10 +60,10 @@ export function ServiceAreasSection() {
                 <span>Greater Irvine Perimeter Coverage</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
-                Located near Irvine or unincorporated Orange County?
+                Need a Plumber in Nearby Orange County Communities?
               </h3>
               <p className="text-xs sm:text-sm text-[#94A3B8] mt-1">
-                We also connect homeowners in adjacent communities including Tustin, Newport Coast, and Costa Mesa. Call to schedule any residential work.
+                We also connect property owners in adjacent communities including Tustin, Newport Coast, and Costa Mesa for residential and commercial plumbing repairs and installations. Call to schedule today.
               </p>
             </div>
           </div>

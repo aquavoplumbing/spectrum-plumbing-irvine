@@ -19,9 +19,9 @@ export function ServicesSection() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <SectionHeading
-          badge="Complete Local Plumbing Solutions"
-          title={<>Plumbing Services in <span className="gradient-text-accent">Irvine, CA</span></>}
-          subtitle="Looking for reliable plumbing services near you? Connect with licensed residential and commercial plumbers for 24/7 emergency repairs, non-invasive slab leak detection, water heater installation, and heavy-duty drain cleaning. Call (949) 539-8503 for fast dispatch."
+          badge="Residential & Commercial Plumbing Solutions"
+          title={<>Plumbing Services &amp; Repairs in <span className="gradient-text-accent">Irvine, CA</span></>}
+          subtitle="Looking for reliable plumbing services near you? Connect with licensed residential and commercial plumbers for 24/7 emergency service, plumbing repair, new installations, inspections, leak detection, water heaters, and drain cleaning. Call (949) 539-8503."
           centered={true}
         />
 
@@ -60,13 +60,13 @@ export function ServicesSection() {
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300 text-[11px] font-bold uppercase tracking-wider mb-2 border border-cyan-400/20">
                 <Zap className="w-3.5 h-3.5" />
-                <span>24/7 Live Plumber Dispatch</span>
+                <span>24/7 Local Plumber &amp; Plumbing Dispatch</span>
               </div>
               <h3 className="text-xl sm:text-2xl font-bold font-heading text-white">
-                Need Fast Plumbing Repair or Emergency Service in Irvine?
+                Need a Licensed Plumber for Repairs or Installation in Irvine?
               </h3>
               <p className="text-sm text-[#94A3B8] mt-1.5 max-w-xl leading-relaxed">
-                From emergency pipe bursts and slab leak acoustics to water heater replacements and sewer line clogs, call our Irvine dispatch line directly at (949) 539-8503 to schedule same-day service.
+                Whether you need urgent plumbing repair, preventive plumbing maintenance, diagnostic inspections, or residential and commercial upgrades, call (949) 539-8503 directly to schedule local service.
               </p>
             </div>
           </div>

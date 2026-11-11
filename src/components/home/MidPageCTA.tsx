@@ -17,10 +17,10 @@ export interface MidPageCTAProps {
 }
 
 export function MidPageCTA({
-  eyebrow = "24/7 Irvine Plumber Dispatch • Immediate Phone Response",
+  eyebrow = "24/7 Irvine Plumber & Plumbing Dispatch • Direct Line",
   heading,
   highlightText,
-  description = "Urgent leak, cold shower, or clogged mainline? Call (949) 539-8503 to discuss symptoms and dispatch a local licensed plumber immediately. Fast, direct telephone connection with zero waiting in automated phone queues.",
+  description = "Need a licensed plumber today for an urgent leak, clog, fixture installation, or residential and commercial plumbing repair? Call (949) 539-8503 for direct phone triage and same-day local dispatch.",
   ctaText = `Call 24/7 Plumber • ${BUSINESS_PHONE.display}`,
   image = "/images/copper-pipe-repair.jpg",
   imageAlt = "Licensed plumber performing copper pipe repair in Irvine",
@@ -28,7 +28,7 @@ export function MidPageCTA({
   bulletPoints = [
     "24/7 Emergency Dispatch",
     "Same-Day Plumber Near You",
-    "Licensed & Insured Contractors",
+    "Licensed Plumbing Contractors",
   ],
 }: MidPageCTAProps = {}) {
   return (

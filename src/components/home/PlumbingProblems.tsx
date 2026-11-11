@@ -48,7 +48,7 @@ export interface PlumbingProblemsProps {
 export function PlumbingProblems({
   badge = "Interactive 3D Diagnostic Center",
   title = <>What&apos;s Going Wrong With Your <span className="gradient-text-electric-dark">Plumbing?</span></>,
-  subtitle = "Select the symptom you are observing in your Irvine property to run an instant diagnostic evaluation of causes, urgency, and recommended next steps.",
+  subtitle = "Select the plumbing symptom in your Irvine home or commercial property for an instant diagnostic overview of causes, urgency, and when to call a licensed plumber.",
   locationName = "Irvine",
 }: PlumbingProblemsProps = {}) {
   const [selectedId, setSelectedId] = useState<string>("leaking-pipes");

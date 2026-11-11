@@ -13,10 +13,10 @@ export interface FinalCTAProps {
 }
 
 export function FinalCTA({
-  eyebrow = "Irvine, California Dispatch • 24/7 Telephone Connection",
+  eyebrow = "Irvine & Orange County Dispatch • 24/7 Phone Connection",
   heading,
   highlightText,
-  description = "Speak directly with licensed local plumbing specialists to discuss your issue and schedule emergency dispatch, diagnostic inspection, or same-day plumbing repair in Irvine, California.",
+  description = "Call (949) 539-8503 to connect directly with independent, CSLB-licensed plumbers for residential and commercial plumbing repair, installations, inspections, or 24/7 emergency dispatch in Irvine, CA.",
   ctaText = `Call 24/7 • ${BUSINESS_PHONE.display}`,
   placement = "final_closing_cta",
 }: FinalCTAProps = {}) {
@@ -40,8 +40,8 @@ export function FinalCTA({
             heading
           ) : (
             <>
-              Need Plumbing Help in{" "}
-              <span className="gradient-text-electric">Irvine Today?</span>
+              Need a Trusted{" "}
+              <span className="gradient-text-electric">Irvine Plumber Today?</span>
             </>
           )}
         </h2>

@@ -18,11 +18,11 @@ export interface FAQSectionProps {
 
 export function FAQSection({
   badge = "Helpful Homeowner Answers",
-  title = <>Frequently Asked Questions <span className="gradient-text-accent">About Irvine Plumbing Services</span></>,
-  subtitle = "Find fast, clear answers regarding 24/7 emergency response times, average plumbing repair costs, slab leak warnings, water heaters, and licensed Irvine contractor dispatch.",
+  title = <>Frequently Asked Questions <span className="gradient-text-accent">About Irvine Plumbers &amp; Plumbing</span></>,
+  subtitle = "Clear answers about hiring a licensed plumber in Irvine, 24/7 dispatch, plumbing repair cost factors, inspections, slab leaks, and HOA contractor standards.",
   faqs,
-  sidebarTitle = "Have a Question Not Listed Here?",
-  sidebarText = "Call our Irvine dispatch line directly at (949) 539-8503 to explain your symptoms, verify technician availability, or receive immediate emergency shutoff guidance.",
+  sidebarTitle = "Have a Plumbing Question Not Listed Here?",
+  sidebarText = "Call our Irvine dispatch line directly at (949) 539-8503 to discuss symptoms, check same-day plumber availability, or request water shutoff guidance.",
 }: FAQSectionProps = {}) {
   const displayFaqs = (faqs && faqs.length > 0 ? faqs : FAQS_DATA) as FAQItem[];
 

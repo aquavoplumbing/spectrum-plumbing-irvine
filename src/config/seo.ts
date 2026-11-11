@@ -4,29 +4,33 @@ import { BUSINESS_INFO, BUSINESS_PHONE } from "./business";
 export const DEFAULT_SEO: Metadata = {
   metadataBase: new URL(BUSINESS_INFO.domain),
   title: {
-    default: "Plumber in Irvine, CA | 24/7 Emergency Plumbing Services",
+    default: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
     template: "%s | Spectrum Plumbing",
   },
   description:
-    "Need a reliable plumber in Irvine, CA? Spectrum Plumbing connects you with 24/7 emergency plumbing, slab leak detection, water heaters & drain repair. Call (949) 539-8503.",
+    "Need a licensed plumber in Irvine, CA? Connect 24/7 for residential & commercial plumbing services, repairs & upfront estimates. Call (949) 539-8503.",
   alternates: {
     canonical: BUSINESS_INFO.canonicalUrl,
   },
   keywords: [
-    "plumber in Irvine CA",
-    "plumbing services near me",
-    "emergency plumber near me",
-    "24 7 plumber near me",
-    "same day plumber near me",
-    "plumbing repair near me",
-    "licensed plumber near me",
+    "plumber Irvine CA",
+    "plumber near me",
     "local plumber Irvine",
-    "plumbing company near me",
-    "residential plumbing Irvine",
+    "licensed plumber Irvine CA",
+    "24/7 plumber Irvine",
+    "same day plumber Irvine",
+    "residential plumber Irvine",
     "commercial plumber Irvine",
-    "slab leak detection Irvine CA",
-    "water heater repair Irvine",
-    "drain cleaning Irvine CA",
+    "plumbing Irvine CA",
+    "plumbing services Irvine CA",
+    "plumbing company near me",
+    "plumbing repair Irvine CA",
+    "plumbing contractor Irvine",
+    "plumbing installation Irvine",
+    "plumbing inspection Irvine",
+    "plumbing maintenance Irvine",
+    "Orange County plumber",
+    "Orange County plumbing services",
   ],
   authors: [{ name: BUSINESS_INFO.name }],
   creator: BUSINESS_INFO.name,
@@ -55,9 +59,9 @@ export const DEFAULT_SEO: Metadata = {
     locale: "en_US",
     url: BUSINESS_INFO.canonicalUrl,
     siteName: BUSINESS_INFO.name,
-    title: "Plumber in Irvine, CA | 24/7 Emergency Plumbing Services",
+    title: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
     description:
-      "Connect with local plumbing professionals in Irvine, CA. Fast 24/7 phone dispatch for water heaters, drain cleaning, slab leak detection, and emergency repairs. Call (949) 539-8503.",
+      "Connect 24/7 with licensed local plumbers in Irvine, CA for residential and commercial plumbing repairs, installations, inspections, and urgent dispatch. Call (949) 539-8503.",
     images: [
       {
         url: "/og-image.jpg",
@@ -69,9 +73,9 @@ export const DEFAULT_SEO: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plumber in Irvine, CA | 24/7 Emergency Plumbing Services",
+    title: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
     description:
-      "Need a plumber in Irvine, CA? 24/7 emergency dispatch, slab leak detection, water heater & drain repairs. Call (949) 539-8503 to speak with a local specialist.",
+      "Need a licensed plumber in Irvine, CA? 24/7 local plumbing dispatch for residential & commercial repairs, installations & inspections. Call (949) 539-8503.",
     images: ["/og-image.jpg"],
   },
   robots: {

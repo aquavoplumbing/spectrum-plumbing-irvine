@@ -11,19 +11,19 @@ export interface FAQItem {
 export const FAQS_DATA: FAQItem[] = [
   {
     id: "faq-find-plumber",
-    question: "How do I find a reliable, licensed plumber in Irvine, CA?",
+    question: "How do I find a reliable, licensed plumber near me in Irvine, CA?",
     answer:
-      "When facing a plumbing issue in Irvine, calling (949) 539-8503 directly connects you with experienced local plumbing contractors. Simply describe the symptoms you are experiencing—such as a leaking pipe, slab leak warm spot, clogged drain, or water heater failure. Our telephone triage matches you immediately with qualified independent plumbers familiar with Irvine Ranch Water District (IRWD) plumbing codes and local HOA architectural requirements, eliminating automated phone trees and lengthy delays.",
+      "When you need a dependable plumber in Irvine or Orange County, calling (949) 539-8503 connects you directly with independent, CSLB-licensed plumbing contractors. Describe your plumbing symptoms—such as a leaking pipe, slab leak warm spot, clogged drain, fixture installation, or water heater malfunction—to get matched with local pros familiar with Irvine Ranch Water District (IRWD) codes and HOA rules without waiting on automated phone trees.",
     serviceLink: {
       text: "View all Irvine plumbing services",
-      href: "#services",
+      href: "/services/",
     },
   },
   {
     id: "faq-emergency-response-time",
-    question: "How quickly can an emergency plumber arrive at my Irvine home?",
+    question: "How quickly can an emergency plumber be dispatched in Irvine?",
     answer:
-      "For urgent plumbing emergencies—including active pressurized pipe bursts, sewer backups, gas odor warnings, or rapid under-slab leaks—local Irvine technicians can typically be dispatched within 15 to 45 minutes across Irvine villages including Woodbridge, Northwood, Turtle Rock, Westpark, and Great Park. Calling (949) 539-8503 initiates live 24/7 emergency dispatch, allowing a specialist to walk you through immediate water shutoff steps while a plumber is en route.",
+      "Arrival times vary based on contractor availability, call volume, and traffic across Irvine villages such as Woodbridge, Northwood, Turtle Rock, Westpark, and Great Park. Calling (949) 539-8503 starts 24/7 live triage for burst pipes, sewer backups, gas odors, or active slab leaks so a specialist can confirm the earliest dispatch window and guide you through main water shutoff steps immediately.",
     serviceLink: {
       text: "24/7 Emergency plumbing details",
       href: "/services/emergency-plumbing-irvine-ca/",
@@ -31,19 +31,19 @@ export const FAQS_DATA: FAQItem[] = [
   },
   {
     id: "faq-same-day-service",
-    question: "Can I get same-day plumbing service or repair in Irvine, CA?",
+    question: "Can I schedule same-day residential or commercial plumbing service in Irvine?",
     answer:
-      "Yes. Same-day plumbing repairs are readily available throughout Irvine for time-sensitive issues such as failed water heaters, running toilets, clogged kitchen sinks, garbage disposals, and minor drain blockages. Calling early in the morning guarantees priority scheduling for same-day diagnostics and repair. Independent contractors carry fully stocked service trucks equipped with commercial snaking gear, replacement valves, pressure regulators, and fittings.",
+      "Yes. Same-day plumbing repair, diagnostics, and routine installations are frequently available across Irvine for urgent issues like water heater failures, leaking toilets, clogged sinks, garbage disposals, and drain backups. Calling earlier in the day helps secure earlier dispatch priority with independent contractors operating stocked service vehicles across Irvine and nearby Orange County neighborhoods.",
     serviceLink: {
-      text: "Schedule same-day plumbing repair",
-      href: "#services",
+      text: "Explore same-day plumbing services",
+      href: "/services/general-plumbing-irvine-ca/",
     },
   },
   {
     id: "faq-repair-costs",
-    question: "How much does a plumber cost per hour in Irvine, and how are repairs priced?",
+    question: "How much does a plumber cost in Irvine, and how are plumbing repair prices estimated?",
     answer:
-      "In Irvine and Orange County, professional plumbing rates typically range from $95 to $195 per hour depending on job complexity, emergency timing, and specialized machinery required (such as hydro jetters or acoustic ground microphones). Many standard services—such as drain clearing, water heater replacement, and pressure regulator valve (PRV) swaps—are quoted on transparent flat-rate pricing upfront before work begins. Calling (949) 539-8503 lets you discuss symptoms and receive realistic price estimates with zero obligations.",
+      "Plumbing repair and installation costs depend on diagnostic complexity, required replacement parts, pipe accessibility (for example, exposed shutoff valves vs. concrete slab lines), specialized tools such as hydro jetters or acoustic sensors, and regular vs. after-hours emergency timing. Independent contractors typically present clear flat-rate project quotes or hourly time-and-materials estimates before beginning work. Call (949) 539-8503 to discuss your issue and request estimate details directly.",
   },
   {
     id: "faq-slab-leak-signs",
@@ -87,9 +87,19 @@ export const FAQS_DATA: FAQItem[] = [
   },
   {
     id: "faq-licensed-hoa",
-    question: "Are your affiliated plumbers licensed, insured, and experienced with Irvine HOAs?",
+    question: "Are your connected plumbers licensed, insured, and familiar with Irvine HOAs?",
     answer:
-      "Yes. We connect homeowners exclusively with thoroughly verified, independent CSLB-licensed plumbing contractors holding full general liability insurance and workers' compensation coverage. Participating technicians possess decades of hands-on experience navigating Irvine's unique HOA architectural regulations (including soundproofing requirements for multi-family condo complexes and approved exterior penetrations in master-planned villages like Woodbridge, Westpark, and Woodbury).",
+      "Yes. Homeowners and property managers are connected exclusively with independent, CSLB-licensed plumbing contractors carrying general liability insurance and applicable coverage. Participating local technicians understand Irvine HOA architectural and soundproofing guidelines for multi-family condos and master-planned villages like Woodbridge, Westpark, and Woodbury.",
+  },
+  {
+    id: "faq-plumbing-maintenance-inspection",
+    question: "Do Irvine plumbing companies handle commercial plumbing, inspections, and new installations?",
+    answer:
+      "Yes. In addition to urgent plumbing repair, participating Orange County plumbing contractors provide preventive plumbing maintenance, pressure regulator (PRV) inspections, fixture and appliance installations, whole-home repiping, and light commercial plumbing support for offices, retail suites, and HOA properties across Irvine.",
+    serviceLink: {
+      text: "Explore commercial plumbing solutions",
+      href: "/services/commercial-plumbing-irvine-ca/",
+    },
   },
   {
     id: "faq-coverage-areas",

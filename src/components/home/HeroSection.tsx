@@ -72,20 +72,20 @@ export function HeroSection() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-400"></span>
               </span>
-              <span className="tracking-widest">24/7 Emergency Plumber • Serving All Irvine Villages</span>
+              <span className="tracking-widest">24/7 Local Plumber &amp; Plumbing Dispatch • Irvine, CA</span>
             </div>
 
             {/* Primary H1 Heading: Modern Geometric Outfit Typography */}
             <h1 className="hero-title font-extrabold font-heading text-white mb-6">
               Plumber in Irvine, CA —{" "}
               <span className="gradient-text-electric">
-                24/7 Emergency Plumbing &amp; Local Repairs
+                24/7 Local Plumbing Services &amp; Repair
               </span>
             </h1>
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-[#CBD5E1] leading-relaxed max-w-2xl mb-8 font-normal">
-              Looking for a trusted plumber near you in Irvine? We provide direct 24/7 telephone triage and same-day dispatch for urgent residential and commercial plumbing repairs. From non-invasive acoustic slab leak detection and whole-home copper repiping to water heater replacement and hydro jet drain cleaning, call (949) 539-8503 to connect immediately with a licensed Irvine plumbing specialist.
+              Looking for a trusted licensed plumber near you in Irvine or Orange County? We connect homeowners and businesses 24/7 with independent plumbing contractors for same-day residential and commercial plumbing repair, installations, inspections, and urgent dispatch—from leak detection and repiping to drains and water heaters. Call (949) 539-8503 to connect immediately.
             </p>
 
             {/* Primary CTA & Secondary Interaction */}
@@ -135,8 +135,8 @@ export function HeroSection() {
                   <Clock className="w-4 h-4" />
                 </div>
                 <div className="text-left">
-                  <p className="text-xs font-bold text-white">15–45 Min Dispatch</p>
-                  <p className="text-[11px] text-[#94A3B8]">Same-Day Plumber Near You</p>
+                  <p className="text-xs font-bold text-white">Same-Day Dispatch</p>
+                  <p className="text-[11px] text-[#94A3B8]">Local Plumber Near You</p>
                 </div>
               </div>
             </div>

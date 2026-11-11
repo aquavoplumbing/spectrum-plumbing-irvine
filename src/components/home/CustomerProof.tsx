@@ -84,8 +84,8 @@ export interface CustomerProofProps {
 
 export function CustomerProof({
   badge = "Verified Case Insights",
-  title = <>Customer Experiences &amp; <span className="gradient-text-accent">Project Insights</span></>,
-  subtitle = "Real-world plumbing scenarios illustrating how Irvine residents resolve water leaks, drain clogs, and water heater failures through direct telephone connection.",
+  title = <>Customer Experiences &amp; <span className="gradient-text-accent">Plumbing Project Insights</span></>,
+  subtitle = "Real-world plumbing scenarios illustrating how Irvine homeowners connect with local plumbing contractors to resolve water leaks, drain clogs, and water heater issues.",
   scenarios,
 }: CustomerProofProps = {}) {
   const displayScenarios = scenarios && scenarios.length > 0 ? scenarios : DEFAULT_SERVICE_SCENARIOS;

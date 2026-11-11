@@ -137,7 +137,7 @@ export function generateHomepageStructuredData() {
     "@type": "WebPage",
     "@id": `${BUSINESS_INFO.canonicalUrl}#webpage`,
     url: BUSINESS_INFO.canonicalUrl,
-    name: "Plumber in Irvine, CA | 24/7 Emergency Plumbing Services",
+    name: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
     isPartOf: {
       "@id": `${BUSINESS_INFO.domain}/#website`,
     },
@@ -145,7 +145,7 @@ export function generateHomepageStructuredData() {
       "@id": `${BUSINESS_INFO.domain}/#organization`,
     },
     description:
-      "Find professional plumbing help in Irvine, CA. Fast 24/7 phone assistance for emergency plumbing, slab leak detection, water heater repairs, and drain clearing.",
+      "Connect 24/7 with licensed local plumbers in Irvine, CA for residential and commercial plumbing services, repairs, installations, and diagnostic inspections.",
     inLanguage: "en-US",
   };
 

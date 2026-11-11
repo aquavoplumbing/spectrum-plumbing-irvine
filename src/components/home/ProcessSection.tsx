@@ -9,8 +9,8 @@ import { ServiceProcessStep } from "@/types/service";
 const DEFAULT_STEPS = [
   {
     step: "01",
-    title: "Direct Phone Contact",
-    description: `Call ${BUSINESS_PHONE.display} and speak directly with a representative about the plumbing symptoms you are noticing in your home.`,
+    title: "Call Our Direct Irvine Line",
+    description: `Call ${BUSINESS_PHONE.display} to speak directly with a representative about your residential or commercial plumbing repair, inspection, or installation needs.`,
     icon: PhoneCall,
     highlight: "Instant Phone Connection",
     gradient: "from-[#168DFF] to-[#38BDF8]",
@@ -19,18 +19,18 @@ const DEFAULT_STEPS = [
     step: "02",
     title: "Symptom & Village Triage",
     description:
-      "Share your symptoms (active leak, water heater rumble, drain backup), your Irvine village, and whether you need urgent water shutoff instructions.",
+      "Share your symptoms (active leak, water heater issue, drain backup), your Irvine neighborhood, and whether you need urgent water shutoff instructions.",
     icon: MessageSquare,
-    highlight: "Expert Diagnostic Triage",
+    highlight: "24/7 Local Triage",
     gradient: "from-[#087BDB] to-[#168DFF]",
   },
   {
     step: "03",
-    title: "Explore Available Options",
+    title: "Connect With a Licensed Plumber",
     description:
-      "Receive guidance on recommended next steps and explore available independent plumbing specialists in your specific area.",
+      "Confirm dispatch availability with an independent CSLB-licensed plumbing contractor in your area and review upfront estimate options before work begins.",
     icon: Wrench,
-    highlight: "Clear, Upfront Clarity",
+    highlight: "Upfront Quote Clarity",
     gradient: "from-emerald-500 to-teal-400",
   },
 ];
@@ -54,8 +54,8 @@ export interface ProcessSectionProps {
 
 export function ProcessSection({
   badge = "Simple 3-Step Journey",
-  title = <>How to Get <span className="gradient-text-accent">Plumbing Help</span></>,
-  subtitle = "Connecting with plumbing assistance in Irvine is simple, direct, and straightforward. Here is what to expect when you contact us.",
+  title = <>How to Connect With a <span className="gradient-text-accent">Licensed Irvine Plumber</span></>,
+  subtitle = "Finding a reliable local plumber or plumbing company in Irvine and Orange County takes one direct phone call—zero automated lead forms.",
   steps,
   ctaText = `Start With Step 1: Call ${BUSINESS_PHONE.display}`,
   placement = "process_section",

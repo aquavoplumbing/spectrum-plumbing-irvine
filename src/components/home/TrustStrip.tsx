@@ -39,30 +39,30 @@ const ICON_MAP: Record<string, React.ComponentType<{ className?: string; "aria-h
 const DEFAULT_TRUST_ITEMS = [
   {
     icon: MapPin,
-    title: "Licensed Local Plumbing Contractors",
+    title: "Licensed Plumbing Contractors",
     metric: "10+ Villages",
-    description: "CSLB-verified pros specialized for Woodbridge, Northwood, Turtle Rock, and Irvine HOAs.",
+    description: "CSLB-verified independent local plumbers serving Woodbridge, Northwood, Turtle Rock, and Irvine HOAs.",
     gradient: "from-[#168DFF] to-[#38BDF8]",
   },
   {
     icon: Droplets,
-    title: "IRWD Water Hardness Standards",
+    title: "IRWD Water Hardness Protection",
     metric: "15–22 GPG",
-    description: "Irvine Ranch Water District mineral scale protection, softeners & tankless descaling.",
+    description: "Preventive plumbing maintenance, mineral scale control, and equipment servicing for hard water homes.",
     gradient: "from-[#087BDB] to-[#168DFF]",
   },
   {
     icon: Gauge,
-    title: "Municipal Pressure Regulators",
+    title: "Plumbing Inspection & PRVs",
     metric: "55–75 PSI",
-    description: "PRV valve calibration and replacement against 90–120 PSI street supply surges.",
+    description: "Residential & commercial plumbing inspections and PRV calibration against 90–120 PSI street surges.",
     gradient: "from-[#38BDF8] to-[#0284C7]",
   },
   {
     icon: PhoneCall,
-    title: "24/7 Emergency Dispatch Line",
+    title: "24/7 Local Plumber Dispatch",
     metric: "(949) 539-8503",
-    description: "Immediate phone triage & same-day plumber dispatch. Zero automated phone trees.",
+    description: "Immediate phone triage & same-day plumbing repair scheduling. Zero automated phone trees.",
     gradient: "from-emerald-500 to-teal-400",
   },
 ];
