@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Compass, Radio, MapPin, ArrowRight } from "lucide-react";
 import { SERVICE_AREAS_DATA } from "@/data/serviceAreas";
 import { AreaCard } from "@/components/shared/AreaCard";
+import { ServiceAreaMapWrapper } from "@/components/home/ServiceAreaMapWrapper";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { PhoneCTA } from "@/components/shared/PhoneCTA";
 import { BUSINESS_PHONE } from "@/config/business";
@@ -24,6 +25,11 @@ export function ServiceAreasSection() {
           subtitle="Connecting homeowners and commercial properties across Irvine and Orange County neighborhoods with licensed local plumbers. Call (949) 539-8503 to confirm dispatch availability in your community."
           centered={true}
         />
+
+        {/* Interactive Service Area Radius Map */}
+        <div className="mb-12">
+          <ServiceAreaMapWrapper />
+        </div>
 
         {/* 10 Neighborhood Grid with 3D bento alignment */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 items-stretch">

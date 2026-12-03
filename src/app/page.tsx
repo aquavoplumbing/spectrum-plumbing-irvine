@@ -3,6 +3,7 @@ import { Header } from "@/components/layout/Header";
 import { HeroSection } from "@/components/home/HeroSection";
 import { TrustStrip } from "@/components/home/TrustStrip";
 import { ServicesSection } from "@/components/home/ServicesSection";
+import { PipelineShowcaseSection } from "@/components/home/PipelineShowcaseSection";
 import { PlumbingProblems } from "@/components/home/PlumbingProblems";
 import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { MidPageCTA } from "@/components/home/MidPageCTA";
@@ -44,6 +45,9 @@ export default function HomePage() {
 
         {/* Section 03: Plumbing Services Grid */}
         <ServicesSection />
+
+        {/* Section 03B: Relocated 3D Pipeline & Diagnostic Showcase */}
+        <PipelineShowcaseSection />
 
         {/* Section 04: Interactive Plumbing Problem Selector */}
         <PlumbingProblems />
