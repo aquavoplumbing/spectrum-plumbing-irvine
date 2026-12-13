@@ -6,9 +6,9 @@ export const hydroJettingData: ServicePageData = {
   primaryKeyword: "Hydro Jetting Services in Irvine, CA",
   badge: "High-Pressure 4,000 PSI Hydraulic Descaling",
   seo: {
-    title: "Hydro Jetting Services Irvine CA | 4,000 PSI Sewer Jetting",
+    title: "Hydro Jetting Irvine CA | 4,000 PSI Sewer",
     description:
-      "Need hydro jetting in Irvine, CA? Commercial 4,000 PSI sewer line jetting clears stubborn tree roots, grease & scale. Fast dispatch. Call (949) 539-8503 now!",
+      "Commercial hydro jetting in Irvine & Orange County. 4,000 PSI sewer line scouring clears tree roots, grease & hard-water scale. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/hydro-jetting-irvine-ca/",
     ogImage: "/images/hydro-jetting-equipment.jpg",
     keywords: [

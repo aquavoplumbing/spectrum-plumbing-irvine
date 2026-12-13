@@ -12,9 +12,9 @@ export const orchardHillsLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Orchard Hills Plumbers Irvine, CA",
+    title: "Orchard Hills Plumbers Irvine, CA | 24/7",
     description:
-      "Luxury plumbing in Orchard Hills, Irvine. Cascading tankless water heaters, high-capacity gas lines, water filtration, and pressure regulation. Call (949) 539-8503.",
+      "Licensed plumber in Orchard Hills, Irvine. Tankless water heaters, PRV pressure regulation, gas lines & whole-home filtration. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/orchard-hills/`,
     primaryKeyword: "plumber Orchard Hills Irvine",
     secondaryKeywords: [

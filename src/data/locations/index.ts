@@ -9,6 +9,7 @@ import { greatParkLocationData } from "./great-park";
 import { orchardHillsLocationData } from "./orchard-hills";
 import { quailHillLocationData } from "./quail-hill";
 import { cypressVillageLocationData } from "./cypress-village";
+import { orangeCountyLocationData } from "./orange-county";
 import { SERVICE_AREAS_DATA, ServiceAreaItem } from "@/data/serviceAreas";
 
 export const ALL_LOCATIONS_DATA: LocationPageData[] = [
@@ -22,6 +23,7 @@ export const ALL_LOCATIONS_DATA: LocationPageData[] = [
   orchardHillsLocationData,
   quailHillLocationData,
   cypressVillageLocationData,
+  orangeCountyLocationData,
 ];
 
 export const LOCATIONS_BY_SLUG: Record<string, LocationPageData> = ALL_LOCATIONS_DATA.reduce(
@@ -61,4 +63,5 @@ export {
   orchardHillsLocationData,
   quailHillLocationData,
   cypressVillageLocationData,
+  orangeCountyLocationData,
 };

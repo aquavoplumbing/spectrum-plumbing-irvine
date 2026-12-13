@@ -6,9 +6,9 @@ export const tanklessWaterHeatersData: ServicePageData = {
   primaryKeyword: "Tankless Water Heater Installation in Irvine, CA",
   badge: "Continuous Hot Water & Title 24 High Efficiency",
   seo: {
-    title: "Tankless Water Heater Installation Irvine CA | On-Demand",
+    title: "Tankless Water Heater Irvine CA | Repair",
     description:
-      "Licensed tankless water heater installation in Irvine, CA. Gas & electric on-demand systems, descaling flushes & Title 24 code compliance. Call (949) 539-8503.",
+      "Tankless water heater installation, repair & descaling in Irvine & Orange County. Navien, Rinnai & Noritz Title 24 service. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/tankless-water-heaters-irvine-ca/",
     ogImage: "/images/tankless-water-heater.jpg",
     keywords: [
@@ -33,6 +33,8 @@ export const tanklessWaterHeatersData: ServicePageData = {
       "tankless water heater replacement",
       "converting tank to tankless water heater",
       "tankless water heater descaling irvine",
+      "tankless water heater repair irvine",
+      "tankless water heater repair",
       "on demand hot water heater installation",
       "navien tankless water heater installation irvine",
       "rinnai tankless water heater installation irvine",

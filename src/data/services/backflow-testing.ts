@@ -6,9 +6,9 @@ export const backflowTestingData: ServicePageData = {
   primaryKeyword: "Backflow Testing Irvine CA",
   badge: "Certified Backflow Specialists",
   seo: {
-    title: "Backflow Testing Irvine CA | Certified Prevention & Repair",
+    title: "Backflow Testing Irvine CA | RPZ Prevention",
     description:
-      "Certified backflow testing, repair & prevention in Irvine CA. Fast IRWD compliance, annual certification & RPZ testing. Call (949) 539-8503 for direct dispatch.",
+      "Certified backflow testing, prevention & RPZ repair in Irvine & Orange County. Fast IRWD compliance & annual certification. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/backflow-testing-irvine-ca/",
     ogImage: "/images/backflow-preventer-valve.jpg",
     keywords: [

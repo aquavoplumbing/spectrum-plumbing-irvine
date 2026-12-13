@@ -6,9 +6,9 @@ export const faucetAndSinkRepairData: ServicePageData = {
   primaryKeyword: "Faucet and Sink Repair Irvine, CA",
   badge: "Fixture & Cartridge Specialists",
   seo: {
-    title: "Faucet & Sink Repair Irvine CA | Kitchen, Bath & Shower",
+    title: "Faucet Repair & Install Irvine CA | Kitchen",
     description:
-      "Faucet and sink repair in Irvine CA. Fast fixes for dripping faucets, leaky cartridges, shower valves & under-sink pipes. Call (949) 539-8503 today.",
+      "Fast faucet repair & installation in Irvine & Orange County. Fix dripping kitchen/bathroom faucets, cartridges & under-sink leaks. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/faucet-and-sink-repair-irvine-ca/",
     ogImage: "/images/kitchen-sink-repair.jpg",
     keywords: [

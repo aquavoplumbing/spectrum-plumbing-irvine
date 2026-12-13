@@ -12,9 +12,9 @@ export const turtleRockLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbers in Turtle Rock, Irvine, CA",
+    title: "Turtle Rock Plumbers Irvine, CA | Slab Leaks",
     description:
-      "Looking for trusted plumbing services in Turtle Rock, Irvine? Hillside leak detection, slab leak diagnosis, water pressure regulation, and emergency repairs. Call (949) 539-8503.",
+      "Trusted plumber in Turtle Rock, Irvine. Hillside leak detection, slab leak repair, PRV pressure regulation & emergency service. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/turtle-rock/`,
     primaryKeyword: "plumber Turtle Rock Irvine",
     secondaryKeywords: [

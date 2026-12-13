@@ -6,9 +6,9 @@ export const wholeHomeCopperRepipingData: ServicePageData = {
   primaryKeyword: "Whole House Repiping Services in Irvine, CA",
   badge: "Type L USA Copper & Overhead Attic Reroute",
   seo: {
-    title: "Whole House Repiping Irvine CA | Copper & PEX Services",
+    title: "Whole-House Repiping Irvine CA | Copper/PEX",
     description:
-      "Whole house repiping services in Irvine, CA. USA Type L copper & PEX repiping specialists bypass slab leaks with drywall restoration. Call (949) 539-8503.",
+      "Whole-house copper & PEX repiping in Irvine & Orange County. Eliminate pinhole slab leaks & low pressure with full restoration. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/whole-home-copper-repiping-irvine-ca/",
     ogImage: "/images/whole-home-copper-repipe.jpg",
     keywords: [

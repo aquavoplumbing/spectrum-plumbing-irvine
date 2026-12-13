@@ -12,9 +12,9 @@ export const greatParkLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Great Park Plumbers Irvine, CA",
+    title: "Great Park Plumbers Irvine, CA | 24/7",
     description:
-      "Expert plumbing in Great Park Neighborhoods, Irvine. Tankless water heater service, whole-home water filtration, smart leak detection, and drain cleaning. Call (949) 539-8503.",
+      "Trusted plumber in Great Park Neighborhoods, Irvine. Smart leak detection, tankless water heaters, water filtration & drain cleaning. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/great-park/`,
     primaryKeyword: "plumber Great Park Irvine",
     secondaryKeywords: [

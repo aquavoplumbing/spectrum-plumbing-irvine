@@ -4,11 +4,11 @@ export const leakDetectionData: ServicePageData = {
   slug: "leak-detection-irvine-ca",
   name: "Water Leak Detection",
   primaryKeyword: "Water Leak Detection in Irvine, CA",
-  badge: "Non-Invasive Acoustic & Thermal Locating",
+  badge: "Non-Invasive Infrared & Acoustic Leak Detection",
   seo: {
-    title: "Water Leak Detection Irvine CA | Non-Invasive Pipe Locating",
+    title: "Infrared & Water Leak Detection Irvine CA",
     description:
-      "Expert non-invasive water leak detection in Irvine, CA. Acoustic ground sonar & thermal infrared to locate hidden slab & wall leaks. Call (949) 539-8503 today.",
+      "Non-invasive infrared & acoustic water leak detection in Irvine & Orange County. Pinpoint hidden slab, wall & yard leaks. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/leak-detection-irvine-ca/",
     ogImage: "/images/leak-detection-acoustic.jpg",
     keywords: [
@@ -40,6 +40,13 @@ export const leakDetectionData: ServicePageData = {
       "hidden leak detection",
       "acoustic leak detection services",
       "thermal imaging water leak irvine",
+      "infrared leak detection near me",
+      "infrared water leak detection near me",
+      "infrared leak detection company near me",
+      "infrared leak detection service near me",
+      "plumbers that do leak detection",
+      "plumbing leak detection service near me",
+      "professional water leak detection services",
     ],
   },
   hero: {
@@ -67,10 +74,10 @@ export const leakDetectionData: ServicePageData = {
     },
     {
       icon: "Search",
-      title: "Thermal Infrared Cameras",
-      metric: "FLIR Diagnostics",
+      title: "Infrared Leak Detection",
+      metric: "FLIR Thermal Cameras",
       description:
-        "Visualizing minute temperature differentials (as low as 0.05°C) to map escaping hot water blooms through hardwood, tile, and concrete slab subfloors.",
+        "Infrared leak detection visualizes minute temperature differentials (as low as 0.05°C) to map escaping hot water blooms through hardwood, tile, and concrete slab subfloors.",
     },
     {
       icon: "Gauge",

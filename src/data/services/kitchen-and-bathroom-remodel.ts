@@ -6,9 +6,9 @@ export const kitchenAndBathroomRemodelData: ServicePageData = {
   primaryKeyword: "Kitchen & Bathroom Remodel Plumbing Irvine CA",
   badge: "Custom Rough-In & Luxury Fixtures",
   seo: {
-    title: "Kitchen & Bathroom Remodel Plumbing Irvine CA | Rough-In",
+    title: "Kitchen & Bath Remodel Plumbing Irvine CA",
     description:
-      "Kitchen & bathroom remodel plumbing in Irvine CA. Expert rough-in, drain relocation, shower valves & island piping. Call (949) 539-8503 for direct dispatch.",
+      "Kitchen & bathroom plumbing remodeling in Irvine & Orange County. Rough-in relocation, shower valves & permit-ready installs. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/kitchen-and-bathroom-remodel-irvine-ca/",
     ogImage: "/images/kitchen-bathroom-remodel-plumbing.jpg",
     keywords: [

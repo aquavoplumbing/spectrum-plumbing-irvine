@@ -6,9 +6,9 @@ export const cloggedDrainRepairData: ServicePageData = {
   primaryKeyword: "Clogged Drain Repair in Irvine, CA",
   badge: "Fast Mechanical Snaking & Unclogging",
   seo: {
-    title: "Clogged Drain Repair Irvine CA | Sink, Tub & Toilet Clear",
+    title: "Clogged Drain Repair Irvine CA | Fast Clear",
     description:
-      "Expert clogged drain repair in Irvine, CA. Fast clearing for backed-up sinks, slow showers, overflowing toilets, and branch line clogs. Call (949) 539-8503.",
+      "Fast clogged drain repair in Irvine & Orange County. Clear backed-up sinks, slow showers, toilets & branch line clogs today. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/clogged-drain-repair-irvine-ca/",
     ogImage: "/images/clogged-drain-repair-service.jpg",
     keywords: [
@@ -19,6 +19,10 @@ export const cloggedDrainRepairData: ServicePageData = {
       "Emergency clogged drain service Orange County",
       "Motorized snake drain repair Irvine",
       "Bathroom bathtub drain clearing Irvine",
+      "clogged drain service",
+      "drain clearing companies",
+      "best drain cleaning companies for slow drains",
+      "drain unblocking irvine",
     ],
   },
   hero: {

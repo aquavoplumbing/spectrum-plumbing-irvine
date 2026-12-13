@@ -22,6 +22,23 @@ import { tanklessColdWaterSandwichPost } from "./tankless-cold-water-sandwich-ef
 import { toiletGhostFlushingPost } from "./toilet-keeps-running-ghost-flushing-fix";
 import { lowWaterPressureSingleFaucetPost } from "./low-water-pressure-single-faucet-shower";
 import { outdoorGasLineBbqPost } from "./outdoor-gas-line-installation-bbq-fire-pit-irvine";
+import { infraredThermalLeakDetectionPost } from "./infrared-thermal-leak-detection-guide";
+import { slabLeakRepairCostOrangeCountyPost } from "./slab-leak-repair-cost-orange-county";
+import { smartWaterShutoffValvesPhynPost } from "./smart-water-shutoff-valves-phyn-irvine";
+import { waterHeaterReplacementCostPost } from "./water-heater-replacement-cost-orange-county";
+import { waterSoftenerInstallationCostPost } from "./water-softener-installation-cost-irvine";
+import { sewerLineRepairReplacementCostPost } from "./sewer-line-repair-replacement-cost-irvine";
+import { hydroJettingCostGuidePost } from "./hydro-jetting-cost-guide-irvine";
+import { heatPumpVsTanklessPost } from "./heat-pump-water-heater-vs-tankless-irvine";
+import { toiletInstallationCostPost } from "./toilet-installation-replacement-cost-irvine";
+import { garbageDisposalInstallationCostPost } from "./garbage-disposal-installation-cost-irvine";
+import { frenchDrainInstallationCostPost } from "./french-drain-installation-cost-irvine";
+import { burstPipeRepairCostPost } from "./burst-pipe-repair-cost-emergency-guide";
+import { plumbingInspectionCostPost } from "./plumbing-sewer-camera-inspection-cost-irvine";
+import { showerValveCostPost } from "./shower-valve-repair-replacement-cost-irvine";
+import { gasLineInstallationCostPost } from "./gas-line-installation-cost-orange-county";
+import { faucetInstallationCostPost } from "./faucet-sink-installation-cost-irvine";
+import { sumpPumpCostPost } from "./sump-pump-installation-repair-cost-irvine";
 import { BUSINESS_INFO } from "@/config/business";
 
 // Additional high-intent educational articles for the blog index and related cards
@@ -33,6 +50,10 @@ export const whyDrainsKeepCloggingPost: BlogPost = {
   category: "Drainage Systems",
   primaryKeyword: "why drain keeps clogging",
   secondaryKeywords: [
+    "common drain blockages",
+    "why does my drain keep clogging",
+    "clogging of drains",
+    "clogging of drainage",
     "recurring clogged sink irvine",
     "drain cleaning vs hydro jetting",
     "main sewer line clog signs",
@@ -92,12 +113,20 @@ export const whyDrainsKeepCloggingPost: BlogPost = {
       accessDate: "October 2026",
     },
   ],
-  seo: {
-    title: "Why Drains Keep Clogging & Fixes",
+    seo: {
+    title: "Why Drains Keep Clogging & Common Drain Blockages",
     description:
-      "Learn why drains clog repeatedly in Irvine homes. Explore branch line vs main sewer blockages, root intrusion, chemical cleaner hazards, and hydro jetting.",
+      "Learn about common drain blockages and why drains keep clogging repeatedly in Irvine & Orange County homes. Explore branch vs. main sewer clogs and hydro jetting.",
     canonical: `${BUSINESS_INFO.domain}/blog/why-drains-keep-clogging/`,
     ogImage: "/images/drain-cleaning-equipment.jpg",
+    keywords: [
+      "common drain blockages",
+      "why does my drain keep clogging",
+      "why drains keep clogging",
+      "clogging of drainage",
+      "clogging of drains",
+      "drain clogging",
+    ],
   },
   published: true,
   sections: [
@@ -399,6 +428,23 @@ export const ALL_BLOG_POSTS: BlogPost[] = [
   toiletGhostFlushingPost,
   lowWaterPressureSingleFaucetPost,
   outdoorGasLineBbqPost,
+  infraredThermalLeakDetectionPost,
+  slabLeakRepairCostOrangeCountyPost,
+  smartWaterShutoffValvesPhynPost,
+  waterHeaterReplacementCostPost,
+  waterSoftenerInstallationCostPost,
+  sewerLineRepairReplacementCostPost,
+  hydroJettingCostGuidePost,
+  heatPumpVsTanklessPost,
+  toiletInstallationCostPost,
+  garbageDisposalInstallationCostPost,
+  frenchDrainInstallationCostPost,
+  burstPipeRepairCostPost,
+  plumbingInspectionCostPost,
+  showerValveCostPost,
+  gasLineInstallationCostPost,
+  faucetInstallationCostPost,
+  sumpPumpCostPost,
 ];
 
 export const BLOG_POSTS_BY_SLUG: Record<string, BlogPost> = ALL_BLOG_POSTS.reduce(
@@ -456,4 +502,21 @@ export {
   toiletGhostFlushingPost,
   lowWaterPressureSingleFaucetPost,
   outdoorGasLineBbqPost,
+  infraredThermalLeakDetectionPost,
+  slabLeakRepairCostOrangeCountyPost,
+  smartWaterShutoffValvesPhynPost,
+  waterHeaterReplacementCostPost,
+  waterSoftenerInstallationCostPost,
+  sewerLineRepairReplacementCostPost,
+  hydroJettingCostGuidePost,
+  heatPumpVsTanklessPost,
+  toiletInstallationCostPost,
+  garbageDisposalInstallationCostPost,
+  frenchDrainInstallationCostPost,
+  burstPipeRepairCostPost,
+  plumbingInspectionCostPost,
+  showerValveCostPost,
+  gasLineInstallationCostPost,
+  faucetInstallationCostPost,
+  sumpPumpCostPost,
 };

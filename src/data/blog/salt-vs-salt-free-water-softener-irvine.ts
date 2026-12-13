@@ -93,6 +93,7 @@ export const saltVsSaltFreeSoftenerPost: BlogPost = {
         "Homeowners across Irvine—from Woodbury and Great Park to Quail Hill and Orchard Hills—frequently notice thick white crust on showerheads, chalky residue on granite countertops, and etched glassware out of the dishwasher within weeks of moving in.",
         "According to the official IRWD Annual Water Quality Report, drinking water in Irvine averages between 260 and 380 parts per million (PPM) of total dissolved hardness, translating to roughly 15 to 22 grains per gallon (GPG). Anything over 10.5 GPG is classified by water scientists as 'extremely hard.'",
         "When this mineral-laden water is heated inside high-efficiency tankless water heaters or boilers, calcium carbonate precipitates out as hard calcite rock scale, insulating heating elements and reducing energy efficiency by up to 30%.",
+        "Hard-water scale is a widespread challenge across the Southwest—plumbing specialists like [Phoenix Valley Plumber](https://phoenixvalleyplumber.com/) note similar mineral buildup in desert municipal supplies, making proactive scale treatment essential for protecting tankless heat exchangers and fixtures.",
       ],
     },
     {

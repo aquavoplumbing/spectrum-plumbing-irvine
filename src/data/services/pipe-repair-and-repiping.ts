@@ -6,9 +6,9 @@ export const pipeRepairAndRepipingData: ServicePageData = {
   primaryKeyword: "Pipe Repair and Repiping in Irvine, CA",
   badge: "Emergency Burst & Leaking Pipe Repair",
   seo: {
-    title: "Pipe Repair & Repiping Irvine CA | Burst & Leaking Pipes",
+    title: "Pipe & Burst Pipe Repair Irvine CA | Repipe",
     description:
-      "Burst pipe, leaking water line, or low pressure in Irvine CA? Fast pipe repair, copper leak fixes & PEX repiping. Call (949) 539-8503 for phone triage.",
+      "Fast pipe & burst pipe repair in Irvine & Orange County. Fix leaking copper, PEX & main lines with upfront pricing. Call (949) 539-8503 today.",
     canonical: "https://spectrumplumbingirvine.com/services/pipe-repair-and-repiping-irvine-ca/",
     ogImage: "/images/pipe-repiping-copper.jpg",
     keywords: [

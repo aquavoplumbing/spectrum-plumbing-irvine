@@ -12,9 +12,9 @@ export const woodbridgeLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbers in Woodbridge, Irvine, CA",
+    title: "Woodbridge Plumbers Irvine, CA | Slab Leaks",
     description:
-      "Looking for plumbing help in Woodbridge, Irvine? Explore drain cleaning, leak detection, water heater repair, and slab leak diagnosis. Call (949) 539-8503.",
+      "Local plumber in Woodbridge, Irvine. Slab leak repair, drain cleaning, copper repiping & water heater service. 24/7 dispatch: (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/woodbridge/`,
     primaryKeyword: "plumber Woodbridge Irvine",
     secondaryKeywords: [

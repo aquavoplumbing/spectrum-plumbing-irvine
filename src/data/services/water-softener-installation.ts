@@ -6,9 +6,9 @@ export const waterSoftenerInstallationData: ServicePageData = {
   primaryKeyword: "Water Softener Installation in Irvine, CA",
   badge: "IRWD Hard Water Solutions & Whole-Home Conditioning",
   seo: {
-    title: "Water Softener Installation Irvine CA | Whole-Home Systems",
+    title: "Water Softener Install & Repair Irvine CA",
     description:
-      "Professional water softener installation in Irvine, CA. Whole-home ion exchange, salt-free conditioners & loop hookups. Fair pricing. Call (949) 539-8503.",
+      "Water softener installation, maintenance & repair in Irvine & Orange County. Ion exchange & salt-free systems for hard water. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/water-softener-installation-irvine-ca/",
     ogImage: "/images/water-softener-system.jpg",
     keywords: [

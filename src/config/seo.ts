@@ -4,11 +4,11 @@ import { BUSINESS_INFO, BUSINESS_PHONE } from "./business";
 export const DEFAULT_SEO: Metadata = {
   metadataBase: new URL(BUSINESS_INFO.domain),
   title: {
-    default: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
+    default: "Plumber Irvine CA | 24/7 Plumbing, Drain & Leak Repair",
     template: "%s | Spectrum Plumbing",
   },
   description:
-    "Need a licensed plumber in Irvine, CA? Connect 24/7 for residential & commercial plumbing services, repairs & upfront estimates. Call (949) 539-8503.",
+    "Need a licensed plumber in Irvine & Orange County? 24/7 plumbing services, drain cleaning, slab leak & water heater repair. Call (949) 539-8503.",
   alternates: {
     canonical: BUSINESS_INFO.canonicalUrl,
   },
@@ -59,9 +59,9 @@ export const DEFAULT_SEO: Metadata = {
     locale: "en_US",
     url: BUSINESS_INFO.canonicalUrl,
     siteName: BUSINESS_INFO.name,
-    title: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
+    title: "Plumber Irvine CA | 24/7 Plumbing, Drain & Leak Repair",
     description:
-      "Connect 24/7 with licensed local plumbers in Irvine, CA for residential and commercial plumbing repairs, installations, inspections, and urgent dispatch. Call (949) 539-8503.",
+      "Need a licensed plumber in Irvine & Orange County? 24/7 plumbing services, drain cleaning, slab leak & water heater repair. Call (949) 539-8503.",
     images: [
       {
         url: "/og-image.jpg",
@@ -73,9 +73,9 @@ export const DEFAULT_SEO: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Plumber in Irvine, CA | 24/7 Plumbing Services & Repair",
+    title: "Plumber Irvine CA | 24/7 Plumbing, Drain & Leak Repair",
     description:
-      "Need a licensed plumber in Irvine, CA? 24/7 local plumbing dispatch for residential & commercial repairs, installations & inspections. Call (949) 539-8503.",
+      "Need a licensed plumber in Irvine & Orange County? 24/7 plumbing services, drain cleaning, slab leak & water heater repair. Call (949) 539-8503.",
     images: ["/og-image.jpg"],
   },
   robots: {

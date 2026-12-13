@@ -14,7 +14,7 @@ export const cypressVillageLocationData: LocationPageData = {
   seo: {
     title: "Cypress Village Plumbers Irvine, CA",
     description:
-      "Expert plumbing in Cypress Village, Irvine. Tankless water heater flushing, garbage disposal repair, townhome plumbing, and drain cleaning. Call (949) 539-8503.",
+      "24/7 plumber in Cypress Village, Irvine. Tankless water heater descaling, garbage disposals, drain cleaning & water filtration. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/cypress-village/`,
     primaryKeyword: "plumber Cypress Village Irvine",
     secondaryKeywords: [

@@ -6,9 +6,9 @@ export const trenchlessSewerRepairData: ServicePageData = {
   primaryKeyword: "Trenchless Sewer Repair in Irvine, CA",
   badge: "No-Dig CIPP Lining & Pipe Bursting Specialists",
   seo: {
-    title: "Trenchless Sewer Repair Irvine CA | No-Dig Line Replacement",
+    title: "Trenchless Sewer Repair Irvine CA | CIPP",
     description:
-      "Trenchless sewer repair in Irvine, CA. Restore damaged pipes with CIPP epoxy lining & pipe bursting without destroying driveways or lawns. Call (949) 539-8503.",
+      "No-dig trenchless sewer repair & replacement in Irvine & Orange County. CIPP epoxy lining & pipe bursting save driveways. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/trenchless-sewer-repair-irvine-ca/",
     ogImage: "/images/trenchless-sewer-repair-rig.jpg",
     keywords: [

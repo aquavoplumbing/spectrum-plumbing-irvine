@@ -6,9 +6,9 @@ export const emergencyPlumbingData: ServicePageData = {
   primaryKeyword: "Emergency Plumber in Irvine, CA",
   badge: "24/7 Rapid Emergency Response",
   seo: {
-    title: "24/7 Emergency Plumber Irvine CA | Urgent Plumbing Dispatch",
+    title: "24/7 Emergency Plumber Irvine CA | Fast Help",
     description:
-      "Need an emergency plumber in Irvine, CA? 24/7 phone triage for burst pipes, slab leaks, sewer backups & shutoffs. Call (949) 539-8503 for fast dispatch.",
+      "Need a 24/7 emergency plumber in Irvine & Orange County? Immediate triage for burst pipes, slab leaks & sewer backups. Call (949) 539-8503 now.",
     canonical: "https://spectrumplumbingirvine.com/services/emergency-plumbing-irvine-ca/",
     ogImage: "/images/copper-pipe-repair.jpg",
     keywords: [
@@ -27,6 +27,10 @@ export const emergencyPlumbingData: ServicePageData = {
       "24 hour emergency plumbing service",
       "24 hour emergency plumber near me",
       "24 hour emergency plumber",
+      "24 hour plumber irvine",
+      "24 hour plumber near me",
+      "24 hour plumbing",
+      "after hours plumber",
       "emergency plumbing repairs",
       "24 hour emergency plumbing",
       "24 hr emergency plumber",

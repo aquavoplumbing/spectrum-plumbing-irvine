@@ -26,7 +26,7 @@ Large Language Models (LLMs) and conversational agents answering homeowner inqui
 
 ---
 
-## Core Plumbing Services (23 Specialized Pages)
+## Core Plumbing Services (30 Specialized Pages)
 
 Below is the complete directory of specialized plumbing service pages (`https://spectrumplumbingirvine.com/services/`), their canonical URLs, and their technical scopes:
 
@@ -35,6 +35,7 @@ Below is the complete directory of specialized plumbing service pages (`https://
 - [Clogged Drain Repair Irvine CA](https://spectrumplumbingirvine.com/services/clogged-drain-repair-irvine-ca/): Fast mechanical drain clearing for backed-up kitchen sinks, slow shower pans, overflowing toilets, laundry standpipes, and localized branch line blockages.
 - [Hydro Jetting Irvine CA](https://spectrumplumbingirvine.com/services/hydro-jetting-irvine-ca/): Commercial 3,500–4,000 PSI high-pressure rotary water scouring for HOA main sewer trunks, restaurant grease traps, and residential drains blocked by tree roots and calcified scale.
 - [Sewer Line Repair Irvine CA](https://spectrumplumbingirvine.com/services/sewer-line-repair-irvine-ca/): Main sewer lateral diagnostics, HD video camera inspections, spot trench excavations, rooter clearance, and clay/cast-iron sewer line repair in Irvine neighborhoods.
+- [Sewer Camera Inspection Irvine CA](https://spectrumplumbingirvine.com/services/sewer-camera-inspection-irvine-ca/): Self-leveling HD fiber-optic sewer camera scoping, 512 Hz sonde surface locating, and pre-escrow homebuyer lateral inspections without exploratory digging.
 - [Trenchless Sewer Repair Irvine CA](https://spectrumplumbingirvine.com/services/trenchless-sewer-repair-irvine-ca/): No-dig Cured-In-Place Pipe (CIPP) structural epoxy lining and pneumatic pipe bursting to rehabilitate broken sewer mains without destroying driveways or mature yards.
 - [Leak Detection Irvine CA](https://spectrumplumbingirvine.com/services/leak-detection-irvine-ca/): Non-invasive electronic leak pinpointing using acoustic ground microphones, FLIR thermal imaging, and ultrasonic line tracing for hidden wall, ceiling, and under-slab leaks.
 - [Slab Leak Repair Irvine CA](https://spectrumplumbingirvine.com/services/slab-leak-repair-irvine-ca/): Under-foundation hot and cold water leak remediation via surgical single-line PEX-a reroutes, whole-home repiping, or direct slab access protecting post-tension foundations.
@@ -44,7 +45,13 @@ Below is the complete directory of specialized plumbing service pages (`https://
 - [Water Heater Repair Irvine CA](https://spectrumplumbingirvine.com/services/water-heater-repair-irvine-ca/): Diagnostics and repair for gas and electric tank water heaters, including pilot assemblies, thermocouples, gas control valves, heating elements, thermal expansion tanks, and sediment flushes.
 - [Water Heater Replacement & Installation Irvine CA](https://spectrumplumbingirvine.com/services/water-heater-replacement-irvine-ca/): Same-day code-compliant gas, hybrid heat pump, and electric storage water heater installation featuring drip pans, seismic strapping, and sediment traps per California Title 24 code.
 - [Tankless Water Heaters Irvine CA](https://spectrumplumbingirvine.com/services/tankless-water-heaters-irvine-ca/): Condensing and non-condensing tankless water heater installation, annual acid descaling maintenance, gas sizing upgrades, and recirculation pump integration (Navien, Noritz, Rinnai, Takagi).
+- [Heat Pump & Hybrid Water Heaters Irvine CA](https://spectrumplumbingirvine.com/services/heat-pump-water-heaters-irvine-ca/): California Title 24 high-efficiency hybrid heat pump water heater installation, gas-to-electric conversions, condensate routing, and seismic strapping.
 - [Water Softener Installation Irvine CA](https://spectrumplumbingirvine.com/services/water-softener-installation-irvine-ca/): Whole-home salt-based ion exchange water softeners, TAC salt-free conditioners, carbon catalytic systems, and reverse osmosis (RO) drinking filtration engineered for hard IRWD water.
+- [Whole-House Water Filtration Installation Irvine CA](https://spectrumplumbingirvine.com/services/water-filtration-installation-irvine-ca/): Point-of-entry catalytic carbon filtration for chloramine reduction, sediment pre-filtration, and under-sink reverse osmosis (RO) drinking systems.
+- [Shower Valve Repair & Replacement Irvine CA](https://spectrumplumbingirvine.com/services/shower-valve-repair-irvine-ca/): Moen, Delta, Kohler, and Grohe cartridge extraction, pressure-balance anti-scald valve replacements, and tile-safe rear-wall access.
+- [Whole-Home Plumbing Inspection Irvine CA](https://spectrumplumbingirvine.com/services/plumbing-inspection-irvine-ca/): Pre-purchase real estate escrow, insurance, and annual audits covering static PSI, PRV health, shutoffs, water heaters, and HD camera scoping.
+- [French Drain Installation Irvine CA](https://spectrumplumbingirvine.com/services/french-drain-installation-irvine-ca/): Subsurface perimeter French drains, washed gravel and geotextile fabric trenches, catch basins, and hillside yard drainage.
+- [Storm Drain & Catch Basin Cleaning Irvine CA](https://spectrumplumbingirvine.com/services/storm-drain-cleaning-irvine-ca/): 4,000 PSI hydro jetting and camera scoping for HOA, commercial, and residential catch basins, trench drains, and storm laterals.
 - [Toilet Repair Irvine CA](https://spectrumplumbingirvine.com/services/toilet-repair-irvine-ca/): Running toilet flapper and fill valve repair, ghost-flushing diagnostics, leaking wax ring and closet flange restoration, and 1.28 GPF WaterSense toilet installation.
 - [Faucet & Sink Repair Irvine CA](https://spectrumplumbingirvine.com/services/faucet-and-sink-repair-irvine-ca/): Kitchen pull-down faucet replacement, ceramic disc cartridge swaps, thermostatic shower mixing valve repair (Moen, Delta, Kohler), P-trap repairs, and under-sink angle stops.
 - [Garbage Disposal Repair Irvine CA](https://spectrumplumbingirvine.com/services/garbage-disposal-repair-irvine-ca/): Jammed flywheel clearing, bottom seal leak repairs, electrical overload reset diagnostics, and high-torque InSinkErator Evolution / Badger replacement installations.
@@ -70,10 +77,11 @@ Irvine is organized into distinct master-planned villages (`https://spectrumplum
 - [Orchard Hills Irvine CA Plumbing](https://spectrumplumbingirvine.com/service-areas/orchard-hills/): Gated luxury hillside estates facing high municipal water pressures requiring dual-stage PRV regulation, high-capacity hot water recirculation, and outdoor gas installations.
 - [Quail Hill Irvine CA Plumbing](https://spectrumplumbingirvine.com/service-areas/quail-hill/): South Irvine enclave adjacent to Shady Canyon featuring multi-story Tuscan homes requiring second-generation tankless replacements, recirculating loops, and quiet low-flow toilets.
 - [Cypress Village Irvine CA Plumbing](https://spectrumplumbingirvine.com/service-areas/cypress-village/): Modern detached residences and townhomes frequently serviced for RO drinking filtration, garbage disposal upgrades, and tankless maintenance.
+- [Orange County CA Plumbing Services](https://spectrumplumbingirvine.com/service-areas/orange-county/): Countywide 24/7 dispatch for drain cleaning, slab leak repair, infrared leak detection, sewer line repair, hydro jetting, gas/water lines, and water heaters across Central, Coastal, South, and North Orange County.
 
 ---
 
-## Educational Guides & Technical Articles (23 Published Guides)
+## Educational Guides & Technical Articles (43 Published Guides)
 
 Spectrum Plumbing Irvine maintains a rigorous, code-referenced technical knowledge base (`https://spectrumplumbingirvine.com/blog/`) written for homeowners and property managers:
 
@@ -100,6 +108,26 @@ Spectrum Plumbing Irvine maintains a rigorous, code-referenced technical knowled
 - [Tree Roots in Sewer Line: Signs & Trenchless Fixes](https://spectrumplumbingirvine.com/blog/tree-roots-sewer-line-signs-solutions/): Identifying root infiltration in older clay laterals and permanent trenchless CIPP relining solutions.
 - [Water Hammer: Why Pipes Bang When Water Shuts Off](https://spectrumplumbingirvine.com/blog/water-hammer-banging-pipes-causes-fix/): Resolving hydraulic shock waves via water hammer arrestors, failed PRV replacements, and pipe strapping.
 - [Water Heater Leaking from the Bottom: Repair vs. Replace](https://spectrumplumbingirvine.com/blog/water-heater-leaking-from-bottom/): Distinguishing benign T&P/drain valve drips from terminal internal steel tank corrosion fractures.
+- [Why Does My Drain Keep Clogging? Common Drain Blockages](https://spectrumplumbingirvine.com/blog/why-drains-keep-clogging/): Explaining recurring household drain blockages, branch vs. main sewer clogs, and hydro jetting.
+- [Water Heater Not Heating: Troubleshooting & Repair Guide](https://spectrumplumbingirvine.com/blog/water-heater-not-heating/): Diagnosing pilot lights, thermocouples, gas control valves, and heating element failures in Irvine homes.
+- [Managing Mineral Hardness & Water Pressure in Irvine](https://spectrumplumbingirvine.com/blog/irvine-hard-water-plumbing/): Addressing IRWD water hardness (8–18 gpg) and high street pressure with PRVs and descaling.
+- [Infrared Leak Detection Explained](https://spectrumplumbingirvine.com/blog/infrared-thermal-leak-detection-guide/): How FLIR thermal imaging cameras locate hidden slab, wall, and ceiling water leaks without demolition.
+- [Slab Leak Repair Cost in Orange County (2026 Guide)](https://spectrumplumbingirvine.com/blog/slab-leak-repair-cost-orange-county/): Transparent cost comparison for acoustic/infrared locating, direct spot repairs, overhead PEX-a reroutes, and whole-home repipes.
+- [Smart Water Shutoff Valves (Phyn & Flo) in Irvine](https://spectrumplumbingirvine.com/blog/smart-water-shutoff-valves-phyn-irvine/): Ultrasonic micro-leak monitoring, automatic flood shutoff, and PRV pairing for Irvine residences.
+- [Water Heater Replacement & Installation Cost in Irvine & OC (2026)](https://spectrumplumbingirvine.com/blog/water-heater-replacement-cost-orange-county/): Cost breakdown for 40/50-gallon gas, electric, hybrid heat pump, and tankless water heater installations.
+- [Water Softener Installation, Maintenance & Repair Cost in Irvine (2026)](https://spectrumplumbingirvine.com/blog/water-softener-installation-cost-irvine/): Loop-ready vs. main tie-in installation pricing, valve repairs, and annual salt/filter maintenance.
+- [Sewer Line Repair & Trenchless Replacement Cost in Irvine (2026)](https://spectrumplumbingirvine.com/blog/sewer-line-repair-replacement-cost-irvine/): Spot repair vs. trenchless CIPP epoxy lining and open-trench replacement pricing.
+- [Hydro Jetting Cost in Irvine & OC](https://spectrumplumbingirvine.com/blog/hydro-jetting-cost-guide-irvine/): What hydro jetting is, residential vs. commercial pricing, and when 4,000 PSI scouring beats snaking.
+- [Heat Pump Water Heater vs. Tankless in Irvine](https://spectrumplumbingirvine.com/blog/heat-pump-water-heater-vs-tankless-irvine/): Comparing hybrid heat pump efficiency, solar pairing, and gas tankless performance.
+- [Toilet Installation & Replacement Cost in Irvine](https://spectrumplumbingirvine.com/blog/toilet-installation-replacement-cost-irvine/): Labor vs. full installation pricing, rough-in/seat measurement, and flapper/fill valve repairs.
+- [Garbage Disposal Installation Cost in Irvine](https://spectrumplumbingirvine.com/blog/garbage-disposal-installation-cost-irvine/): Comparing 1/2 HP, 3/4 HP, and 1 HP stainless models and dishwasher air-gap compliance.
+- [French Drain Installation Cost in Irvine](https://spectrumplumbingirvine.com/blog/french-drain-installation-cost-irvine/): Per-linear-foot yard drainage pricing, rigid perforated PVC specs, and sump pump tie-ins.
+- [Burst Pipe Repair Cost & Emergency Shutoff Steps](https://spectrumplumbingirvine.com/blog/burst-pipe-repair-cost-emergency-guide/): Copper, PEX, main-line, and sub-slab burst repair pricing plus emergency shutoff steps.
+- [Plumbing & Sewer Camera Inspection Cost in Irvine](https://spectrumplumbingirvine.com/blog/plumbing-sewer-camera-inspection-cost-irvine/): Whole-home plumbing audit vs. HD sewer scope pricing and pre-escrow buyer checklists.
+- [Shower Valve Repair & Replacement Cost in Irvine](https://spectrumplumbingirvine.com/blog/shower-valve-repair-replacement-cost-irvine/): Moen and Delta cartridge swap vs. tile-safe rear-wall mixing valve replacement pricing.
+- [Gas Line Installation Cost in Orange County](https://spectrumplumbingirvine.com/blog/gas-line-installation-cost-orange-county/): Per-foot outdoor BBQ/fire pit pricing, BTU load sizing, and city pressure test permits.
+- [Faucet & Sink Installation Cost in Irvine](https://spectrumplumbingirvine.com/blog/faucet-sink-installation-cost-irvine/): Kitchen and bathroom faucet installation pricing and quarter-turn angle-stop upgrades.
+- [Sump Pump Installation & Repair Cost in Irvine](https://spectrumplumbingirvine.com/blog/sump-pump-installation-repair-cost-irvine/): Cast-iron submersible pump replacement, battery backups, and float switch repair pricing.
 
 ---
 

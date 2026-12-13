@@ -22,6 +22,13 @@ import { trenchlessSewerRepairData } from "./trenchless-sewer-repair";
 import { waterHeaterReplacementData } from "./water-heater-replacement";
 import { wholeHomeCopperRepipingData } from "./whole-home-copper-repiping";
 import { cloggedDrainRepairData } from "./clogged-drain-repair";
+import { sewerCameraInspectionData } from "./sewer-camera-inspection";
+import { heatPumpWaterHeatersData } from "./heat-pump-water-heaters";
+import { waterFiltrationInstallationData } from "./water-filtration-installation";
+import { showerValveRepairData } from "./shower-valve-repair";
+import { plumbingInspectionData } from "./plumbing-inspection";
+import { frenchDrainInstallationData } from "./french-drain-installation";
+import { stormDrainCleaningData } from "./storm-drain-cleaning";
 
 export const ALL_SERVICES_DATA: ServicePageData[] = [
   emergencyPlumbingData,
@@ -30,9 +37,11 @@ export const ALL_SERVICES_DATA: ServicePageData[] = [
   waterHeaterRepairData,
   waterHeaterReplacementData,
   tanklessWaterHeatersData,
+  heatPumpWaterHeatersData,
   leakDetectionData,
   slabLeakRepairData,
   sewerLineRepairData,
+  sewerCameraInspectionData,
   trenchlessSewerRepairData,
   hydroJettingData,
   toiletRepairData,
@@ -45,6 +54,11 @@ export const ALL_SERVICES_DATA: ServicePageData[] = [
   gasLineServicesData,
   commercialPlumbingData,
   waterSoftenerInstallationData,
+  waterFiltrationInstallationData,
+  showerValveRepairData,
+  plumbingInspectionData,
+  frenchDrainInstallationData,
+  stormDrainCleaningData,
   backflowTestingData,
   sumpPumpRepairData,
 ];
@@ -92,11 +106,18 @@ export {
   gasLineServicesData,
   commercialPlumbingData,
   waterSoftenerInstallationData,
+  waterFiltrationInstallationData,
+  showerValveRepairData,
+  plumbingInspectionData,
+  frenchDrainInstallationData,
+  stormDrainCleaningData,
   backflowTestingData,
   sumpPumpRepairData,
   kitchenAndBathroomRemodelData,
   trenchlessSewerRepairData,
   waterHeaterReplacementData,
   wholeHomeCopperRepipingData,
+  sewerCameraInspectionData,
+  heatPumpWaterHeatersData,
   cloggedDrainRepairData,
 };

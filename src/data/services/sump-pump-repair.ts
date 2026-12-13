@@ -6,9 +6,9 @@ export const sumpPumpRepairData: ServicePageData = {
   primaryKeyword: "Sump Pump Repair & Installation in Irvine, CA",
   badge: "Subterranean Drainage Defense & Flood Mitigation",
   seo: {
-    title: "Sump Pump Repair & Installation Irvine CA | Emergency Service",
+    title: "Sump Pump Install & Repair Irvine CA | OC",
     description:
-      "Need sump pump repair or installation in Irvine, CA? Commercial-grade submersible pumps, smart battery backups & emergency service. Call (949) 539-8503 now.",
+      "Sump pump installation, repair & battery backup in Irvine & Orange County. Protect crawlspaces & yards from storm flooding. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/sump-pump-repair-irvine-ca/",
     ogImage: "/images/sump-pump-installation.jpg",
     keywords: [

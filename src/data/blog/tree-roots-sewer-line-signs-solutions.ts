@@ -76,7 +76,12 @@ export const treeRootsSewerLinePost: BlogPost = {
     canonical: `${BUSINESS_INFO.domain}/blog/tree-roots-sewer-line-signs-solutions/`,
     ogImage: "/images/tree-roots-sewer-line.jpg",
     keywords: [
+      "tree roots in sewer line",
+      "tree roots sewer line",
       "tree roots sewer line irvine",
+      "tree root removal sewer line",
+      "symptoms of tree roots in sewer line",
+      "sewer line roots",
       "trenchless pipe repair orange county",
       "hydro jetting root removal",
       "main sewer line clog backup",

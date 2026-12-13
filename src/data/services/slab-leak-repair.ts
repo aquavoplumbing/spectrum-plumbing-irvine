@@ -6,17 +6,22 @@ export const slabLeakRepairData: ServicePageData = {
   primaryKeyword: "Slab Leak Detection Irvine, CA",
   badge: "Non-Invasive Foundation Diagnostics & Repair",
   seo: {
-    title: "Slab Leak Repair Irvine CA | Under-Slab Reroute & Fix",
+    title: "Slab Leak Repair & Detection Irvine CA",
     description:
-      "Suspect a slab leak in Irvine, CA? Non-invasive acoustic & thermal under-slab leak locating, PEX reroutes & repair. Call (949) 539-8503 for dispatch.",
+      "Non-invasive slab leak detection & repair in Irvine & Orange County. Acoustic locating & floor-safe overhead PEX reroutes. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/slab-leak-repair-irvine-ca/",
     ogImage: "/images/slab-leak-inspection.jpg",
     keywords: [
+      "slab leak repair irvine",
+      "slab leak repair near me",
+      "slab leak detection irvine",
       "Slab Leak Detection Irvine CA",
       "Slab leak detection near me",
       "Slab leak detection and repair",
+      "slab leak camera inspection service",
       "Concrete slab leak detection Irvine",
       "Slab leak detection services Orange County",
+      "slab leak repair orange county",
       "Slab water leak detection",
       "Under slab plumbing leak Irvine",
       "Overhead PEX reroute Irvine CA",
@@ -80,7 +85,7 @@ export const slabLeakRepairData: ServicePageData = {
     image: "/images/slab-leak-inspection.jpg",
     imageAlt: "Certified plumber conducting electronic acoustic slab leak detection test on residential concrete floor",
     bulletPoints: [
-      "Sub-inch precision acoustic locating using electronic amplified ground microphones",
+      "Sub-inch precision acoustic locating and slab leak camera inspection services",
       "Infrared FLIR thermal imaging mapping under-slab hot water plumes without damaging floors",
       "Non-destructive overhead PEX reroute pathways engineered to bypass fragile concrete foundations",
       "Strict safety protocols protecting post-tension foundation cables common in Irvine master-planned homes",

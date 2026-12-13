@@ -6,9 +6,9 @@ export const garbageDisposalRepairData: ServicePageData = {
   primaryKeyword: "Garbage Disposal Repair Irvine CA",
   badge: "Jam, Leak & Motor Diagnostics",
   seo: {
-    title: "Garbage Disposal Repair Irvine CA | Jam, Leak & Replace",
+    title: "Garbage Disposal Repair & Install Irvine CA",
     description:
-      "Garbage disposal repair in Irvine CA. Expert jam clearance, leak repair, motor diagnostics & replacements. Call (949) 539-8503 for direct same-day dispatch.",
+      "Garbage disposal repair & installation in Irvine & Orange County. Fix jammed or leaking units or upgrade to InSinkErator. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/garbage-disposal-repair-irvine-ca/",
     ogImage: "/images/garbage-disposal-unit.jpg",
     keywords: [

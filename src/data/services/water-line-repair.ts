@@ -6,9 +6,9 @@ export const waterLineRepairData: ServicePageData = {
   primaryKeyword: "Water Line Repair Irvine CA",
   badge: "Main Water Service & PRV Specialists",
   seo: {
-    title: "Water Line Repair Irvine CA | Main Line & PRV Leak Fix",
+    title: "Water Line Repair Irvine CA | Main & PRV",
     description:
-      "Main water line repair in Irvine CA. Yard pipe leak detection, trenchless water main replacement & PRV service. Call (949) 539-8503 for direct master dispatch.",
+      "Main water line repair & PRV replacement in Irvine & Orange County. Trenchless pipe pulling & underground leak fixes. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/water-line-repair-irvine-ca/",
     ogImage: "/images/water-line-main-repair.jpg",
     keywords: [

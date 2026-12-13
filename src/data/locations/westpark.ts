@@ -12,9 +12,9 @@ export const westparkLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbers in Westpark, Irvine, CA",
+    title: "Westpark Plumbers Irvine, CA | 24/7 Service",
     description:
-      "Expert plumbing services in Westpark, Irvine. Pressure regulator replacement, slab leak detection, water heater service, and drain cleaning. Call (949) 539-8503.",
+      "24/7 emergency plumber in Westpark, Irvine. Drain cleaning, PRV replacement, slab leak detection & water heater repair. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/westpark/`,
     primaryKeyword: "plumber Westpark Irvine",
     secondaryKeywords: [

@@ -6,9 +6,9 @@ export const waterHeaterReplacementData: ServicePageData = {
   primaryKeyword: "Water Heater Installation & Replacement in Irvine, CA",
   badge: "Ultra-Low NOx & Title 24 Seismic Certified",
   seo: {
-    title: "Water Heater Installation Irvine CA | Licensed Replacement",
+    title: "Water Heater Replacement & Install Irvine",
     description:
-      "Licensed water heater installation & replacement in Irvine, CA. Gas, electric & tankless units to Title 24 code. Call (949) 539-8503 for upfront pricing.",
+      "Licensed water heater replacement & installation in Irvine & Orange County. Gas, electric & tankless units to Title 24 code. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/water-heater-replacement-irvine-ca/",
     ogImage: "/images/water-heater-replacement-unit.jpg",
     keywords: [

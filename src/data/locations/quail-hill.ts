@@ -12,9 +12,9 @@ export const quailHillLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbers in Quail Hill, Irvine, CA",
+    title: "Quail Hill Plumbers Irvine, CA | 24/7",
     description:
-      "Trusted plumbing services in Quail Hill, Irvine. Water pressure regulator replacement, water heater repair, slab leak detection, and drain cleaning. Call (949) 539-8503.",
+      "Reliable plumber in Quail Hill, Irvine. Pressure regulator replacement, slab leak detection, water heater repair & drain cleaning. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/quail-hill/`,
     primaryKeyword: "plumber Quail Hill Irvine",
     secondaryKeywords: [

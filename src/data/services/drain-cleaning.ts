@@ -3,12 +3,12 @@ import { ServicePageData } from "@/types/service";
 export const drainCleaningData: ServicePageData = {
   slug: "drain-cleaning-irvine-ca",
   name: "Drain Cleaning & Rooter Service",
-  primaryKeyword: "Rooter Service in Irvine, CA",
-  badge: "Motorized Rooter Cabling & Sewer Diagnostics",
+  primaryKeyword: "Drain Cleaning in Irvine, CA",
+  badge: "Drain Cleaning, Rooter & Sewer Diagnostics",
   seo: {
-    title: "Rooter Service Irvine CA | Drain Cleaning & Sewer Rooter",
+    title: "Drain Cleaning Irvine CA | Rooter & Unclog",
     description:
-      "Expert rooter service in Irvine, CA. Fast motorized drain & sewer rooter clearing, root removal & rooter camera inspection. Call (949) 539-8503.",
+      "Expert drain cleaning & rooter service in Irvine & Orange County. Fast motorized clearing for main drains, sinks & sewer clogs. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/drain-cleaning-irvine-ca/",
     ogImage: "/images/drain-cleaning-equipment.jpg",
     keywords: [
@@ -40,6 +40,13 @@ export const drainCleaningData: ServicePageData = {
       "orange county rooter",
       "rooter plumbing experts orange county ca",
       "drain cleaning Irvine CA",
+      "drain cleaning irvine",
+      "drain cleaning near me",
+      "drain cleaning services in irvine ca",
+      "drain services",
+      "drain cleaning orange county",
+      "drain cleaning orange county ca",
+      "sewer and drain services",
       "rooter service cost",
       "commercial rooter services",
     ],

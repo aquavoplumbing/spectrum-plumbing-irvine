@@ -100,6 +100,16 @@ export const SERVICE_AREAS_DATA: ServiceAreaItem[] = [
     notableFeature: "Multi-level drainage & water pressure management",
   },
   {
+    id: "orange-county",
+    name: "Orange County",
+    zipCodes: "92602–92865",
+    shortDescription:
+      "Countywide plumbing, drain cleaning, slab leak repair, infrared leak detection, and sewer line dispatch serving Central, Coastal, South, and North Orange County.",
+    commonHomeTypes: "Single-family tracts, hillside estates, condos & commercial properties",
+    anchor: "#area-orange-county",
+    notableFeature: "Countywide 24/7 dispatch & slab leak coverage",
+  },
+  {
     id: "cypress-village",
     name: "Cypress Village",
     zipCodes: "92618, 92620",

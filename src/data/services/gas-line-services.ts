@@ -6,9 +6,9 @@ export const gasLineServicesData: ServicePageData = {
   primaryKeyword: "Gas Line Repair in Irvine, CA",
   badge: "Certified Gas Piping & Seismic Safety",
   seo: {
-    title: "Gas Line Repair Irvine, CA | Gas Leak & Seismic Valve Pros",
+    title: "Gas Line Repair & Install Irvine CA | Leaks",
     description:
-      "Need gas line repair or leak detection in Irvine, CA? Licensed plumbers for natural gas pipes, appliance hookups & seismic valves. Call (949) 539-8503.",
+      "Licensed gas line repair, leak detection & installation in Irvine & Orange County. BBQ lines, pressure tests & seismic valves. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/gas-line-services-irvine-ca/",
     ogImage: "/images/gas-line-shutoff-valve.jpg",
     keywords: [

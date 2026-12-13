@@ -6,9 +6,9 @@ export const waterHeaterRepairData: ServicePageData = {
   primaryKeyword: "Water Heater Repair in Irvine, CA",
   badge: "Fast Gas, Electric & Tankless Diagnostics",
   seo: {
-    title: "Water Heater Repair Irvine CA | Fast Gas, Electric & Tankless",
+    title: "Water Heater Repair Irvine CA | Gas & Tank",
     description:
-      "Water heater repair in Irvine CA. Fast diagnostics for gas pilots, electric elements, leaking valves & sediment buildup. 24/7 calls! Dial (949) 539-8503 today.",
+      "Same-day water heater repair in Irvine & Orange County. Fix gas pilots, electric elements, tankless units & bottom leaks. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/water-heater-repair-irvine-ca/",
     ogImage: "/images/water-heater-diagnostic.jpg",
     keywords: [
@@ -44,6 +44,13 @@ export const waterHeaterRepairData: ServicePageData = {
       "plumber water heater repair",
       "water heater leak repair",
       "water heater repair irvine",
+      "water heater repair irvine ca",
+      "water heater repair in irvine",
+      "heater repair irvine",
+      "water heater service irvine",
+      "water heater technician",
+      "water heater not heating",
+      "water heater diagnostic service",
     ],
   },
   hero: {

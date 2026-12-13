@@ -6,9 +6,9 @@ export const sewerLineRepairData: ServicePageData = {
   primaryKeyword: "Main Sewer Line Repair in Irvine, CA",
   badge: "HD Camera Scope & Trenchless Solutions",
   seo: {
-    title: "Sewer Line Repair Irvine CA | Mainline & Trenchless Solutions",
+    title: "Sewer Line Repair Irvine CA | Main & Lining",
     description:
-      "Fast main sewer line repair in Irvine, CA. HD camera inspection, root removal, trenchless CIPP lining & emergency service. Call (949) 539-8503 today.",
+      "Main sewer line repair & cleaning in Irvine & Orange County. HD camera scoping, root removal & trenchless CIPP lining. Call (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/sewer-line-repair-irvine-ca/",
     ogImage: "/images/sewer-camera-inspection.jpg",
     keywords: [
@@ -28,6 +28,13 @@ export const sewerLineRepairData: ServicePageData = {
       "collapsed sewer line repair",
       "cracked sewer line repair",
       "sewer line repair orange county",
+      "sewer line repair irvine",
+      "sewer line repair irvine ca",
+      "sewer repair irvine",
+      "sewer clog irvine",
+      "sewer camera inspection irvine",
+      "sewer inspection irvine",
+      "sewer backup near me",
       "sewer line repair woodbridge",
       "tree roots in sewer line repair",
       "underground sewer line repair",

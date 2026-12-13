@@ -12,9 +12,9 @@ export const northwoodLocationData: LocationPageData = {
   published: true,
 
   seo: {
-    title: "Plumbers in Northwood, Irvine, CA",
+    title: "Northwood Plumbers Irvine, CA | Sewer & Leak",
     description:
-      "Reliable plumbing services in Northwood, Irvine. Tree root sewer clearing, slab leak detection, water heater repair, and repiping. Call (949) 539-8503 for fast phone triage.",
+      "Licensed plumber in Northwood, Irvine. Tree root sewer cleaning, slab leak repair, water heater service & copper repiping. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/northwood/`,
     primaryKeyword: "plumber Northwood Irvine",
     secondaryKeywords: [

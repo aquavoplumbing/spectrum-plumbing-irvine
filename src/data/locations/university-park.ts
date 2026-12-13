@@ -14,7 +14,7 @@ export const universityParkLocationData: LocationPageData = {
   seo: {
     title: "University Park Plumbers Irvine, CA",
     description:
-      "Expert plumbing in University Park, Irvine. Whole-home repiping, slab leak detection, cast iron sewer repair, and water heater service. Call (949) 539-8503.",
+      "Licensed plumber in University Park, Irvine. Whole-home repiping, slab leak repair, cast-iron sewer repair & water heaters. Call (949) 539-8503.",
     canonical: `${BUSINESS_INFO.domain}/service-areas/university-park/`,
     primaryKeyword: "plumber University Park Irvine",
     secondaryKeywords: [

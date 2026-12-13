@@ -6,9 +6,9 @@ export const commercialPlumbingData: ServicePageData = {
   primaryKeyword: "Commercial Plumbing Irvine CA",
   badge: "Commercial Facilities & Contractors",
   seo: {
-    title: "Commercial Plumbing Irvine CA | Facility Repair & Install",
+    title: "Commercial Plumbing Irvine CA | OC Services",
     description:
-      "Commercial plumbing in Irvine CA. Expert repairs, drain jetting, backflow testing & tenant improvements. Call (949) 539-8503 for direct commercial dispatch.",
+      "Licensed commercial plumbing in Irvine & Orange County. Drain jetting, backflow testing, boilers & grease traps. 24/7 dispatch: (949) 539-8503.",
     canonical: "https://spectrumplumbingirvine.com/services/commercial-plumbing-irvine-ca/",
     ogImage: "/images/commercial-plumbing-system.jpg",
     keywords: [
