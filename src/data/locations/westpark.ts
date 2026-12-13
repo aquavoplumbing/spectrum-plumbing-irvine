@@ -429,7 +429,7 @@ export const westparkLocationData: LocationPageData = {
     zipCodesServed: ["92606", "92614"],
   },
 
-  nearbyLocationSlugs: ["woodbridge", "turtle-rock", "university-park", "northwood"],
+  nearbyLocationSlugs: ["woodbridge", "turtle-rock", "university-park", "northwood", "orange-county"],
   relatedArticleSlugs: ["signs-of-a-slab-leak", "irvine-hard-water-plumbing", "water-heater-not-heating"],
 
   faqs: [

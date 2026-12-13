@@ -54,6 +54,7 @@ export const tanklessWaterHeaterDescalingPost: BlogPost = {
     "water-heater-not-heating",
     "irvine-hard-water-plumbing",
     "copper-pinhole-leaks-irvine-repipe",
+    "tankless-cold-water-sandwich-effect-fix",
   ],
   references: [
     {

@@ -54,6 +54,7 @@ export const failedPrvSymptomsPost: BlogPost = {
     "irvine-hard-water-plumbing",
     "how-to-shut-off-main-water-valve-irvine",
     "copper-pinhole-leaks-irvine-repipe",
+    "smart-water-shutoff-valves-phyn-irvine",
   ],
   references: [
     {

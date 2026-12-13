@@ -442,6 +442,8 @@ export const faucetAndSinkRepairData: ServicePageData = {
     "garbage-disposal-repair-irvine-ca",
     "toilet-repair-irvine-ca",
     "pipe-repair-and-repiping-irvine-ca",
+    "shower-valve-repair-irvine-ca",
+    "water-filtration-installation-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "Pristine Kitchen & Bath Fixtures",

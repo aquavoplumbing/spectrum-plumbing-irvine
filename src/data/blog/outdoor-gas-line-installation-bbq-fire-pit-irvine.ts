@@ -54,6 +54,7 @@ export const outdoorGasLineBbqPost: BlogPost = {
     "earthquake-gas-shut-off-valves-irvine",
     "how-to-shut-off-main-water-valve-irvine",
     "repipe-cost-orange-county",
+    "gas-line-installation-cost-orange-county",
   ],
   references: [
     {

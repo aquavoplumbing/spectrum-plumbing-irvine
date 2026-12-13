@@ -54,6 +54,7 @@ export const saltVsSaltFreeSoftenerPost: BlogPost = {
     "irvine-hard-water-plumbing",
     "tankless-water-heater-descaling-flush-guide",
     "copper-pinhole-leaks-irvine-repipe",
+    "water-softener-installation-cost-irvine",
   ],
   references: [
     {

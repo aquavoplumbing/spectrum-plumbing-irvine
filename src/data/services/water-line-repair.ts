@@ -486,6 +486,8 @@ export const waterLineRepairData: ServicePageData = {
     "pipe-repair-and-repiping-irvine-ca",
     "leak-detection-irvine-ca",
     "emergency-plumbing-irvine-ca",
+    "plumbing-inspection-irvine-ca",
+    "backflow-testing-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "Protect Your Home's Water Main Infrastructure",

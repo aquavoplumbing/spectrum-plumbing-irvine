@@ -635,13 +635,14 @@ export const woodbridgeLocationData: LocationPageData = {
     "university-park",
     "northwood",
     "turtle-rock",
+    "orange-county",
   ],
 
   relatedArticleSlugs: [
-    "slab-leak-indicators",
-    "drain-blockage-signs",
-    "water-heater-longevity",
-    "mineral-scale-plumbing",
+    "signs-of-a-slab-leak",
+    "why-drains-keep-clogging",
+    "water-heater-leaking-from-bottom",
+    "irvine-hard-water-plumbing",
   ],
 
   faqs: [

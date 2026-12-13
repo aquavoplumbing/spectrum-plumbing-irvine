@@ -429,7 +429,7 @@ export const greatParkLocationData: LocationPageData = {
     zipCodesServed: ["92618"],
   },
 
-  nearbyLocationSlugs: ["portola-springs", "northwood", "cypress-village", "woodbridge"],
+  nearbyLocationSlugs: ["portola-springs", "northwood", "cypress-village", "woodbridge", "orange-county"],
   relatedArticleSlugs: ["water-heater-not-heating", "irvine-hard-water-plumbing", "why-drains-keep-clogging"],
 
   faqs: [

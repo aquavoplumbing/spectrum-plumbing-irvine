@@ -54,6 +54,7 @@ export const garbageDisposalHummingPost: BlogPost = {
     "why-drains-keep-clogging",
     "how-to-shut-off-main-water-valve-irvine",
     "hydro-jetting-vs-snaking-sewer-cleaning",
+    "garbage-disposal-installation-cost-irvine",
   ],
   references: [
     {

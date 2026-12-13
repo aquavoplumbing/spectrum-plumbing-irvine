@@ -488,6 +488,7 @@ export const leakDetectionData: ServicePageData = {
     "pipe-repair-and-repiping-irvine-ca",
     "water-line-repair-irvine-ca",
     "emergency-plumbing-irvine-ca",
+    "plumbing-inspection-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "Fast Non-Invasive Locating Across Irvine",

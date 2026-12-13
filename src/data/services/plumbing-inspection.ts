@@ -137,6 +137,7 @@ export const plumbingInspectionData: ServicePageData = {
     "leak-detection-irvine-ca",
     "water-line-repair-irvine-ca",
     "water-heater-repair-irvine-ca",
+    "backflow-testing-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "PROTECT YOUR INVESTMENT",

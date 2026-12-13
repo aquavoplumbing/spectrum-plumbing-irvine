@@ -55,6 +55,8 @@ export const signsOfASlabLeakPost: BlogPost = {
     "why-drains-keep-clogging",
     "water-heater-not-heating",
     "irvine-hard-water-plumbing",
+    "infrared-thermal-leak-detection-guide",
+    "slab-leak-repair-cost-orange-county",
   ],
   references: [
     {

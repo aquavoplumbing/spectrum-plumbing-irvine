@@ -54,6 +54,8 @@ export const tankVsTanklessWaterHeaterPost: BlogPost = {
     "tankless-water-heater-descaling-flush-guide",
     "water-heater-not-heating",
     "water-heater-leaking-from-bottom",
+    "heat-pump-water-heater-vs-tankless-irvine",
+    "tankless-cold-water-sandwich-effect-fix",
   ],
   references: [
     {

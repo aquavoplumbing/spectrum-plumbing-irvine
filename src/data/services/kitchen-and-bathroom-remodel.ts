@@ -446,6 +446,7 @@ export const kitchenAndBathroomRemodelData: ServicePageData = {
     "pipe-repair-and-repiping-irvine-ca",
     "toilet-repair-irvine-ca",
     "water-softener-installation-irvine-ca",
+    "shower-valve-repair-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "Start Your Irvine Remodel",

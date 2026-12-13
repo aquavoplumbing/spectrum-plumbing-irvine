@@ -445,7 +445,7 @@ export const turtleRockLocationData: LocationPageData = {
     zipCodesServed: ["92603", "92612"],
   },
 
-  nearbyLocationSlugs: ["woodbridge", "university-park", "westpark", "quail-hill"],
+  nearbyLocationSlugs: ["woodbridge", "university-park", "westpark", "quail-hill", "orange-county"],
   relatedArticleSlugs: ["signs-of-a-slab-leak", "why-drains-keep-clogging", "irvine-hard-water-plumbing"],
 
   faqs: [

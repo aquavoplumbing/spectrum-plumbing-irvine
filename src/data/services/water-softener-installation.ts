@@ -483,6 +483,7 @@ export const waterSoftenerInstallationData: ServicePageData = {
     "water-heater-replacement-irvine-ca",
     "tankless-water-heaters-irvine-ca",
     "pipe-repair-and-repiping-irvine-ca",
+    "water-filtration-installation-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "Transform Your Home's Water Quality Today",

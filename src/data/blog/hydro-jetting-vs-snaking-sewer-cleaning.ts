@@ -54,6 +54,7 @@ export const hydroJettingVsSnakingPost: BlogPost = {
     "why-drains-keep-clogging",
     "copper-pinhole-leaks-irvine-repipe",
     "commercial-plumbing-backflow-testing-irvine",
+    "hydro-jetting-cost-guide-irvine",
   ],
   references: [
     {

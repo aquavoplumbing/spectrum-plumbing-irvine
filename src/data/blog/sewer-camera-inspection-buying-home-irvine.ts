@@ -54,6 +54,7 @@ export const sewerCameraInspectionBuyingHomePost: BlogPost = {
     "tree-roots-sewer-line-signs-solutions",
     "hydro-jetting-vs-snaking-sewer-cleaning",
     "why-drains-keep-clogging",
+    "plumbing-sewer-camera-inspection-cost-irvine",
   ],
   references: [
     {

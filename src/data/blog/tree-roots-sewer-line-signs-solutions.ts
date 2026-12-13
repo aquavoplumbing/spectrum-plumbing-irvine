@@ -54,6 +54,7 @@ export const treeRootsSewerLinePost: BlogPost = {
     "hydro-jetting-vs-snaking-sewer-cleaning",
     "why-drains-keep-clogging",
     "commercial-plumbing-backflow-testing-irvine",
+    "sewer-line-repair-replacement-cost-irvine",
   ],
   references: [
     {

@@ -54,6 +54,7 @@ export const toiletGhostFlushingPost: BlogPost = {
     "failed-prv-symptoms-irvine",
     "toilet-gurgling-shower-drain-causes",
     "how-to-shut-off-main-water-valve-irvine",
+    "toilet-installation-replacement-cost-irvine",
   ],
   references: [
     {

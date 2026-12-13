@@ -54,6 +54,8 @@ export const lowWaterPressureSingleFaucetPost: BlogPost = {
     "failed-prv-symptoms-irvine",
     "irvine-hard-water-plumbing",
     "toilet-keeps-running-ghost-flushing-fix",
+    "faucet-sink-installation-cost-irvine",
+    "shower-valve-repair-replacement-cost-irvine",
   ],
   references: [
     {

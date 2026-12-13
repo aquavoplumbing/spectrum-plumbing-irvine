@@ -430,7 +430,7 @@ export const northwoodLocationData: LocationPageData = {
     zipCodesServed: ["92620"],
   },
 
-  nearbyLocationSlugs: ["woodbridge", "portola-springs", "great-park", "westpark"],
+  nearbyLocationSlugs: ["woodbridge", "portola-springs", "great-park", "westpark", "orange-county"],
   relatedArticleSlugs: ["why-drains-keep-clogging", "signs-of-a-slab-leak", "water-heater-not-heating"],
 
   faqs: [

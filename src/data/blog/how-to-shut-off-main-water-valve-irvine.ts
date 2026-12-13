@@ -54,6 +54,8 @@ export const howToShutOffMainWaterValvePost: BlogPost = {
     "copper-pinhole-leaks-irvine-repipe",
     "signs-of-a-slab-leak",
     "irvine-hard-water-plumbing",
+    "burst-pipe-repair-cost-emergency-guide",
+    "smart-water-shutoff-valves-phyn-irvine",
   ],
   references: [
     {

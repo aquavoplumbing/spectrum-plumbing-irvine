@@ -284,6 +284,7 @@ export const sewerCameraInspectionData: ServicePageData = {
     "trenchless-sewer-repair-irvine-ca",
     "hydro-jetting-irvine-ca",
     "drain-cleaning-irvine-ca",
+    "plumbing-inspection-irvine-ca",
   ],
   finalCTA: {
     eyebrow: "BOOK YOUR SEWER CAMERA INSPECTION",
